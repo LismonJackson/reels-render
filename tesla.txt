@@ -1,3 +1,35 @@
-reel tesla | commit 6b36c342153463f28541ba7198b6743f1ca1c581 | run 3 | 4467 s on 4 cores
-RESULT: PASS | out/final/tesla.mp4 | 1080x1920 h264 60/1 fps yuv420p tv bt709 | aac 48000 Hz | 90.2 s | 85.6 MB | -14.2 LUFS, peak -1.5 dBFS
-frames: 5412, in the file, 5407 differ from the frame before
+reel tesla | commit 77a6d804f42dd199ea87103e11bda1dc60d087db | run 4 | ? s on 4 cores
+NO VIDEO
+graphics: ANGLE (Mesa, Vulkan 1.4.354 (llvmpipe (LLVM 22.1.2 256 bits) (0x00000000)), llvmpipe)
+reel-tesla: 90.2 s, frames 0-5414 @ 60 fps, 12 segments (0 already done), 4 worker(s), quality high
+[w0] warn: reel "tesla" shot "hook": hero head under the captions (move back or lower the camera aim)
+[w1] warn: reel "tesla" shot "arrive": hero head off the left edge (x -1.64)
+[w2] warn: reel "tesla" shot "coil": hero head under the captions (move back or lower the camera aim)
+[w0] warn: WebGL: too many errors, no more errors will be reported to the console for this context.
+[w1] warn: WebGL: too many errors, no more errors will be reported to the console for this context.
+[w2] warn: WebGL: too many errors, no more errors will be reported to the console for this context.
+[w3] warn: WebGL: too many errors, no more errors will be reported to the console for this context.
+[w3] warn: reel "tesla" shot "bolts": hero head under the captions (move back or lower the camera aim)
+[w0] warn: reel "tesla" shot "arrive": hero head off the left edge (x -1.66)
+  segment 1/12 done | 1.48 frames/s | about 215 min left
+[w0] warn: reel "tesla" shot "bolts": hero head under the captions (move back or lower the camera aim)
+  segment 2/12 done | 1.50 frames/s | about 110 min left
+  segment 3/12 done | 1.50 frames/s | about 67 min left
+  segment 4/12 done | 1.50 frames/s | about 45 min left
+[w3] warn: reel "tesla" shot "butterfly": hero head under the captions (move back or lower the camera aim)
+[w1] warn: reel "tesla" shot "town": hero head off the left edge (x -0.86)
+[w2] warn: reel "tesla" shot "butterfly": hero head under the captions (move back or lower the camera aim)
+[w3] warn: reel "tesla" shot "dark": hero head off the right edge (x 0.86)
+  segment 5/12 done | 1.47 frames/s | about 52 min left
+[w0] warn: reel "tesla" shot "dynamo": hero head off the left edge (x -0.86)
+  segment 7/12 done | 1.45 frames/s | about 46 min left
+[w2] warn: reel "tesla" shot "six": hero head off the right edge (x 0.87)
+  segment 6/12 done | 1.45 frames/s | about 34 min left
+[w0] warn: reel "tesla" shot "six": tesla head off the left edge (x -1.12)
+  segment 8/12 done | 1.45 frames/s | about 24 min left
+[w3] warn: reel "tesla" shot "last": hero head under the captions (move back or lower the camera aim)
+graphics: ANGLE (Mesa, Vulkan 1.4.354 (llvmpipe (LLVM 22.1.2 256 bits) (0x00000000)), llvmpipe)
+[probe] warn: reel "tesla" shot "hook": hero head under the captions (move back or lower the camera aim)
+RESULT: PASS | 1 stills in 6.1 s | /home/runner/work/reels-render/reels-render/engine/out/reels/tesla/sheet.jpg
+times: 0:2
+duration 90.2 s, 20 shots at 0.0, 5.4, 7.8, 11.9, 15.3, 22.3, 24.8, 28.8, 35.8, 38.5, 44.3, 47.4, 51.5, 57.4, 60.1, 63.0, 66.1, 68.2, 75.1, 82.9
