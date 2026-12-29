@@ -1,5 +1,14 @@
-run 1, commit c4053655229b6b2df631276e5f753e38aebda234
+run 2, commit 607f3ac4c10553e2ace39de738538662bdf288a3
 ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers
 Google Chrome 159.0.8154.58 
-4 cpus:  AMD EPYC 9V74 80-Core Processor
-Mem:              15           1          11           0           3          14
+4 cpus:  AMD EPYC 9V45 96-Core Processor
+Mem:              15           1          11           0           3          13
+one_free: 1 browser(s), 15 frames in 37.0 s wall = 0.41 frames/s including start-up; failed: 0
+two_free: 2 browser(s), 30 frames in 61.1 s wall = 0.49 frames/s including start-up; failed: 0
+four_free: 4 browser(s), 60 frames in 140.1 s wall = 0.43 frames/s including start-up; failed: 0
+four_pinned: 4 browser(s), 60 frames in 295.9 s wall = 0.20 frames/s including start-up; failed: 0
+two_pinned_pairs: 2 browser(s), 30 frames in 107.6 s wall = 0.28 frames/s including start-up; failed: 0
+two_pinned_single: 2 browser(s), 30 frames in 141.6 s wall = 0.21 frames/s including start-up; failed: 0
+--- colour range written by this ffmpeg (expect yuv420p,tv,bt709):
+yuv420p,tv,bt709,
+RESULT: PASS | /tmp/res/emu_quarter_second.mp4 | 1080x1920 h264 60/1 fps yuv420p tv bt709 | aac 48000 Hz | 0.2 s | 0.2 MB | -70.0 LUFS, peak -58.1 dBFS
