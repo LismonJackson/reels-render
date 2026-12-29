@@ -1,1 +1,1 @@
-{ "ids": "wojtek ligo", "fps": "60", "tag": "reels-60fps", "fresh": false, "force": true, "after_run": "52496298322", "note": "two reels again with small fixes; they replace the copies from the first run" }
+{ "ids": "", "fps": "60", "tag": "reels-60fps", "fresh": true, "force": false, "note": "all 30 reels, 1080x1920 at 60 fps, llvmpipe software drawing, colour fix" }
