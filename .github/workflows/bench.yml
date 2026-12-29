@@ -1,0 +1,59 @@
+name: bench
+
+# Measures how fast one of GitHub's machines draws final-quality frames with different numbers of browsers,
+# and checks the colour range the installed ffmpeg writes. Results go to the branch "bench".
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/run/bench.json"]
+
+permissions:
+  contents: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: ffmpeg
+        run: sudo apt-get update -y >/dev/null && sudo apt-get install -y ffmpeg >/dev/null
+      - name: Set up
+        run: bash tools/cloud_render.sh setup emu
+      - name: Measure
+        run: |
+          mkdir -p /tmp/res logs
+          R=/tmp/res/bench.txt
+          { echo "run $GITHUB_RUN_NUMBER, commit $GITHUB_SHA"; ffmpeg -version | head -1; google-chrome --version; echo "$(nproc) cpus: $(grep -m1 'model name' /proc/cpuinfo | cut -d: -f2)"; free -g | sed -n 2p; } | tee "$R"
+          ids=(emu tesla vasa wow)
+          run() {   # run <label> <processes> <pin list per process, or - for none>
+            label=$1; n=$2; shift 2; t0=$(date +%s.%N)
+            for k in $(seq 0 $((n - 1))); do
+              pin=${!((k + 1))}; [ "$pin" = "-" ] && pin=""
+              ( REEL_PIN="$pin" REEL_NO_BUILD=1 node tools/reel_render.mjs "${ids[$k]}" --q high --fps 60 --workers 1 --from 8 --to 8.25 --out "/tmp/b_$k.mp4" > "logs/bench_${label}_$k.log" 2>&1 || echo "FAILED" >> "logs/bench_${label}_$k.log" ) &
+            done
+            wait; t1=$(date +%s.%N)
+            fr=$(( n * 15 )); bad=$(grep -l -E "FAILED|rror" logs/bench_${label}_*.log | wc -l)
+            python3 -c "print(f'$label: $n browser(s), $fr frames in {$t1-$t0:.1f} s wall = {$fr/($t1-$t0):.2f} frames/s including start-up; failed: $bad')" | tee -a "$R"
+            for k in $(seq 0 $((n - 1))); do rm -rf "engine/out/reels/${ids[$k]}/seg_high_60"; done
+          }
+          run one_free 1 -
+          run two_free 2 - -
+          run four_free 4 - - - -
+          run four_pinned 4 0 1 2 3
+          run two_pinned_pairs 2 0-1 2-3
+          run two_pinned_single 2 0 2
+          echo "--- colour range written by this ffmpeg (expect yuv420p,tv,bt709):" | tee -a "$R"
+          ffprobe -v error -select_streams v:0 -show_entries stream=pix_fmt,color_range,color_space -of csv=p=0 /tmp/b_0.mp4 | tee -a "$R"
+          cp /tmp/b_0.mp4 engine/out/reels/emu/video.mp4 && python3 -X utf8 tools/reel_assemble.py emu --out /tmp/res/emu_quarter_second.mp4 2>&1 | tail -1 | tee -a "$R"
+          grep -h -E "rror|FAILED" logs/bench_*.log | head -5 | tee -a "$R" || true
+      - name: Publish
+        if: always()
+        run: bash tools/ci_publish.sh bench /tmp/res "Bench, run $GITHUB_RUN_NUMBER"

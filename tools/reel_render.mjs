@@ -12,7 +12,7 @@
 //     --from S --to S        only this time range
 //     --out FILE             output mp4 (default engine/out/reels/<id>/video.mp4)
 //     --no-captions          leave the caption overlay off
-//   env: CHROME_PATH (browser binary), REEL_NO_BUILD=1 (reuse engine/fast/dist/driver.js), REEL_GL="--use-angle=..." (replace the
+//   env: REEL_PIN=auto (one CPU core per browser; see chromeFor below), CHROME_PATH (browser binary), REEL_NO_BUILD=1 (reuse engine/fast/dist/driver.js), REEL_GL="--use-angle=..." (replace the
 //        software-GL flags, e.g. on a machine with a GPU; the default software path is the tested one)
 //
 // Video is rendered in 8-second segments; finished segments are kept, so a stopped render resumes where it was.
@@ -44,7 +44,7 @@ const QUALITY = {
 };
 const stillMode = flag("cuts") || opt("stills") !== undefined || opt("every") !== undefined;
 const qName = opt("q", stillMode ? "still" : "draft");
-const q = { ...QUALITY[qName], captions: !flag("no-captions") };
+const q = { ...QUALITY[qName], captions: !flag("no-captions"), ...(process.env.REEL_Q ? JSON.parse(process.env.REEL_Q) : {}) };   // REEL_Q='{"lens":false}' overrides single settings (for tests)
 const fps = Number(opt("fps", "12.5"));
 if (!stillMode) q.fps = fps; // stills keep the draft drawing rate
 const workers = Math.max(1, Number(opt("workers", String(os.cpus().length))));
@@ -77,8 +77,19 @@ function serve() {
   }).listen(0, "127.0.0.1");
   return new Promise((r) => srv.once("listening", () => r(srv)));
 }
-async function openPage(port, worldId, label) {
-  const browser = await puppeteer.launch({ executablePath: findChrome(), headless: true, protocolTimeout: 900000,
+// REEL_PIN ties each browser to fixed CPU cores (Linux, needs taskset). The software renderer starts one thread per core it may use, so several
+// browsers on a small machine otherwise fight over the same cores. REEL_PIN=auto: worker n gets core n; REEL_PIN=0-1 (a taskset list): all workers of
+// this process get those cores.
+function chromeFor(n) {
+  const chrome = findChrome(), pin = process.env.REEL_PIN;
+  if (!pin || n === undefined || process.platform !== "linux") return chrome;
+  const cores = pin === "auto" ? String(n % os.cpus().length) : pin.replace(/[^0-9,-]/g, "");
+  const w = path.join(os.tmpdir(), `reel-chrome-${process.pid}-${n}.sh`);
+  fs.writeFileSync(w, `#!/bin/sh\nexec taskset -c ${cores} "${chrome}" "$@"\n`, { mode: 0o755 });
+  return w;
+}
+async function openPage(port, worldId, label, n) {
+  const browser = await puppeteer.launch({ executablePath: chromeFor(n), headless: true, protocolTimeout: 900000,
     args: ["--no-sandbox", "--ignore-gpu-blocklist", "--enable-webgl", "--disable-gpu-vsync", "--disable-dev-shm-usage", "--no-proxy-server",
       ...(process.env.REEL_GL ? process.env.REEL_GL.split(" ") : ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"]), "--disable-background-timer-throttling", `--window-size=${q.outW},${q.outH}`] });
   const page = await browser.newPage();
@@ -148,11 +159,15 @@ console.log(`${wid}: ${duration.toFixed(1)} s, frames ${f0}-${f1} @ ${fps} fps, 
 
 async function worker(n) {
   if (next >= todo.length) return;
-  const { browser, page } = await openPage(port, wid, "w" + n);
+  const { browser, page } = await openPage(port, wid, "w" + n, n);
   while (next < todo.length) {
     const i = todo[next++], [a, b] = segs[i], part = segFile(i) + ".part.mp4";
-    const ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", String(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
-      "-pix_fmt", "yuv420p", "-r", String(fps), "-movflags", "+faststart", part], { stdio: ["pipe", "inherit", "inherit"] });
+    const ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", String(fps), "-i", "-",
+      // JPEG frames are full-range BT.601. Convert here, explicitly, to what phones and Instagram expect (limited-range BT.709) and say so in
+      // the file: newer ffmpeg versions no longer do the range conversion by themselves and would write a full-range video.
+      "-vf", "scale=in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709,format=yuv420p",
+      "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p",
+      "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-r", String(fps), "-movflags", "+faststart", part], { stdio: ["pipe", "inherit", "inherit"] });
     const closed = new Promise((r) => ff.on("close", r));
     for (let f = a; f < b; f++) {
       const b64 = await page.evaluate((t) => fastFrame(t, t), f / fps);

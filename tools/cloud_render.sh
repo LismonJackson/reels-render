@@ -15,6 +15,7 @@
 #   PER=12            browser workers per reel (a 100 s reel has 13 segments, so more than about 12 is wasted)
 #   JOBS=             reels rendered at the same time (default: cores / PER, reduced if memory is short: about 2 GB per worker)
 #   MAXRATE=          video bitrate ceiling, e.g. 10M (default: 12M at 50/60 fps, 6M otherwise)
+#   PIN=auto          give each browser its own CPU core (helps on small machines where browsers outnumber cores)
 #   SKIP_SETUP=1      do not install anything
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -69,6 +70,7 @@ one() {
   fi
 }
 export -f sheet one; export Q FPS PER MAXRATE
+[ -n "${PIN:-}" ] && export REEL_PIN="$PIN"
 
 if [ "$MODE" = sheets ]; then
   SJ=$(( CORES / 2 )); [ "$SJ" -gt "$MAXW" ] && SJ=$MAXW; [ "$SJ" -lt 1 ] && SJ=1
