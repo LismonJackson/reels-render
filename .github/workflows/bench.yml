@@ -33,23 +33,23 @@ jobs:
           R=/tmp/res/bench.txt
           { echo "run $GITHUB_RUN_NUMBER, commit $GITHUB_SHA"; ffmpeg -version | head -1; google-chrome --version; echo "$(nproc) cpus: $(grep -m1 'model name' /proc/cpuinfo | cut -d: -f2)"; free -g | sed -n 2p; } | tee "$R"
           ids=(emu tesla vasa wow)
-          run() {   # run <label> <processes> <pin list per process, or - for none>
-            label=$1; n=$2; shift 2; t0=$(date +%s.%N)
+          LVP=$( { ls /usr/share/vulkan/icd.d/lvp_icd*.json 2>/dev/null || true; } | head -1); echo "llvmpipe driver file: ${LVP:-none}" | tee -a "$R"
+          run() {   # run <label> <browsers> <lvp|ss>
+            label=$1; n=$2; drv=$3; t0=$(date +%s.%N)
             for k in $(seq 0 $((n - 1))); do
-              i=$((k + 1)); pin=${!i}; if [ "$pin" = "-" ]; then pin=""; fi
-              ( REEL_PIN="$pin" REEL_NO_BUILD=1 node tools/reel_render.mjs "${ids[$k]}" --q high --fps 60 --workers 1 --from 8 --to 8.25 --out "/tmp/b_$k.mp4" > "logs/bench_${label}_$k.log" 2>&1 || echo "FAILED" >> "logs/bench_${label}_$k.log" ) &
+              ( if [ "$drv" = lvp ]; then export VK_DRIVER_FILES="$LVP"; fi
+                REEL_NO_BUILD=1 node tools/reel_render.mjs "${ids[$k]}" --q high --fps 60 --workers 1 --from 8 --to 8.25 --out "/tmp/b_$k.mp4" > "logs/bench_${label}_$k.log" 2>&1 || echo "FAILED" >> "logs/bench_${label}_$k.log" ) &
             done
             wait; t1=$(date +%s.%N)
             fr=$(( n * 15 )); bad=$( { grep -l -E "FAILED|rror" logs/bench_${label}_*.log || true; } | wc -l)
-            python3 -c "print(f'$label: $n browser(s), $fr frames in {$t1-$t0:.1f} s wall = {$fr/($t1-$t0):.2f} frames/s including start-up; failed: $bad')" | tee -a "$R"
+            dev=$( { grep -h -m1 '^graphics:' "logs/bench_${label}_0.log" || echo "graphics: ?"; } | cut -c1-110 | tr -d "'\"")
+            python3 -c "print(f'$label: $n browser(s), $fr frames in {$t1-$t0:.1f} s wall = {$fr/($t1-$t0):.2f} frames/s including start-up; failed: $bad | $dev')" | tee -a "$R"
             for k in $(seq 0 $((n - 1))); do rm -rf "engine/out/reels/${ids[$k]}/seg_high_60"; done
           }
-          run one_free 1 -
-          run two_free 2 - -
-          run four_free 4 - - - -
-          run four_pinned 4 0 1 2 3
-          run two_pinned_pairs 2 0-1 2-3
-          run two_pinned_single 2 0 2
+          run builtin_1 1 ss
+          run llvmpipe_1 1 lvp
+          run llvmpipe_2 2 lvp
+          run llvmpipe_4 4 lvp
           echo "--- colour range written by this ffmpeg (expect yuv420p,tv,bt709):" | tee -a "$R"
           ffprobe -v error -select_streams v:0 -show_entries stream=pix_fmt,color_range,color_space -of csv=p=0 /tmp/b_0.mp4 | tee -a "$R"
           cp /tmp/b_0.mp4 engine/out/reels/emu/video.mp4 && python3 -X utf8 tools/reel_assemble.py emu --out /tmp/res/emu_quarter_second.mp4 2>&1 | tail -1 | tee -a "$R"

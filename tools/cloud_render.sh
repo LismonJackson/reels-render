@@ -16,6 +16,8 @@
 #   JOBS=             reels rendered at the same time (default: cores / PER, reduced if memory is short: about 2 GB per worker)
 #   MAXRATE=          video bitrate ceiling, e.g. 10M (default: 12M at 50/60 fps, 6M otherwise)
 #   PIN=auto          give each browser its own CPU core (helps on small machines where browsers outnumber cores)
+#   SOFT=swiftshader  draw with the browser's built-in software renderer instead of Mesa's llvmpipe (slower; llvmpipe is the default)
+#   REEL_GL="..."     browser flags for a real GPU, e.g. "--use-gl=angle --use-angle=gl-egl" (see tools/gpu_probe.sh)
 #   SKIP_SETUP=1      do not install anything
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -28,6 +30,11 @@ if [ "${SKIP_SETUP:-0}" != 1 ]; then
   if ! have ffmpeg || ! have python3 || ! have curl || ! have unzip; then
     $SUDO apt-get update -y && $SUDO apt-get install -y ffmpeg python3 curl ca-certificates unzip
   fi
+  # Mesa's software Vulkan driver (llvmpipe): where it is installed the browser draws with it, and it measured about 2.5x faster than the
+  # browser's built-in software renderer. Harmless on a machine with a real GPU.
+  if [ ! -e /usr/share/vulkan/icd.d/lvp_icd.x86_64.json ] && [ ! -e /usr/share/vulkan/icd.d/lvp_icd.json ] && [ ! -e /usr/share/vulkan/icd.d/lvp_icd.aarch64.json ]; then
+    $SUDO apt-get update -y >/dev/null 2>&1; $SUDO apt-get install -y mesa-vulkan-drivers libvulkan1 >/dev/null 2>&1 || echo "note: could not install mesa-vulkan-drivers"
+  fi
   if ! have node || [ "$(node -v | cut -c2- | cut -d. -f1)" -lt 20 ]; then
     curl -fsSL https://deb.nodesource.com/setup_22.x | $SUDO -E bash - && $SUDO apt-get install -y nodejs
   fi
@@ -37,6 +44,13 @@ if [ "${SKIP_SETUP:-0}" != 1 ]; then
   [ -d engine/node_modules/three ] || (cd engine && npm ci --no-audit --no-fund)
 fi
 for t in node ffmpeg python3; do have "$t" || { echo "missing: $t"; exit 1; }; done
+# software drawing: hand the browser Mesa's llvmpipe driver in place of its built-in one (SOFT=swiftshader keeps the built-in one).
+# The browser's Vulkan loader reads VK_DRIVER_FILES first. Not used when REEL_GL asks for a real GPU.
+if [ -z "${REEL_GL:-}" ] && [ -z "${VK_DRIVER_FILES:-}" ] && [ "${SOFT:-llvmpipe}" = llvmpipe ]; then
+  for f in /usr/share/vulkan/icd.d/lvp_icd.x86_64.json /usr/share/vulkan/icd.d/lvp_icd.aarch64.json /usr/share/vulkan/icd.d/lvp_icd.json; do
+    if [ -e "$f" ]; then export VK_DRIVER_FILES="$f"; break; fi
+  done
+fi
 
 ids=("$@")
 [ ${#ids[@]} -eq 0 ] && ids=($(ls engine/src/reel/reels/*.ts | xargs -n1 basename | sed 's/\.ts$//' | grep -v '^_'))
@@ -48,7 +62,7 @@ mkdir -p logs out/final out/sheets
 
 # one still first: builds the page bundle once (the parallel jobs reuse it) and proves that Chrome and WebGL work here
 node tools/reel_render.mjs "${ids[0]}" --stills 2 --q still > logs/_smoke.log 2>&1 || { echo "smoke test failed, see logs/_smoke.log"; tail -5 logs/_smoke.log; exit 1; }
-echo "$(date +%H:%M:%S) set-up ok: $(node -v), $CORES cores, ${MEM_GB} GB free, test still rendered"
+echo "$(date +%H:%M:%S) set-up ok: $(node -v), $CORES cores, ${MEM_GB} GB free, test still rendered | $(grep -m1 '^graphics:' logs/_smoke.log || echo 'graphics: ?')"
 [ "$MODE" = setup ] && exit 0
 
 sheet() {

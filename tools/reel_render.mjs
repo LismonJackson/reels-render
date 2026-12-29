@@ -108,6 +108,7 @@ const port = srv.address().port;
 const wid = id0.startsWith("reel-") ? id0 : fs.existsSync(path.join(eng, "public/reels", id0, "cues.json")) ? "reel-" + id0 : id0;
 const probe = await openPage(port, wid, "probe");
 const duration = probe.info.duration;
+console.log(`graphics: ${probe.info.device ?? "?"}`);
 const shots = probe.info.shots ?? [];
 const slug = wid.replace(/^reel-/, "");
 if (flag("plan")) { // draws nothing: prints where the captions will sit in each shot (centre, or beside a head, and how high)

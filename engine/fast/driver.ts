@@ -85,7 +85,10 @@ async function fastInit(id: string, q: Quality) {
   ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = "high";
   document.body.appendChild(out);
   S = { q, gl, scene, cam, world, composer, lens, out, ctx, spec, id };
-  return { frames: spec.frames, style, duration, shots: (world as World & { shotTimes?: number[] }).shotTimes ?? [] };
+  // which graphics device draws the frames ("SwiftShader" = the processor is imitating one)
+  const ctxGL = gl.getContext(), dbg = ctxGL.getExtension("WEBGL_debug_renderer_info");
+  const device = String(dbg ? ctxGL.getParameter(dbg.UNMASKED_RENDERER_WEBGL) : ctxGL.getParameter(ctxGL.RENDERER));
+  return { frames: spec.frames, style, duration, shots: (world as World & { shotTimes?: number[] }).shotTimes ?? [], device };
 }
 
 function fastDraw(t: number, tGlobal: number) {
