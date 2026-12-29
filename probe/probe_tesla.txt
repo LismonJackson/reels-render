@@ -1,0 +1,6 @@
+reel-tesla: 90.2 s, frames 0-960 @ 60 fps, 2 segments (0 already done), 2 worker(s), quality high
+  segment 1/2 done | 0.29 frames/s | about 52 min left
+  segment 2/2 done | 0.28 frames/s | about 0 min left
+RESULT: PASS | /home/runner/work/reels-render/reels-render/engine/out/reels/tesla/video.mp4 | 16.0 s @ 60 fps | 56.4 min
+RESULT: FAIL | out/probe/tesla.mp4 | 1080x1920 h264 60/1 fps yuvj420p | aac 48000 Hz | 16.0 s | 12.8 MB | -14.3 LUFS, peak -1.6 dBFS
+FAILED tesla

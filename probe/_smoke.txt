@@ -1,0 +1,3 @@
+RESULT: PASS | 1 stills in 3.0 s | /home/runner/work/reels-render/reels-render/engine/out/reels/tesla/sheet.jpg
+times: 0:2
+duration 90.2 s, 20 shots at 0.0, 5.4, 7.8, 11.9, 15.3, 22.3, 24.8, 28.8, 35.8, 38.5, 44.3, 47.4, 51.5, 57.4, 60.1, 63.0, 66.1, 68.2, 75.1, 82.9

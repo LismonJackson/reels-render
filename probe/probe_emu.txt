@@ -1,0 +1,4 @@
+reel-emu: 95.6 s, frames 0-960 @ 60 fps, 2 segments (0 already done), 2 worker(s), quality high
+  segment 2/2 done | 0.27 frames/s | about 58 min left
+  segment 1/2 done | 0.27 frames/s | about 0 min left
+RESULT: PASS | /home/runner/work/reels-render/reels-render/engine/out/reels/emu/video.mp4 | 16.0 s @ 60 fps | 59.2 min
