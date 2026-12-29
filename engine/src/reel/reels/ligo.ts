@@ -38,7 +38,7 @@ export const ligo: ReelDef = {
     /** s: stretch of arm 1 (and squeeze of arm 2); k: how far the light has travelled 0..3; light: brightness at the detector */
     const optics = (s: number, k: number, light: number) => { const m1 = B.clone().addScaledVector(d1, L + s), m2 = B.clone().addScaledVector(d2, L - s); [m1, m2].forEach((m, i) => { mirrors[i].position.set(m.x, 0, m.z); const len = L + (i ? -s : s); tubes[i].scale.z = len; tubes[i].position.set(B.x + (i ? d2 : d1).x * len / 2, 0.05, B.z + (i ? d2 : d1).z * len / 2); });
       beams[0].set(S, B, k); beams[1].set(B, m1, k - 1); beams[2].set(B, m2, k - 1); beams[3].set(B, D, k > 2 ? (k - 2) * light : 0); detGlow.visible = k > 2.5 && light > 0.08; detGlow.light.intensity = detGlow.visible ? 10 * light : 0; detGlow.halo.scale.setScalar(0.3 + 2.2 * light); };
-    be.reset = () => { optics(0, 0, 0); wave.set(-1); };
+    be.reset = () => { optics(0, 0, 0); wave.set(-1); tags[1].visible = true; };
     const TOP = cam.push([0, 13.5, -4.6], [0, 12.6, -4.9], [0, 0, -7.1], undefined, 46);
     // ---- two sites, one country
     const mp = R.set("map", spaceEnv());
@@ -66,7 +66,7 @@ export const ligo: ReelDef = {
     R.shot("laser", "bench", { cam: TOP, hero: null, act: (c) => optics(0, Math.min(2.999, c.t * 0.55), 0) });
     R.shot("cancel", "bench", { cam: TOP, hero: null, act: () => optics(0, 3, 0) });
     R.shot("wave", "bench", { cam: TOP, hero: null, act: (c) => { wave.set(c.t, 16, 2.6, 0.7, 0.7, true); const s = 0.55 * Math.sin(c.T * 4.2) * smooth(c.t / 1.2); optics(s, 3, Math.abs(s) * 1.7); } });
-    R.shot("flicker", "bench", { cam: cam.push([D.x + 0.8, 4.4, D.z + 3.6], [D.x + 0.5, 3.4, D.z + 2.6], [D.x, 0.4, D.z], undefined, 40), hero: null, act: (c) => { const s = 0.55 * Math.sin(c.T * 4.2); optics(s, 3, Math.abs(s) * 1.7); } });
+    R.shot("flicker", "bench", { cam: cam.push([D.x + 0.8, 4.4, D.z + 3.6], [D.x + 0.5, 3.4, D.z + 2.6], [D.x, 0.4, D.z], undefined, 40), hero: null, act: (c) => { tags[1].visible = false; const s = 0.55 * Math.sin(c.T * 4.2); optics(s, 3, Math.abs(s) * 1.7); } });
     R.shot("tiny", "space", { cam: view.low(6.3, 10, -9, 46), hero: { sx: -0.64, sd: 6.4, look: 0.5, arm: 0.6, expr: "shock" }, act: (c) => { b1.visible = b2.visible = false; proton.visible = tickM.visible = true; proton.scale.setScalar(1 + 0.012 * Math.sin(c.T * 8)); tickM.visible = Math.sin(c.T * 9) > -0.3; } });
     R.shot("two", "map", { cam: view.low(6.4, 10, -9, 46), hero: { sx: -0.64, sd: 6.4, look: 0.5, arm: 0.7, expr: "smile" }, act: (c) => { link.set(HAN, LIV, smooth((c.t - 3.4) / 1.2)); dots.forEach((d, i) => d.halo.scale.setScalar(0.7 + 0.7 * pulse(c.t, 2.2 + (1 - i) * 1.1, 0.1, 0.2, 0.5))); } });
     R.shot("catch", "map", { cam: view.low(6.4, 10, -9, 46), hero: (c) => ({ sx: -0.64, sd: 6.4, look: 0.5, expr: c.t > 4.4 ? "wow" : "focus" }), act: (c) => { const u = smooth((c.t - 3.6) / 3.2); front.visible = c.t > 3.6 && u < 1; const p = on(lerp(0.95, -0.05, u), lerp(1.05, -0.1, u)); front.position.set(p.x, p.y, MC.z + 0.15); dots.forEach((d, i) => { const hit = i ? 0.33 : 0.84, k = pulse(u, hit, 0.02, 0.05, 0.25); d.halo.scale.setScalar(0.7 + 1.8 * k); d.light.intensity = 6 * k; }); } });
