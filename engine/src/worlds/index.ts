@@ -8,6 +8,7 @@ import { NEON_MODELS, NEON_TEX, makeNeon } from "./neon";
 import { HARBOR_MODELS, HARBOR_TEX, makeHarbor } from "./harbor";
 import { ROME_MODELS, ROME_TEX, makeRome } from "./rome";
 import { makeBench } from "./bench";
+import { makeObjSheet } from "./objsheet";
 import { REELS } from "../reel";
 import { makeReelWorld } from "../reel/kit";
 
@@ -23,6 +24,7 @@ const REEL_WORLDS: Record<string, WorldSpec> = Object.fromEntries(Object.keys(RE
   { models: [], tex: [], make: () => makeReelWorld(REELS[id]), frames: 25, aspect: "9:16" as const, reel: id }]));
 
 const STATIC_WORLDS = {
+  objsheet: { models: [], tex: [], make: makeObjSheet, frames: 150, aspect: "9:16" as const },   // new objects of a story, one per second (reel/objects.ts)
   jungle: { models: JUNGLE_MODELS, tex: JUNGLE_TEX, make: makeJungle, frames: 200 },
   general: { models: GENERAL_MODELS, tex: GENERAL_TEX, make: makeGeneral, frames: 200 },
   neon: { models: NEON_MODELS, tex: NEON_TEX, make: makeNeon, frames: 200 },

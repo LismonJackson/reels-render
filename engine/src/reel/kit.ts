@@ -39,7 +39,7 @@ export const mat = (color: THREE.ColorRepresentation, o: MatOpts = {}) => new TH
 export const glowMat = (color: THREE.ColorRepresentation, k = 2.2, opacity = 1) => new THREE.MeshBasicMaterial({
   color: new THREE.Color(color).multiplyScalar(k), transparent: opacity < 1, opacity, fog: false, depthWrite: opacity >= 1,
 });
-const sh = <T extends THREE.Object3D>(o: T, cast = true): T => {
+export const sh = <T extends THREE.Object3D>(o: T, cast = true): T => {
   o.traverse((c) => { const m = c as THREE.Mesh; if (m.isMesh && !(m.material as THREE.Material).transparent && !(m.material as THREE.MeshBasicMaterial).isMeshBasicMaterial) { m.castShadow = cast; m.receiveShadow = true; } });
   return o;
 };
