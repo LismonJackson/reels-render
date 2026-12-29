@@ -1,0 +1,64 @@
+name: collect
+
+# Takes finished reels that were rendered elsewhere (a tar or zip archive behind a link), checks each file, adds it to the
+# release and puts a strip of frames and the measured facts on the branch "checks".
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "link to a tar or zip archive of finished MP4s"
+        required: true
+      tag:
+        description: "release to add the videos to"
+        default: "reels-60fps"
+  push:
+    branches: [main]
+    paths: [".github/run/collect.json"]
+
+permissions:
+  contents: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: ffmpeg
+        run: sudo apt-get update -y >/dev/null && sudo apt-get install -y ffmpeg >/dev/null
+      - name: Fetch, check and publish
+        env:
+          IN_URL: ${{ inputs.url }}
+          IN_TAG: ${{ inputs.tag }}
+        run: |
+          set +e
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            URL=$(python3 -c "import json; print(json.load(open('.github/run/collect.json'))['url'])")
+            TAG=$(python3 -c "import json; print(json.load(open('.github/run/collect.json')).get('tag', 'reels-60fps'))")
+          else URL=$IN_URL; TAG=${IN_TAG:-reels-60fps}; fi
+          mkdir -p in /tmp/res
+          curl -fSL --retry 2 "$URL" -o in/archive || { echo "download failed"; exit 1; }
+          ls -la in/archive; file in/archive
+          tar -xf in/archive -C in 2>/dev/null || unzip -q -o in/archive -d in || { echo "cannot unpack"; exit 1; }
+          rm -f in/archive
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --target "$GITHUB_SHA" --title "Reels, 60 fps" --notes "Finished reels: 1080x1920, 60 frames per second, H.264 + AAC."
+          n=0; bad=0
+          for f in $(find in -name '*.mp4' | sort); do
+            id=$(basename "$f" .mp4)
+            v=$(ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate,pix_fmt,color_range,color_space -of csv=p=0 "$f")
+            a=$(ffprobe -v error -select_streams a:0 -show_entries stream=codec_name,sample_rate -of csv=p=0 "$f")
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+            total=$(ffprobe -v error -count_packets -select_streams v:0 -show_entries stream=nb_read_packets -of csv=p=0 "$f")
+            kept=$(ffmpeg -nostdin -hide_banner -i "$f" -an -vf mpdecimate -f null - 2>&1 | grep -o 'frame= *[0-9]*' | tail -1 | grep -o '[0-9]*')
+            lufs=$(ffmpeg -nostdin -hide_banner -nostats -i "$f" -af ebur128 -f null - 2>&1 | grep -E '^ +I:' | tail -1 | awk '{print $2}')
+            ok=PASS; [ "$v" = "h264,1080,1920,yuv420p,tv,bt709,60/1" ] || ok=FAIL
+            echo "$id | $ok | $v | $a | ${d%.*} s | $(( $(stat -c %s "$f") / 1000000 )) MB | frames $total, $kept differ from the one before | $lufs LUFS | from the archive, run $GITHUB_RUN_NUMBER" | tee "/tmp/res/$id.txt"
+            ffmpeg -nostdin -v error -y -i "$f" -vf "fps=12/$d,scale=360:640,tile=6x2" -frames:v 1 -q:v 4 "/tmp/res/$id.jpg"
+            if [ "$ok" = PASS ]; then gh release upload "$TAG" "$f" --clobber && n=$((n + 1)); else bad=$((bad + 1)); fi
+          done
+          echo "added $n reels to $TAG, $bad failed the check"
+          bash tools/ci_publish.sh checks /tmp/res "Checks of $n collected reels, run $GITHUB_RUN_NUMBER"
+          [ "$n" -gt 0 ]
