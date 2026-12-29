@@ -6,10 +6,10 @@
 //   roman   – laurel wreath with the goggles on the forehead, white tunic with red clavi, toga over the left shoulder, sandals, open-palm gesture
 //   pirate  – tricorn hat with the goggles on its front, long red-brown frock coat with gold trim and cuffs, scarf, brass spyglass
 // Same design space as heroV2.ts: 600 x 1000 units, centre x 300, sole at y 970 (the card in cast.ts / SU).
-import { Pen, INK, SKIN, mul, blobPts, Blob } from "./toon";
+import { Pen, INK, SKIN as SKIN0, mul, blobPts, Blob } from "./toon";
 
 type P2 = [number, number];
-export type WorldOutfit = "jungle" | "general" | "noir" | "pirate" | "roman" | "keeper" | "mason" | "rival";
+export type WorldOutfit = "jungle" | "general" | "noir" | "pirate" | "roman" | "keeper" | "mason" | "rival" | "custom";
 export type Viseme = "_" | "A" | "O" | "E" | "S" | "M";
 
 export const EXPRESSIONS = [
@@ -39,6 +39,34 @@ export type WorldHeroOpts = {
   pose?: "default" | "crossedArms" | "point" | "handsUp" | "sneak"; // v3.0: expressive full-body poses
   hatPopY?: number;                 // v3.0: px upward pop of hat on shock/explosion beats (0..90)
   comicFx?: "none" | "squiggles" | "spark" | "exclaim"; // v3.0: 2D hand-drawn comic accents beside head
+  design?: HeroDesign;              // outfit "custom": a character drawn for one story (see reel/characters.ts)
+};
+
+/** Where the parts of the figure are on the 600 x 1000 design canvas at this moment (they move with the idle bob, the walk and the pose). */
+export type Geo = {
+  sole: number; torsoBot: number; chin: number; hc: number; hipY: number;   // y of the soles, hem of the torso, chin, head centre, hips
+  lk: number; gs: number;            // look -1..1, gesture side (-1 = screen left, 1 = right)
+  light: number; t: number; arm: number; tap: number; walk: number;
+  lSh: [number, number]; rSh: [number, number]; handL: [number, number]; handR: [number, number];   // handR is the gesture hand
+  tp: [number, number][]; hp: [number, number][];      // outline of the torso and of the head
+  facing: "front" | "back"; pose: string;
+};
+/** A character of its own. Each hook draws one layer with the Pen; all are optional except the torso. Colours are plain hex strings. */
+export type HeroDesign = {
+  id: string;                         // unique name: part of the sprite cache key
+  skin?: string; hand?: string;       // face colour; hand colour (default: the dark mitten of the house style)
+  hatShadow?: boolean;                // a soft shadow across the forehead, for characters with a brimmed hat
+  mustache?: string; glasses?: boolean;   // the rig's handlebar moustache (colour) and round spectacles
+  legs?: string; legW?: number; boots?: string;
+  sleeve?: string;
+  torsoShape?: Partial<Blob>;         // a = half width (96), b = half height (132)
+  under?: (p: Pen, g: Geo) => void;   // over the legs, under arms and torso: skirt, coat tails, cape, backpack
+  torso: (p: Pen, g: Geo) => void;    // the garment: fill g.tp, then details (p.clip(g.tp, ...) keeps them inside)
+  neck?: (p: Pen, g: Geo) => void;    // collar, tie, scarf
+  prop?: (p: Pen, g: Geo) => void;    // the thing in the gesture hand (g.handR), default pose only
+  hair?: (p: Pen, g: Geo) => void;    // hair and hat, over the head, before the face
+  beard?: (p: Pen, g: Geo) => void;   // under the mouth
+  face?: (p: Pen, g: Geo) => void;    // last: glasses, monocle, pipe
 };
 
 const rad = (d: number) => (d * Math.PI) / 180;
@@ -64,6 +92,9 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
   const scDark = o.scarf?.[1] ?? (outfit === "mason" ? "#7e1c16" : outfit === "rival" ? "#166235" : AZ_DARK);
   const scGold = o.scarf?.[2] ?? GOLD;
   const g = p.g;
+  const D = outfit === "custom" ? o.design : undefined, SKIN = D?.skin ?? SKIN0;
+  if (outfit === "custom" && !D) throw new Error('outfit "custom" needs a design');
+  const SLEEVE = outfit === "mason" ? "#2c3f58" : outfit === "rival" ? "#344048" : D?.sleeve ?? "#241726";
   const sole = 970, ow = 13.5, thick = light + Math.PI;
   const speaking = vis !== "_";
 
@@ -73,10 +104,11 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
   const hc = chin - 110;
   const hipY = torsoBot - 28;
   const lk = Math.max(-1, Math.min(1, look));
+  const G: Geo = { sole, torsoBot, chin, hc, hipY, lk, gs: 1, light, t, arm, tap, walk, lSh: [215, chin + 42], rSh: [385, chin + 42], handL: [168, chin + 245], handR: [432, chin + 245], tp: [], hp: [], facing, pose };
 
   // ---------------- legs + boots ----------------
-  const legCol = outfit === "general" ? "#2f3a22" : outfit === "noir" ? "#1d2230" : outfit === "roman" ? "#f3c9a0" : outfit === "keeper" ? "#212e3b" : "#252936";
-  const legW = outfit === "general" ? 22 : 18;
+  const legCol = D ? D.legs ?? "#252936" : outfit === "general" ? "#2f3a22" : outfit === "noir" ? "#1d2230" : outfit === "roman" ? "#f3c9a0" : outfit === "keeper" ? "#212e3b" : "#252936";
+  const legW = D ? D.legW ?? 18 : outfit === "general" ? 22 : 18;
   const drawBoot = (fx: number, fy: number, dir: number, ang = 0) => {
     p.rot = [rad(ang), fx, fy];
     if (outfit === "roman") {
@@ -90,7 +122,7 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
       p.poly([[fx - 22 * dir, fy - 120], [fx + 20 * dir, fy - 120], [fx + 22 * dir, fy - 16], [fx + 54 * dir, fy - 6], [fx + 56 * dir, fy + 16], [fx - 24 * dir, fy + 16]], "#16181d", 11);
       p.stroke([[fx - 6 * dir, fy - 104], [fx - 4 * dir, fy - 40]], 7, "#6c7488");
     } else {
-      const col = outfit === "jungle" ? "#6b4526" : outfit === "keeper" ? "#222930" : "#2a1f1c";
+      const col = D ? D.boots ?? "#2a1f1c" : outfit === "jungle" ? "#6b4526" : outfit === "keeper" ? "#222930" : "#2a1f1c";
       p.poly([[fx - 20 * dir, fy - 60], [fx + 18 * dir, fy - 60], [fx + 22 * dir, fy - 14], [fx + 52 * dir, fy - 4], [fx + 54 * dir, fy + 16], [fx - 24 * dir, fy + 16]], col, 11);
       p.stroke([[fx - 22 * dir, fy + 14], [fx + 52 * dir, fy + 14]], 10, "#241726");
       if (outfit === "keeper") {
@@ -129,7 +161,7 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
   // ---------------- behind the torso: scarf tail, pack, umbrella shaft ----------------
   const w1 = Math.sin(t * 8.5) * 22, w2 = Math.cos(t * 7.2) * 28;
   const scarfDir = o.scarfDir ?? -1; // fixed wind side: never flips when the head turns
-  if (outfit !== "general") {
+  if (outfit !== "general" && !D) {
     const len = outfit === "jungle" ? 0.55 : 1.0;
     const stx0 = 300 + scarfDir * 44, sty0 = chin + 28;
     const tail: P2[] = [
@@ -156,6 +188,8 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
     p.poly([[148, torsoBot - 120], [186, torsoBot - 120], [190, torsoBot - 50], [146, torsoBot - 50]], "#4a5830", 9);
   }
 
+  if (D?.under) { D.under(p, G); p.rot = null; }
+
   // ---------------- arms ----------------
   const lSh: P2 = [215, chin + 42], rSh: P2 = [385, chin + 42];
   const armCol = "#241726";
@@ -169,8 +203,8 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
     // Both arms thrown wildly up in shock/panic!
     handL = [155, hc + 10];
     handR = [445, hc + 10];
-    p.band(curve(lSh, [145, chin + 60], handL), outfit === "mason" ? "#2c3f58" : outfit === "rival" ? "#344048" : "#241726", 24, 9, "round");
-    p.band(curve(rSh, [455, chin + 60], handR), outfit === "mason" ? "#2c3f58" : outfit === "rival" ? "#344048" : "#241726", 24, 9, "round");
+    p.band(curve(lSh, [145, chin + 60], handL), SLEEVE, 24, 9, "round");
+    p.band(curve(rSh, [455, chin + 60], handR), SLEEVE, 24, 9, "round");
     p.dot(handL[0], handL[1], 17, "#241726");
     p.dot(handR[0], handR[1], 17, "#241726");
   } else if (pose === "point") {
@@ -178,14 +212,23 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
     const sh = gs > 0 ? rSh : lSh;
     const bs = gs > 0 ? lSh : rSh;
     handR = [300 + gs * 255, chin + 46 - tap * 18];
-    p.band(curve(sh, [300 + gs * 195, chin + 76], handR), outfit === "mason" ? "#2c3f58" : outfit === "rival" ? "#344048" : "#241726", 24, 9, "round");
+    p.band(curve(sh, [300 + gs * 195, chin + 76], handR), SLEEVE, 24, 9, "round");
     p.ell(handR[0] + gs * 12, handR[1], 18, 12, SKIN, 7);
     handL = [300 - gs * 116, torsoBot - 88];
-    p.band(curve(bs, [300 - gs * 168, chin + 136], handL), outfit === "mason" ? "#2c3f58" : outfit === "rival" ? "#344048" : "#241726", 24, 9, "round");
+    p.band(curve(bs, [300 - gs * 168, chin + 136], handL), SLEEVE, 24, 9, "round");
     p.dot(handL[0], handL[1], 16, "#241726");
   } else if (pose === "crossedArms") {
     handL = [250, chin + 140];
     handR = [350, chin + 140];
+  } else if (D) {
+    // gesture arm rises with `arm`; the other hangs at the side
+    const a = arm, sh = gs > 0 ? rSh : lSh, bs = gs > 0 ? lSh : rSh;
+    handR = [300 + gs * lerp(150, 226, a), lerp(chin + 228, chin + 40, a) - tap * 24];
+    p.band(curve(sh, [300 + gs * lerp(176, 200, a), lerp(chin + 146, chin + 96, a)], handR), SLEEVE, 25, 9, "round");
+    p.dot(handR[0], handR[1], 17, D.hand ?? "#241726");
+    handL = [300 - gs * 150, chin + 236];
+    p.band(curve(bs, [300 - gs * 176, chin + 142], handL), SLEEVE, 25, 9, "round");
+    p.dot(handL[0], handL[1], 16, D.hand ?? "#241726");
   } else if (outfit === "jungle") {
     // right hand: machete hanging -> raised to the shoulder (arm), left hand on the pack strap
     const a = arm;
@@ -300,9 +343,12 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
   }
 
   // ---------------- torso ----------------
-  const T: Blob = { a: outfit === "noir" ? 104 : outfit === "pirate" ? 102 : 96, b: outfit === "noir" ? 172 : outfit === "pirate" ? 140 : 132, nTop: 2.1, nBot: outfit === "noir" ? 3.2 : 2.6, egg: outfit === "noir" ? 0.22 : 0.14, asym: 0.04 * gs, rot: 0, noise: 0.006, seed: 9 };
+  const T: Blob = { a: outfit === "noir" ? 104 : outfit === "pirate" ? 102 : 96, b: outfit === "noir" ? 172 : outfit === "pirate" ? 140 : 132, nTop: 2.1, nBot: outfit === "noir" ? 3.2 : 2.6, egg: outfit === "noir" ? 0.22 : 0.14, asym: 0.04 * gs, rot: 0, noise: 0.006, seed: 9, ...(D?.torsoShape ?? {}) };
   const tp = blobPts(300, torsoBot - T.b, T);
-  if (outfit === "jungle") {
+  G.gs = gs; G.handL = handL; G.handR = handR; G.tp = tp;
+  if (D) {
+    D.torso(p, G); p.rot = null;
+  } else if (outfit === "jungle") {
     p.gradFill(tp, "#d2bb83", "#8e7848", light, 0.25);
     p.clip(tp, () => {
       p.stroke([[300, chin + 40], [300, torsoBot + 10]], 7, "#8a7240");
@@ -430,12 +476,16 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
   p.inkRing(tp, ow, thick);
 
   // collars / neckwear in front
-  if (outfit === "noir") {
+  if (D) {
+    if (D.neck) { D.neck(p, G); p.rot = null; }
+  } else if (outfit === "noir") {
     // upturned trench collar + scarf collar
     p.poly([[204, chin - 30], [252, chin + 6], [244, chin + 76], [196, chin + 40]], "#a08151", 10);
     p.poly([[396, chin - 30], [348, chin + 6], [356, chin + 76], [404, chin + 40]], "#a08151", 10);
   }
-  if (outfit === "general") {
+  if (D) {
+    // a character of its own wears what its design drew, not the house scarf
+  } else if (outfit === "general") {
     // ascot in the signature stripes + gold shoulder boards with fringe
     const asc: P2[] = [[270, chin - 4], [330, chin - 4], [318, chin + 44], [300, chin + 58], [282, chin + 44]];
     p.poly(asc, AZURE, 8);
@@ -469,13 +519,15 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
   // ---------------- props in the hands (in front of the torso) ----------------
   if (pose === "crossedArms") {
     // Smug deadpan crossed arms folded firmly across the chest (classic "I told you so" silhouette!)
-    const slCol = outfit === "mason" ? "#2c3f58" : outfit === "rival" ? "#344048" : outfit === "keeper" ? "#e6b422" : "#241726";
+    const slCol = outfit === "keeper" ? "#e6b422" : SLEEVE;
     p.band(curve([204, chin + 64], [248, chin + 142], [358, chin + 126]), slCol, 28, 9, "round");
     p.band(curve([396, chin + 64], [352, chin + 146], [242, chin + 132]), slCol, 28, 9, "round");
     p.dot(238, chin + 132, 14, "#241726");
     p.dot(362, chin + 126, 14, "#241726");
   } else if (pose === "handsUp" || pose === "point") {
     // Hands already drawn in pose branch above
+  } else if (D) {
+    if (D.prop) { D.prop(p, G); p.rot = null; }
   } else if (outfit === "jungle") {
     // machete: dark grip in the fist, long steel blade along the forearm direction
     const [hx, hy] = handR;
@@ -571,7 +623,7 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
   const H: Blob = { a: 118, b: 111, nTop: 1.75, nBot: 2.3, egg: -0.05, asym: 0.05 * lk, rot: 0, noise: 0.008, seed: 2 };
   const hp = blobPts(300, hc, H);
   p.shadedFill(hp, SKIN, mul(SKIN, [0.94, 0.85, 0.82]), light, H.a);
-  if (facing !== "back" && hatPopY < 8) {
+  if (facing !== "back" && hatPopY < 8 && (!D || D.hatShadow)) {
     p.clip(hp, () => {
       p.ell(300, hc - 86, 128, 34, "rgba(42,26,38,0.16)", 0);
     });
@@ -597,7 +649,10 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
   const savedHatShift = hcHat - hc;
   g.save();
   if (savedHatShift !== 0) g.translate(0, savedHatShift);
-  if (outfit === "jungle") {
+  G.hp = hp;
+  if (D) {
+    if (D.hair) { D.hair(p, G); p.rot = null; }
+  } else if (outfit === "jungle") {
     // bush hat: wide soft brim, crown with a band, goggles resting on the band
     p.poly(ellPts(300, hc - 74, 176, 34, -0.04), "#c8ad72", 12);
     const crown: P2[] = [];
@@ -827,7 +882,7 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
   }
 
   // Optional thick round spectacles (for boss / professor characters)
-  if (o.glasses) {
+  if ((o.glasses ?? D?.glasses)) {
     p.ell(lx, ey + 2, 26, 24, "rgba(215,240,255,0.22)", 7);
     p.ell(rx, ey + 2, 26, 24, "rgba(215,240,255,0.22)", 7);
     p.stroke([[lx + 24, ey + 1], [rx - 24, ey + 1]], 7, INK);
@@ -882,12 +937,13 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
   }
 
   // Mustache (general default brown, mason default white handlebar, or custom `o.mustache`)
-  const musCol = o.mustache ?? (outfit === "general" ? "#4a3020" : outfit === "mason" ? "#f2efe8" : null);
+  const musCol = o.mustache ?? D?.mustache ?? (outfit === "general" ? "#4a3020" : outfit === "mason" ? "#f2efe8" : null);
   if (musCol) {
     p.poly([[ex - 48, hc + 46], [ex - 6, hc + 34], [ex - 2, hc + 50], [ex - 38, hc + 60]], musCol, 6);
     p.poly([[ex + 48, hc + 46], [ex + 6, hc + 34], [ex + 2, hc + 50], [ex + 38, hc + 60]], musCol, 6);
   }
 
+  if (D?.beard) { D.beard(p, G); p.rot = null; }
   const my = hc + (musCol ? 68 : 58);
   if (speaking) {
     // v4.0 Emotion-Consistent Talking Mouths: preserves happy/angry/shocked/sad jaw attitude during lip-sync!
@@ -955,6 +1011,7 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
   }
 
   p.rot = null;
+  if (D?.face) { D.face(p, G); p.rot = null; }
 
   // umbrella canopy over everything (noir)
   if (outfit === "noir" && umbrellaCanopy) {

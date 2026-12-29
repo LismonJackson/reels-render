@@ -10,7 +10,7 @@
 import * as THREE from "three";
 import { World, HeroCard, contactBlob, makeSky, Particles, makeFogCard, makeHalo, makeWater, RIM, blinkAt, smooth, smoother, lerp, hash, clamp01 } from "../kit/worldsKit";
 import { Pool, Actor, SU } from "../kit/cast";
-import { drawWorldHero, WorldOutfit, HeroExpr } from "../kit/heroWorlds";
+import { drawWorldHero, WorldOutfit, HeroExpr, HeroDesign } from "../kit/heroWorlds";
 import { bodyFront, Outfit as ToonOutfit, Expr as ToonExpr, townsfolk, soldier } from "../kit/toon";
 import { CHAR } from "../kit/shade";
 import { NOINK } from "../kit/ink";
@@ -405,6 +405,7 @@ export type HeroDir = {
   at?: V3; sx?: number; sd?: number; gy?: number; outfit?: WorldOutfit; look?: number; arm?: number; tap?: number; expr?: HeroExpr; walk?: number; facing?: "front" | "back";
   pose?: "default" | "crossedArms" | "point" | "handsUp" | "sneak"; comicFx?: "none" | "squiggles" | "spark" | "exclaim"; hatPopY?: number;
   talk?: boolean; scale?: number; mustache?: string; glasses?: boolean; scarf?: [string, string, string]; who?: string; bob?: number;
+  design?: HeroDesign;   // a character of its own (reel/characters.ts) instead of one of the stock outfits
 };
 // The character is designed on a 600 x 1000 canvas, but held props reach well outside it (a raised machete ends near x = 700,
 // the general's pointer near x = 770, an umbrella above y = 0), so the sprite gets margins: PADX each side, PADT on top.
@@ -426,9 +427,9 @@ export class Puppet {
     const arm = (d.arm ?? 0) * (0.86 + 0.14 * Math.sin(tq * 2.3 + this.seed));
     const tap = d.tap ?? ((d.arm ?? 0) > 0.4 && talk ? Math.min(1, amp * 0.9) : 0);
     const look = d.look ?? 0, walk = d.walk ?? 0, pos = v3(d.at ?? [0, 0, 0]); if (d.bob) pos.y += d.bob;
-    const key = [d.outfit, tq, look.toFixed(2), arm.toFixed(2), tap.toFixed(1), walk.toFixed(2), d.expr, blink, vis, d.facing, d.pose, d.comicFx, d.hatPopY ?? 0, d.mustache, d.glasses].join("_");
+    const key = [d.design ? "c:" + d.design.id : d.outfit, tq, look.toFixed(2), arm.toFixed(2), tap.toFixed(1), walk.toFixed(2), d.expr, blink, vis, d.facing, d.pose, d.comicFx, d.hatPopY ?? 0, d.mustache, d.glasses].join("_");
     this.card.r = this.pool.req(key, Math.round(HERO_W * k), Math.round(HERO_H * k), k, (p) => { p.g.translate(PADX, PADT); drawWorldHero(p, {
-      outfit: d.outfit ?? "jungle", t: tq, walk, look, blink, expr: d.expr ?? "smile", vis, arm, tap, light, scarfDir: look >= 0 ? -1 : 1,
+      outfit: d.design ? "custom" : d.outfit ?? "jungle", design: d.design, t: tq, walk, look, blink, expr: d.expr ?? "smile", vis, arm, tap, light, scarfDir: look >= 0 ? -1 : 1,
       facing: d.facing, pose: d.pose, comicFx: d.comicFx, hatPopY: d.hatPopY, mustache: d.mustache, glasses: d.glasses, scarf: d.scarf,
     }); });
     const m = this.card.mesh; m.visible = true; this.blob.visible = true;
@@ -553,6 +554,7 @@ function frameCheck(id: string, who: string, d: HeroDir, camera: THREE.Perspecti
   if (bad && !warned.has(key)) { warned.add(key); console.warn(`reel "${id}" shot "${cue}": ${who} ${bad}`); }
 }
 /** where the captions go in one shot: centre (fractions of the frame), largest width, and whether two lines are allowed */
+export type Hit = { cue: string; t: number; who: string; overlap: number; what: string };
 export type CapSlot = { cx: number; cy: number; w: number; two: boolean };
 // tried in this order: the usual low centre line first, then beside a head at the same height, then one step higher, and so on
 const CAP_SLOTS: CapSlot[] = [0.745, 0.655, 0.565, 0.475, 0.4].flatMap((cy) => [{ cx: 0.5, cy, w: 0.86, two: false }, { cx: 0.67, cy, w: 0.58, two: true }, { cx: 0.33, cy, w: 0.58, two: true }, { cx: 0.72, cy, w: 0.5, two: true }, { cx: 0.28, cy, w: 0.5, two: true }]);
@@ -567,7 +569,7 @@ function headRect(x: number, yTop: number, yBot: number, z: number, half: number
   if (cx + rx < 0 || cx - rx > 1 || cy + ry < 0 || cy - ry > 1) return null;
   return [cx - rx, cy - ry, cx + rx, cy + ry];
 }
-export function makeReelWorld(def: ReelDef): World & { labels: Label[]; duration: number; shotTimes: number[]; capSlot: (T: number) => CapSlot } {
+export function makeReelWorld(def: ReelDef): World & { labels: Label[]; duration: number; shotTimes: number[]; capSlot: (T: number) => CapSlot; collide: () => Hit[] } {
   const data = DATA[def.id];
   if (!data) throw new Error(`reel "${def.id}": no cues loaded (run tools/reel_voice.py, then setReelData)`);
   const R = new Reel(def); def.build(R);
@@ -600,6 +602,55 @@ export function makeReelWorld(def: ReelDef): World & { labels: Label[]; duration
     }
     return out;
   };
+  /** Characters standing in the same space as an object (a table, a crate, a wall). Nothing is drawn: each character is a flat card facing the
+   *  camera, so the test is "does the card's footprint, a line across the camera's view, cross the object's box on the ground plan". */
+  const cbox = new THREE.Box3(), csize = new THREE.Vector3(), cright = new THREE.Vector3();
+  const collideAt = (i: number, T: number): Hit[] => {
+    const { s, t0 } = shots[i], dur = Math.max(0.1, shotEnd(i) - t0), c: Ctx = { t: T - t0, dur, u: clamp01((T - t0) / dur), T }, out: Hit[] = [];
+    const k = s.cam(c); probe.fov = k.fov ?? 40; probe.aspect = ASPECT; probe.updateProjectionMatrix();
+    probe.position.set(k.pos[0], k.pos[1], k.pos[2]); probe.up.set(0, 1, 0); probe.lookAt(k.look[0], k.look[1], k.look[2]); probe.updateMatrixWorld();
+    cright.setFromMatrixColumn(probe.matrixWorld, 0); cright.y = 0; if (cright.lengthSq() < 1e-6) cright.set(1, 0, 0); cright.normalize();
+    const people: { who: string; x: number; y: number; z: number; half: number; h: number }[] = [];
+    const add = (who: string, d0: HeroDir | null | undefined) => { if (!d0) return; const d = stand(d0, s, c), a = d.at!, sc = 1.06 * (d.scale ?? 1); people.push({ who, x: a[0], y: a[1], z: a[2], half: 0.3 * sc, h: 1.8 * sc }); };
+    add("narrator", typeof s.hero === "function" ? s.hero(c) : s.hero);
+    if (s.cast) s.cast(c).forEach((d) => add(d.who ?? "cast", d));
+    const env = R.sets[s.set];
+    try { if (env.reset) env.reset(T); if (s.act) s.act(c, probe); } catch { /* reported by the caption planner */ }
+    if (R.crowd) for (const e of R.crowd.take()) { if (e.mode === "fall") continue; const sc = e.scale ?? 1; people.push({ who: e.mode === "sit" ? "extra (sitting)" : "extra", x: e.x, y: e.y ?? 0, z: e.z, half: 0.2 * sc, h: 1.6 * sc }); }
+    if (!people.length) return out;
+    env.group.updateMatrixWorld(true); let seen = 0;
+    env.group.traverse((o) => {
+      const m = o as THREE.Mesh & { isInstancedMesh?: boolean };
+      if (!m.isMesh || m.isInstancedMesh || !m.geometry) return;
+      for (let q: THREE.Object3D | null = m; q && q !== env.group; q = q.parent) if (!q.visible) return;   // the set itself is hidden while another set is on screen
+      const mm = m.material as THREE.Material & { opacity?: number; transparent?: boolean };
+      if (mm && mm.transparent && (mm.opacity ?? 1) < 0.5) return;                       // glows, beams, haze
+      if (!m.geometry.boundingBox) m.geometry.computeBoundingBox();
+      cbox.copy(m.geometry.boundingBox!).applyMatrix4(m.matrixWorld); cbox.getSize(csize);
+      if (csize.x > 16 || csize.z > 16 || csize.y > 30) return;                          // ground, room shells, backdrops, sky
+      seen++;
+      for (const p of people) {
+        if (cbox.max.y < p.y + 0.3 || cbox.min.y > p.y + p.h * 0.85) continue;           // under the feet (floor, rug, platform) or above the head
+        // clip the footprint segment P - half*right .. P + half*right against the box on the ground plan
+        let u0 = -p.half, u1 = p.half; let ok = true;
+        for (const [o0, d0, lo, hi] of [[p.x, cright.x, cbox.min.x, cbox.max.x], [p.z, cright.z, cbox.min.z, cbox.max.z]] as [number, number, number, number][]) {
+          if (Math.abs(d0) < 1e-6) { if (o0 < lo || o0 > hi) { ok = false; break; } continue; }
+          let a = (lo - o0) / d0, b = (hi - o0) / d0; if (a > b) [a, b] = [b, a];
+          u0 = Math.max(u0, a); u1 = Math.min(u1, b); if (u0 >= u1) { ok = false; break; }
+        }
+        if (!ok || u1 - u0 < 0.06) continue;
+        let name = ""; for (let q: THREE.Object3D | null = m; q && !name; q = q.parent) name = q.name;
+        out.push({ cue: s.cue, t: Number(T.toFixed(2)), who: p.who, overlap: Number((u1 - u0).toFixed(2)), what: `${name || "object"} ${csize.x.toFixed(1)}x${csize.y.toFixed(1)}x${csize.z.toFixed(1)} m at (${((cbox.min.x + cbox.max.x) / 2).toFixed(1)}, ${((cbox.min.z + cbox.max.z) / 2).toFixed(1)}), top ${cbox.max.y.toFixed(2)} m` });
+      }
+    });
+    if ((globalThis as { __colDebug?: boolean }).__colDebug) console.warn(`col ${s.cue} t=${T.toFixed(1)}: ${people.length} people, ${seen} objects tested, ${out.length} hits; first person at (${people[0].x.toFixed(1)}, ${people[0].z.toFixed(1)})`);
+    return out;
+  };
+  const collide = (): Hit[] => {
+    const best = new Map<string, Hit>();
+    shots.forEach((sh, i) => { for (const u of [0.12, 0.5, 0.88]) { let hits: Hit[] = []; try { hits = collideAt(i, sh.t0 + u * (shotEnd(i) - sh.t0)); } catch (e) { const key = `col|${i}`; if (!warned.has(key)) { warned.add(key); console.warn(`reel "${def.id}" shot "${sh.s.cue}": overlap check failed (${(e as Error).message})`); } } for (const h of hits) { const key = `${h.cue}|${h.who}|${h.what}`, old = best.get(key); if (!old || h.overlap > old.overlap) best.set(key, h); } } });
+    return [...best.values()].sort((a, b) => a.t - b.t);
+  };
   const slots = new Map<number, CapSlot>();
   /** one caption position for the whole shot, chosen so that it covers no head at any of 7 moments spread over the shot */
   const slotFor = (i: number): CapSlot => {
@@ -615,9 +666,10 @@ export function makeReelWorld(def: ReelDef): World & { labels: Label[]; duration
     }
     slots.set(i, best); return best;
   };
-  const w: World & { labels: Label[]; duration: number; shotTimes: number[]; capSlot: (T: number) => CapSlot } = {
+  const w: World & { labels: Label[]; duration: number; shotTimes: number[]; capSlot: (T: number) => CapSlot; collide: () => Hit[] } = {
     root: R.root, fog, bloom: { intensity: 0.75, threshold: 0.8, radius: 0.62 }, exposure: 1, labels, duration: data.duration, shotTimes: shots.map((s) => s.t0),
     capSlot: (T: number) => slotFor(shotAt(T)),
+    collide,
     update(T, camera) {
       const i = shotAt(T);
       slotFor(i); // plan the captions before the real frame is set up: planning runs the shot at other moments

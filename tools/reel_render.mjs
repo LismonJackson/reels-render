@@ -5,6 +5,8 @@
 //     --every 6              ... or one still every N seconds (plus one just after every shot cut with --cuts)
 //     --cuts                 stills 0.6 s after every shot cut (best way to review a reel)
 //     --plan                 draw nothing: print the caption position chosen for each shot
+//     --cast a,b:prop,c      no reel id needed: a sheet of characters from engine/src/reel/characters.ts, each in six poses
+//     --collide              draw nothing: list characters standing in the same space as an object (table, crate, wall)
 //     --q draft|high         draft: 3D at 720x1280, scaled to 1080x1920 (default); high: 3D at 1080x1920
 //     --fps 12.5|25|30|60    unique frames per second (default 12.5 = animation on twos; assemble blends that to 25).
 //                            25 and 30 keep the characters on twos; 50 and 60 redraw them every frame
@@ -35,7 +37,7 @@ const argv = process.argv.slice(2);
 const id0 = argv.find((a) => !a.startsWith("--"));
 const opt = (k, d) => { const i = argv.indexOf("--" + k); return i < 0 ? d : argv[i + 1]; };
 const flag = (k) => argv.includes("--" + k);
-if (!id0) { console.error("usage: node tools/reel_render.mjs <reel id | world id> [--stills ..|--cuts|--every N] [--q draft|high] [--fps 12.5|25|30|60] [--workers N]"); process.exit(2); }
+if (!id0 && !argv.includes("--cast")) { console.error("usage: node tools/reel_render.mjs <reel id | world id> [--stills ..|--cuts|--every N] [--q draft|high] [--fps 12.5|25|30|60] [--workers N]"); process.exit(2); }
 
 const QUALITY = {
   still: { w: 540, h: 960, outW: 540, outH: 960, jpeg: 0.88, heroK: 1.1, shadow: 1024 },
@@ -94,16 +96,24 @@ async function openPage(port, worldId, label, n) {
       ...(process.env.REEL_GL ? process.env.REEL_GL.split(" ") : ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"]), "--disable-background-timer-throttling", `--window-size=${q.outW},${q.outH}`] });
   const page = await browser.newPage();
   page.on("pageerror", (e) => console.error(`[${label}] PAGE ERROR: ${e.message}`));
-  page.on("console", (m) => { const t = m.text(); if ((m.type() === "error" || m.type() === "warning") && !/404|GPU stall|WebGL-|Automatic fallback/.test(t)) console.error(`[${label}] ${m.type()}: ${t.slice(0, 400)}`); });
+  page.on("console", (m) => { const t = m.text(); if ((m.type() === "error" || m.type() === "warning" || m.type() === "warn") && !/404|GPU stall|WebGL-|Automatic fallback/.test(t)) console.error(`[${label}] ${m.type()}: ${t.slice(0, 400)}`); });
   await page.goto(`http://127.0.0.1:${port}/`);
   await page.evaluate((p) => { globalThis.__props = p; }, { post: { heroK: q.heroK, shadow: q.shadow } });
-  const info = await page.evaluate((id, q) => fastInit(id, q), worldId, q);
+  const info = worldId ? await page.evaluate((id, q) => fastInit(id, q), worldId, q) : {};
   return { browser, page, info };
 }
 
 const js = await bundle();
 const srv = await serve();
 const port = srv.address().port;
+if (opt("cast") !== undefined) { // a sheet of new characters, each in six poses (no reel needed)
+  const { browser, page } = await openPage(port, null, "cast");
+  const b64 = await page.evaluate((n) => fastCast(n), opt("cast").split(","));
+  const out = opt("out", path.resolve(here, "..", "out", "cast_sheet.jpg")); fs.mkdirSync(path.dirname(out), { recursive: true });
+  fs.writeFileSync(out, Buffer.from(b64, "base64"));
+  console.log(`RESULT: PASS | cast sheet | ${out}`);
+  await browser.close(); srv.close(); process.exit(0);
+}
 // a reel id is one that has a voice track in engine/public/reels/<id>/; anything else is a plain world id
 const wid = id0.startsWith("reel-") ? id0 : fs.existsSync(path.join(eng, "public/reels", id0, "cues.json")) ? "reel-" + id0 : id0;
 const probe = await openPage(port, wid, "probe");
@@ -116,6 +126,12 @@ if (flag("plan")) { // draws nothing: prints where the captions will sit in each
   const name = (s) => (s.two ? (s.cx > 0.5 ? "R" : "L") + (s.w < 0.55 ? "n" : "") : "C") + (s.cy === 0.745 ? "" : "@" + s.cy);
   const moved = sl.filter((s) => s.two || s.cy !== 0.745).length;
   console.log(`RESULT: PASS | ${slug} | ${sl.length} shots, captions moved off a head in ${moved} | ` + sl.map(name).join(" "));
+  await probe.browser.close(); srv.close(); process.exit(0);
+}
+if (flag("collide")) { // draws nothing: lists characters that stand in the same space as an object (look at each with --stills <t>)
+  const hits = await probe.page.evaluate((dbg) => { globalThis.__colDebug = dbg; return fastCollide(); }, flag("debug"));
+  console.log(`RESULT: ${hits.length ? "CHECK" : "PASS"} | ${slug} | ${hits.length} overlap(s) between a character and an object`);
+  for (const h of hits) console.log(`  ${String(h.t).padStart(6)} s  shot "${h.cue}": ${h.who} overlaps ${h.what} by ${h.overlap} m`);
   await probe.browser.close(); srv.close(); process.exit(0);
 }
 const outDir = path.join(eng, "out", "reels", slug);

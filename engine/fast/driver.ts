@@ -1,6 +1,9 @@
 // Fast renderer: the same worlds and kit as the Remotion path, drawn in a plain page with no React and no
 // screenshot round-trip. The 3D runs at an internal size (q.w x q.h) and is scaled up onto a 2D canvas at the
 // delivery size, where captions and overlays are drawn sharp. Built for software WebGL (no GPU).
+import { CAST } from "../src/reel/characters";
+import { drawWorldHero, HeroDesign } from "../src/kit/heroWorlds";
+import { Pen } from "../src/kit/toon";
 import * as THREE from "three";
 import { EffectComposer, RenderPass, EffectPass, BloomEffect, ToneMappingEffect, ToneMappingMode, VignetteEffect, BlendFunction, Effect, Pass } from "postprocessing";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
@@ -125,4 +128,31 @@ function fastSlots() {
   const rw = S.world as World & { shotTimes?: number[]; capSlot?: (T: number) => CapSlot };
   return (rw.shotTimes ?? []).map((t) => ({ t, ...(rw.capSlot ? rw.capSlot(t + 0.01) : { cx: 0.5, cy: 0.745, w: 0.86, two: false }) }));
 }
-Object.assign(globalThis, { fastInit, fastFrame, fastTime, fastSlots, fastWorlds: () => Object.keys(WORLDS) });
+/** A sheet of characters from reel/characters.ts, each in six poses, on plain paper: for checking a new character before it is used.
+ *  names: "tesla", or "tesla:lantern" to put a prop in the hand. Needs no world. */
+function fastCast(names: string[]) {
+  const POSES: Partial<Parameters<typeof drawWorldHero>[1]>[] = [
+    { expr: "smile", arm: 0, look: 0.2 }, { expr: "wow", arm: 0.95, vis: "A", look: 0.6 }, { pose: "point", expr: "focus", look: -0.7 },
+    { pose: "handsUp", expr: "shock", look: 0 }, { pose: "crossedArms", expr: "skeptic", look: 0.4 }, { facing: "back", look: 0 },
+  ];
+  const k = 0.42, cw = Math.round(1000 * k), ch = Math.round(1100 * k), lab = 46;
+  const cv = document.createElement("canvas"); cv.width = cw * POSES.length; cv.height = (ch + lab) * names.length;
+  const g = cv.getContext("2d")!; g.fillStyle = "#e9e4da"; g.fillRect(0, 0, cv.width, cv.height);
+  names.forEach((spec, r) => {
+    const [name, prop] = spec.split(":"), make = (CAST as Record<string, (p?: never) => HeroDesign>)[name];
+    if (!make) throw new Error(`no character "${name}" (have: ${Object.keys(CAST).join(", ")})`);
+    const design = prop ? make(prop as never) : make(), y0 = r * (ch + lab);
+    g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = "#d8d1c2"; g.fillRect(0, y0 + Math.round((100 + 972) * k), cv.width, 3);   // the ground line
+    POSES.forEach((po, c) => { g.save(); g.setTransform(k, 0, 0, k, c * cw + 200 * k, y0 + 100 * k); drawWorldHero(new Pen(g), { outfit: "custom", design, t: 0.4 + c * 0.7, ...po }); g.restore(); });
+    g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = "#241726"; g.font = "700 26px Montserrat, Arial, sans-serif"; g.textBaseline = "middle";
+    g.fillText(spec + "   (standing · talking · pointing · shock · arms crossed · from behind)", 16, y0 + ch + lab / 2);
+  });
+  return cv.toDataURL("image/jpeg", 0.92).split(",")[1];
+}
+function fastCollide() {
+  if (!S) throw new Error("fastInit first");
+  const rw = S.world as World & { collide?: () => unknown[] };
+  if (!rw.collide) throw new Error("this world has no overlap check (not a reel)");
+  return rw.collide();
+}
+Object.assign(globalThis, { fastInit, fastFrame, fastTime, fastSlots, fastCollide, fastCast, fastWorlds: () => Object.keys(WORLDS) });
