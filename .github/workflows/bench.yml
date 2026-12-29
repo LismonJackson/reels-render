@@ -40,7 +40,7 @@ jobs:
               ( REEL_PIN="$pin" REEL_NO_BUILD=1 node tools/reel_render.mjs "${ids[$k]}" --q high --fps 60 --workers 1 --from 8 --to 8.25 --out "/tmp/b_$k.mp4" > "logs/bench_${label}_$k.log" 2>&1 || echo "FAILED" >> "logs/bench_${label}_$k.log" ) &
             done
             wait; t1=$(date +%s.%N)
-            fr=$(( n * 15 )); bad=$(grep -l -E "FAILED|rror" logs/bench_${label}_*.log | wc -l)
+            fr=$(( n * 15 )); bad=$( { grep -l -E "FAILED|rror" logs/bench_${label}_*.log || true; } | wc -l)
             python3 -c "print(f'$label: $n browser(s), $fr frames in {$t1-$t0:.1f} s wall = {$fr/($t1-$t0):.2f} frames/s including start-up; failed: $bad')" | tee -a "$R"
             for k in $(seq 0 $((n - 1))); do rm -rf "engine/out/reels/${ids[$k]}/seg_high_60"; done
           }

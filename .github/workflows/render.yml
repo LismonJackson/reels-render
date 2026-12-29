@@ -24,6 +24,9 @@ on:
         description: "render the listed reels again and replace their files in the release"
         type: boolean
         default: false
+      pin:
+        description: "auto = one CPU core per browser"
+        default: ""
   push:
     branches: [main]
     paths: [".github/run/render.json"]
@@ -50,6 +53,7 @@ jobs:
       tag: ${{ steps.p.outputs.tag }}
       force: ${{ steps.p.outputs.force }}
       after: ${{ steps.p.outputs.after }}
+      pin: ${{ steps.p.outputs.pin }}
     steps:
       - uses: actions/checkout@v4
       - id: p
@@ -59,6 +63,7 @@ jobs:
           IN_TAG: ${{ inputs.tag }}
           IN_FRESH: ${{ inputs.fresh }}
           IN_FORCE: ${{ inputs.force }}
+          IN_PIN: ${{ inputs.pin }}
         run: |
           python3 - <<'PY'
           import glob, json, os
@@ -70,10 +75,11 @@ jobs:
           fresh = bool(req.get("fresh")) if push else os.environ.get("IN_FRESH") == "true"
           force = bool(req.get("force")) if push else os.environ.get("IN_FORCE") == "true"
           after = str(req.get("after_run", "")) if push else ""   # an earlier run whose copy of the same reel must land first
+          pin = str(req.get("pin", "")) if push else os.environ.get("IN_PIN", "")   # "auto": one CPU core per browser
           if not ids:
               ids = sorted(os.path.basename(p)[:-3] for p in glob.glob("engine/src/reel/reels/*.ts") if not os.path.basename(p).startswith("_"))
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-              f.write(f"matrix={json.dumps(ids)}\nfps={fps}\ntag={tag}\nfresh={'1' if fresh else '0'}\nforce={'1' if force else '0'}\nafter={after}\n")
+              f.write(f"matrix={json.dumps(ids)}\nfps={fps}\ntag={tag}\nfresh={'1' if fresh else '0'}\nforce={'1' if force else '0'}\nafter={after}\npin={pin}\n")
           print(len(ids), "reels |", fps, "fps | release", tag, "| fresh" if fresh else "")
           PY
       - name: Release
@@ -104,6 +110,7 @@ jobs:
       ID: ${{ matrix.id }}
       FORCE: ${{ needs.plan.outputs.force }}
       AFTER: ${{ needs.plan.outputs.after }}
+      PIN: ${{ needs.plan.outputs.pin }}
     steps:
       - uses: actions/checkout@v4
       - name: Already in the release?
