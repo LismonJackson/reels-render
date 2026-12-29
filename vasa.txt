@@ -1,3 +1,11 @@
-reel vasa | commit 6b36c342153463f28541ba7198b6743f1ca1c581 | run 3 | 3951 s on 4 cores
-RESULT: PASS | out/final/vasa.mp4 | 1080x1920 h264 60/1 fps yuv420p tv bt709 | aac 48000 Hz | 98.6 s | 72.3 MB | -14.0 LUFS, peak -1.5 dBFS
-frames: 5913, in the file, 5901 differ from the frame before
+reel vasa | commit 77a6d804f42dd199ea87103e11bda1dc60d087db | run 4 | ? s on 4 cores
+RESULT: PASS | /home/runner/work/reels-render/reels-render/engine/out/reels/vasa/video.mp4 | 98.6 s @ 60 fps | 46.8 min
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5575b986e080] moov atom not found
+out/final/vasa.mp4: Invalid data found when processing input
+frames:  in the file,  differ from the frame before
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x555f3bd7a080] moov atom not found
+out/final/vasa.mp4: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55f477c7ef00] moov atom not found
+[in#0 @ 0x55f477c7ec40] Error opening input: Invalid data found when processing input
+Error opening input file out/final/vasa.mp4.
+Error opening input files: Invalid data found when processing input
