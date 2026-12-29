@@ -1,1 +1,1 @@
-{ "ids": "", "fps": "60", "tag": "reels-60fps", "fresh": true, "force": false, "note": "all 30 reels, 1080x1920 at 60 fps, llvmpipe software drawing, colour fix" }
+{ "ids": "tesla vasa", "fps": "60", "tag": "reels-60fps", "fresh": false, "force": false, "note": "second attempt for two reels whose first jobs are running far longer than the others" }
