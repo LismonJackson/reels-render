@@ -1,14 +1,13 @@
-run 3, commit 46968061c9133e6aebbed4fa85f8cf6abc9c17fc
+run 4, commit 62b5a271f24a2dfed2a5ad3e73501801ead90f8a
 ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers
 Google Chrome 159.0.8154.58 
-4 cpus:  AMD EPYC 9V74 80-Core Processor
-Mem:              15           1          11           0           3          13
-one_free: 1 browser(s), 15 frames in 46.0 s wall = 0.33 frames/s including start-up; failed: 0
-two_free: 2 browser(s), 30 frames in 82.1 s wall = 0.37 frames/s including start-up; failed: 0
-four_free: 4 browser(s), 60 frames in 172.3 s wall = 0.35 frames/s including start-up; failed: 0
-four_pinned: 4 browser(s), 60 frames in 362.0 s wall = 0.17 frames/s including start-up; failed: 0
-two_pinned_pairs: 2 browser(s), 30 frames in 148.2 s wall = 0.20 frames/s including start-up; failed: 0
-two_pinned_single: 2 browser(s), 30 frames in 171.5 s wall = 0.17 frames/s including start-up; failed: 0
+4 cpus:  AMD EPYC 9V45 96-Core Processor
+Mem:              15           1          10           0           3          13
+llvmpipe driver file: /usr/share/vulkan/icd.d/lvp_icd.json
+builtin_1: 1 browser(s), 15 frames in 36.4 s wall = 0.41 frames/s including start-up; failed: 0 | graphics: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+llvmpipe_1: 1 browser(s), 15 frames in 10.9 s wall = 1.38 frames/s including start-up; failed: 0 | graphics: ANGLE (Mesa, Vulkan 1.4.354 (llvmpipe (LLVM 22.1.2 256 bits) (0x00000000)), llvmpipe)
+llvmpipe_2: 2 browser(s), 30 frames in 17.2 s wall = 1.75 frames/s including start-up; failed: 0 | graphics: ANGLE (Mesa, Vulkan 1.4.354 (llvmpipe (LLVM 22.1.2 256 bits) (0x00000000)), llvmpipe)
+llvmpipe_4: 4 browser(s), 60 frames in 33.6 s wall = 1.79 frames/s including start-up; failed: 0 | graphics: ANGLE (Mesa, Vulkan 1.4.354 (llvmpipe (LLVM 22.1.2 256 bits) (0x00000000)), llvmpipe)
 --- colour range written by this ffmpeg (expect yuv420p,tv,bt709):
 yuv420p,tv,bt709,
 RESULT: PASS | /tmp/res/emu_quarter_second.mp4 | 1080x1920 h264 60/1 fps yuv420p tv bt709 | aac 48000 Hz | 0.2 s | 0.2 MB | -70.0 LUFS, peak -58.1 dBFS
