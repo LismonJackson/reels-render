@@ -1,0 +1,3 @@
+reel kola | commit 6b36c342153463f28541ba7198b6743f1ca1c581 | run 3 | 1965 s on 4 cores
+RESULT: PASS | out/final/kola.mp4 | 1080x1920 h264 60/1 fps yuv420p tv bt709 | aac 48000 Hz | 103.9 s | 47.2 MB | -14.1 LUFS, peak -1.3 dBFS
+frames: 6232, in the file, 5506 differ from the frame before
