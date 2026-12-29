@@ -1,0 +1,3 @@
+reel tesla | commit 6b36c342153463f28541ba7198b6743f1ca1c581 | run 3 | 4467 s on 4 cores
+RESULT: PASS | out/final/tesla.mp4 | 1080x1920 h264 60/1 fps yuv420p tv bt709 | aac 48000 Hz | 90.2 s | 85.6 MB | -14.2 LUFS, peak -1.5 dBFS
+frames: 5412, in the file, 5407 differ from the frame before
