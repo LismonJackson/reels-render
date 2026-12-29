@@ -48,7 +48,7 @@ jobs:
           n=0; bad=0
           for f in $(find in -name '*.mp4' | sort); do
             id=$(basename "$f" .mp4)
-            v=$(ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate,pix_fmt,color_range,color_space -of csv=p=0 "$f")
+            v=$(ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate,pix_fmt,color_range,color_space -of csv=p=0 "$f" | head -1 | sed 's/,*$//')
             a=$(ffprobe -v error -select_streams a:0 -show_entries stream=codec_name,sample_rate -of csv=p=0 "$f")
             d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
             total=$(ffprobe -v error -count_packets -select_streams v:0 -show_entries stream=nb_read_packets -of csv=p=0 "$f")
