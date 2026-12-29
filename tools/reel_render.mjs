@@ -62,7 +62,7 @@ function findChrome() {
 
 async function bundle() {
   const out = path.join(eng, "fast/dist/driver.js");
-  if (process.env.REEL_NO_BUILD && fs.existsSync(out)) return out; // parallel jobs share one bundle built beforehand
+  if (process.env.REEL_NO_BUILD && process.env.REEL_NO_BUILD !== "0" && fs.existsSync(out)) return out; // parallel jobs share one bundle built beforehand
   await esbuild.build({ entryPoints: [path.join(eng, "fast/driver.ts")], bundle: true, outfile: out, format: "iife", target: "chrome120",
     alias: { remotion: path.join(eng, "fast/shim-remotion.ts") }, logLevel: "error", define: { "process.env.NODE_ENV": '"production"' } });
   return out;

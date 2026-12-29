@@ -1,43 +1,47 @@
 # title: The night Tesla blacked out a town
 # mood: tension
 # source: https://en.wikipedia.org/wiki/Tesla_Experimental_Station
-@hook sfx=zap,thunder+0.3
-In {1899|eighteen ninety nine}, Nikola Tesla built a machine that made its own lightning.
-@hook2 sfx=boom
-Then it knocked out a whole town's power.
-@arrive
-He had come to Colorado Springs for the thin, dry mountain air.
-@arrive2 sfx=zap+0.8
-It was the perfect place to play with enormous voltages.
+@hook sfx=zap+2.2,thunder+2.6
+In {1899|eighteen ninety nine}, a man built a machine that made lightning. Real lightning. {135 feet|A hundred and thirty five feet} of it.
+@name sfx=boom+3.2
+His name was Nikola Tesla. And he switched it on next to a town full of sleeping people.
+@air sfx=wind
+He had come to Colorado Springs for one reason. The air. High, thin and dry.
+@volts sfx=zap+1.2
+Perfect for voltages nobody had tried before.
+@barn sfx=tick+0.6,tick+1.4,tick+2.2
+On a hill above the town he put up a wooden barn, with a tall mast through the roof.
 @coil sfx=riser
-Inside a wooden barn, he built the largest Tesla coil ever made, about {49|forty nine} feet across.
-@coil2
-He called it his magnifying transmitter.
-@switch sfx=tick+1.3
-One night, he told his assistant to throw the switch, and hold it.
-@bolts sfx=zap,thunder+0.2,zap+1.6
-Bolts of artificial lightning, up to {135|a hundred and thirty five} feet long, leapt from the mast on the roof.
-@bolts2 sfx=thunder
-Millions of volts, cracking over the prairie.
-@town sfx=zap+2.5
-In town, strange things started to happen. Sparks jumped between people's feet and the ground.
-@bulbs sfx=ding+0.4
-Light bulbs glowed, even when they were switched off.
-@horses sfx=drum,drum+0.3,drum+0.6
-Horses bolted from their stable, shocked through their iron shoes.
-@butterfly sfx=ding
-Even butterflies were seen circling, with halos of blue fire on their wings.
-@dark 0.35 sfx=boom
-Then, silence. The lightning died.
-@furious
-Tesla was furious, until he found out why.
-@dynamo sfx=crackle,rumble
-He had knocked out a generator at the power station.
-@blackout sfx=boom
-Colorado Springs went dark.
+Inside, he wound the biggest coil of its kind ever built. {49|Forty nine} feet across.
+@switch sfx=tick+1.9,boom+2.0
+Then one evening, he ran it at full power.
+@fire sfx=crackle
+Blue fire crawled over the coil.
+@mast sfx=zap,thunder+0.4
+Then the mast began throwing bolts into the sky.
+@million sfx=thunder,zap+1.2,rumble+1.5
+Millions of volts. Thunder rolled across the prairie.
+@town sfx=zap+2.6,zap+3.4
+Down in town, people told strange stories. Sparks snapped between their shoes and the ground.
+@taps sfx=zap+0.5
+Water taps spat sparks.
+@bulbs sfx=ding+0.6
+Light bulbs near the lab glowed while they were switched off.
+@horses sfx=zap+0.4,drum+1.4,drum+1.7,drum+2.0
+Horses got shocks through their iron shoes, and bolted.
+@butterfly sfx=ding+0.6
+Even butterflies were said to circle with blue fire on their wings.
+@dark 0.4 sfx=boom
+And then, in the middle of it all, the lightning stopped. The lab went dark.
+@furious sfx=tick+0.3
+Tesla was furious. Who had cut his power?
+@dynamo sfx=crackle+1.2,rumble+1.4
+Nobody had. His own machine had burned out a generator at the town's power station.
 @six sfx=crackle
-By his own later account, he burned out dynamos in a power house six miles away, more than once.
-@end sfx=wind
-Tesla left the following winter. The lab was torn down in {1904|nineteen oh four}, and its contents were auctioned to pay his debts.
-@last sfx=thunder+1
-But for a few months, on a hill in Colorado, one man made his own thunderstorms.
+Years later he wrote that it happened more than once, to dynamos six miles away.
+@gone sfx=wind
+By January he was gone.
+@torn sfx=tick+0.8
+The barn was torn down in {1904|nineteen oh four} to pay his debts.
+@end sfx=thunder+2.4
+But for a few months, a town in Colorado lived next door to a man who made his own thunderstorms.

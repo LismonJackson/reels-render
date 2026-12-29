@@ -8,20 +8,24 @@ const IRON = () => mat("#3a3f46", { metal: 0.7, rough: 0.45 }), COPPER = () => m
 
 /** A big knife switch on a slate panel, on a timber post: `arm` swings on its hinge. open(0) = lifted, open(1)... use setSwitch(). */
 export function knifeSwitch() {
-  const g = new THREE.Group();
-  g.add(block(0.22, 1.25, 0.22, WOOD("#6a4c34")));                                                   // post
-  const panel = box(0.62, 0.86, 0.07, mat("#4a4f58", { rough: 0.6 })); panel.position.set(0, 1.55, 0.12); g.add(panel);
-  for (const y of [1.28, 1.82]) for (const x of [-0.14, 0.14]) g.add(at(box(0.07, 0.13, 0.1, COPPER()), x, y, 0.2));   // jaws (bottom) and hinge blocks (top)
-  const arm = new THREE.Group(); arm.position.set(0, 1.82, 0.22);                                     // hinge at the top
-  for (const x of [-0.14, 0.14]) arm.add(at(box(0.035, 0.62, 0.05, COPPER()), x, -0.29, 0.03));         // two blades
-  arm.add(at(box(0.36, 0.05, 0.05, mat("#2a2a30")), 0, -0.56, 0.05));                                 // cross bar
-  const handle = cyl(0.045, 0.045, 0.26, WOOD("#3a2618"), 10); handle.rotation.x = Math.PI / 2; handle.position.set(0, -0.56, 0.2); arm.add(handle);
+  const g = new THREE.Group(), dark = mat("#2a2a30");
+  g.add(block(0.22, 1.0, 0.22, WOOD("#6a4c34")));                                                    // post
+  const panel = box(0.62, 0.9, 0.07, mat("#4a4f58", { rough: 0.6 })); panel.position.set(0, 0.98, 0.12); g.add(panel);
+  for (const y of [0.64, 1.2]) for (const x of [-0.14, 0.14]) g.add(at(box(0.07, 0.13, 0.1, COPPER()), x, y, 0.2));   // hinge blocks (bottom) and jaws (top)
+  const arm = new THREE.Group(); arm.position.set(0, 0.64, 0.22);                                     // hinge at the bottom: the lever is thrown up into the jaws
+  for (const x of [-0.14, 0.14]) arm.add(at(box(0.035, 0.6, 0.05, COPPER()), x, 0.28, 0.03));          // two blades
+  arm.add(at(box(0.4, 0.05, 0.05, dark), 0, 0.5, 0.05));                                              // cross bar
+  const handle = cyl(0.04, 0.04, 0.3, WOOD("#3a2618"), 10); handle.rotation.z = Math.PI / 2; handle.position.set(0.33, 0.5, 0.05); arm.add(handle);   // grip out to the side
+  arm.add(at(sph(0.05, WOOD("#3a2618"), 10), 0.48, 0.5, 0.05));
   g.add(arm);
-  for (const x of [-0.14, 0.14]) g.add(bar(V(x, 1.22, 0.16), V(x * 2.2, 0.2, 0.05), 0.022, mat("#1c1c20")));   // cables down to the floor
+  for (const x of [-0.14, 0.14]) g.add(bar(V(x, 0.58, 0.16), V(x * 2.2, 0.03, 0.05), 0.022, mat("#1c1c20")));   // cables down to the floor
   return Object.assign(sh(g), { arm });
 }
-/** k = 0 open (arm lifted out), k = 1 closed (blades in the jaws) */
-export const setSwitch = (s: { arm: THREE.Group }, k: number) => { s.arm.rotation.x = -1.15 * (1 - Math.max(0, Math.min(1, k))); };
+/** Throw angle of the open switch, and where the middle of its grip is in the switch's own frame for k = 0 (open) .. 1 (closed). */
+export const SWITCH_OPEN = 0.9;
+export const switchGrip = (k: number): [number, number, number] => { const th = SWITCH_OPEN * (1 - Math.max(0, Math.min(1, k))); return [0.34, 0.64 + 0.5 * Math.cos(th) - 0.05 * Math.sin(th), 0.22 + 0.5 * Math.sin(th) + 0.05 * Math.cos(th)]; };
+/** k = 0 open (lever tilted out toward the operator), k = 1 closed (blades up in the jaws) */
+export const setSwitch = (s: { arm: THREE.Group }, k: number) => { s.arm.rotation.x = SWITCH_OPEN * (1 - Math.max(0, Math.min(1, k))); };
 
 /** A cast-iron hand pump on a plank platform with a bucket under the spout: `lever` is the handle. */
 export function waterPump(color = "#2f5a4a") {
@@ -79,20 +83,24 @@ export const setDynamo = (d: { rotor: THREE.Group; smoke: THREE.Group; spark: TH
   d.smoke.children.forEach((s, i) => { const u = (T * 0.3 + i / 7) % 1; s.position.set(0.3 * Math.sin(i * 2.3 + T) * u, u * 1.9 * k, 0.25 * Math.cos(i * 1.7) * u); s.scale.setScalar(0.5 + 1.2 * u); });
 };
 
-/** A butterfly drawn large for the screen (about 18 cm across): two wings that flap, a body, and a soft glow for the "blue fire" (set halo.visible). */
+/** A butterfly drawn large for the screen (about 18 cm across): two outlined wings that flap, a body, and the "blue fire": a faint glow (halo.visible) and a bright point on each wing tip (tips). */
 export function butterfly(color = "#e8a23a") {
-  const g = new THREE.Group(), wm = mat(color, { double: true, rough: 0.7 });
-  const wings: THREE.Group[] = [];
+  const g = new THREE.Group(), wm = mat(color, { double: true, rough: 0.7 }), em = mat("#2a1a24", { double: true, rough: 0.8 });
+  const wings: THREE.Group[] = [], tips: THREE.Object3D[] = [];
   for (const s of [-1, 1]) {
     const piv = new THREE.Group();
-    const up = new THREE.Mesh(new THREE.CircleGeometry(0.055, 12), wm); up.scale.set(1, 1.25, 1); up.position.set(s * 0.05, 0.02, 0);
-    const lo = new THREE.Mesh(new THREE.CircleGeometry(0.04, 12), wm); lo.position.set(s * 0.04, -0.045, 0);
-    piv.add(up, lo); wings.push(piv); g.add(piv);
+    const wing = (r: number, sy: number, x: number, y: number) => {
+      const edge = new THREE.Mesh(new THREE.CircleGeometry(r + 0.009, 16), em); edge.scale.set(1, sy, 1); edge.position.set(s * x, y, 0); piv.add(edge);
+      for (const z of [0.002, -0.002]) { const c = new THREE.Mesh(new THREE.CircleGeometry(r, 16), wm); c.scale.set(1, sy, 1); c.position.set(s * x, y, z); piv.add(c); }
+    };
+    wing(0.06, 1.25, 0.06, 0.025); wing(0.042, 1, 0.046, -0.05);
+    const tip = sph(0.022, glowMat("#7fd0ff", 3, 1), 8); tip.position.set(s * 0.112, 0.075, 0); tip.visible = false; piv.add(tip); tips.push(tip);
+    wings.push(piv); g.add(piv);
   }
-  const body = cyl(0.008, 0.008, 0.09, mat("#241726"), 6); g.add(body);
-  const halo = sph(0.09, glowMat("#6fc8ff", 2.2, 0.35), 10); halo.visible = false; g.add(halo);
+  g.add(cyl(0.011, 0.011, 0.11, mat("#241726"), 6));
+  const halo = sph(0.1, glowMat("#4aa8ff", 1.2, 0.2), 12); halo.visible = false; g.add(halo);
   g.scale.setScalar(1.5);
-  return Object.assign(g, { wings, halo });
+  return Object.assign(g, { wings, halo, tips });
 }
 export const flap = (b: { wings: THREE.Group[] }, T: number, phase = 0) => { const a = 0.95 * Math.sin(T * 22 + phase); b.wings[0].rotation.y = a; b.wings[1].rotation.y = -a; };
 

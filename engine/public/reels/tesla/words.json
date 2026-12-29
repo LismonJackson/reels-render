@@ -2,1174 +2,1334 @@
 {
 "word": "In",
 "start": 0.35,
-"end": 0.47
+"end": 0.46
 },
 {
 "word": "1899,",
-"start": 0.47,
-"end": 1.66
-},
-{
-"word": "Nikola",
-"start": 1.94,
-"end": 2.42
-},
-{
-"word": "Tesla",
-"start": 2.42,
-"end": 2.97
-},
-{
-"word": "built",
-"start": 2.97,
-"end": 3.28
+"start": 0.46,
+"end": 1.64
 },
 {
 "word": "a",
-"start": 3.28,
-"end": 3.33
+"start": 1.95,
+"end": 2.01
+},
+{
+"word": "man",
+"start": 2.01,
+"end": 2.39
+},
+{
+"word": "built",
+"start": 2.39,
+"end": 2.67
+},
+{
+"word": "a",
+"start": 2.67,
+"end": 2.7
 },
 {
 "word": "machine",
-"start": 3.33,
-"end": 3.97
+"start": 2.7,
+"end": 3.27
 },
 {
 "word": "that",
-"start": 3.97,
-"end": 4.11
+"start": 3.27,
+"end": 3.41
 },
 {
 "word": "made",
-"start": 4.11,
-"end": 4.36
-},
-{
-"word": "its",
-"start": 4.36,
-"end": 4.52
-},
-{
-"word": "own",
-"start": 4.52,
-"end": 4.79
+"start": 3.41,
+"end": 3.67
 },
 {
 "word": "lightning.",
-"start": 4.79,
-"end": 5.28,
+"start": 3.67,
+"end": 4.21,
+"eos": true
+},
+{
+"word": "Real",
+"start": 4.565,
+"end": 4.935
+},
+{
+"word": "lightning.",
+"start": 4.935,
+"end": 5.515,
+"eos": true
+},
+{
+"word": "135 feet",
+"start": 5.864,
+"end": 7.504
+},
+{
+"word": "of",
+"start": 7.504,
+"end": 7.594
+},
+{
+"word": "it.",
+"start": 7.594,
+"end": 7.734,
+"eos": true
+},
+{
+"word": "His",
+"start": 8.087,
+"end": 8.267
+},
+{
+"word": "name",
+"start": 8.267,
+"end": 8.577
+},
+{
+"word": "was",
+"start": 8.577,
+"end": 8.767
+},
+{
+"word": "Nikola",
+"start": 8.767,
+"end": 9.207
+},
+{
+"word": "Tesla.",
+"start": 9.207,
+"end": 9.787,
+"eos": true
+},
+{
+"word": "And",
+"start": 10.138,
+"end": 10.258
+},
+{
+"word": "he",
+"start": 10.258,
+"end": 10.338
+},
+{
+"word": "switched",
+"start": 10.338,
+"end": 10.728
+},
+{
+"word": "it",
+"start": 10.728,
+"end": 10.818
+},
+{
+"word": "on",
+"start": 10.818,
+"end": 11.008
+},
+{
+"word": "next",
+"start": 11.008,
+"end": 11.248
+},
+{
+"word": "to",
+"start": 11.248,
+"end": 11.358
+},
+{
+"word": "a",
+"start": 11.358,
+"end": 11.398
+},
+{
+"word": "town",
+"start": 11.398,
+"end": 11.858
+},
+{
+"word": "full",
+"start": 11.858,
+"end": 12.178
+},
+{
+"word": "of",
+"start": 12.178,
+"end": 12.258
+},
+{
+"word": "sleeping",
+"start": 12.258,
+"end": 12.758
+},
+{
+"word": "people.",
+"start": 12.758,
+"end": 13.218,
+"eos": true
+},
+{
+"word": "He",
+"start": 13.573,
+"end": 13.643
+},
+{
+"word": "had",
+"start": 13.643,
+"end": 13.743
+},
+{
+"word": "come",
+"start": 13.743,
+"end": 14.023
+},
+{
+"word": "to",
+"start": 14.023,
+"end": 14.113
+},
+{
+"word": "Colorado",
+"start": 14.113,
+"end": 14.823
+},
+{
+"word": "Springs",
+"start": 14.823,
+"end": 15.383
+},
+{
+"word": "for",
+"start": 15.383,
+"end": 15.483
+},
+{
+"word": "one",
+"start": 15.483,
+"end": 15.763
+},
+{
+"word": "reason.",
+"start": 15.763,
+"end": 16.223,
+"eos": true
+},
+{
+"word": "The",
+"start": 16.575,
+"end": 16.805
+},
+{
+"word": "air.",
+"start": 16.805,
+"end": 17.245,
+"eos": true
+},
+{
+"word": "High,",
+"start": 17.594,
+"end": 17.844
+},
+{
+"word": "thin",
+"start": 17.844,
+"end": 18.134
+},
+{
+"word": "and",
+"start": 18.134,
+"end": 18.254
+},
+{
+"word": "dry.",
+"start": 18.254,
+"end": 18.754,
+"eos": true
+},
+{
+"word": "Perfect",
+"start": 19.1,
+"end": 19.55
+},
+{
+"word": "for",
+"start": 19.55,
+"end": 19.68
+},
+{
+"word": "voltages",
+"start": 19.68,
+"end": 20.5
+},
+{
+"word": "nobody",
+"start": 20.66,
+"end": 21.18
+},
+{
+"word": "had",
+"start": 21.18,
+"end": 21.31
+},
+{
+"word": "tried",
+"start": 21.31,
+"end": 21.66
+},
+{
+"word": "before.",
+"start": 21.66,
+"end": 22.25,
+"eos": true
+},
+{
+"word": "On",
+"start": 22.597,
+"end": 22.727
+},
+{
+"word": "a",
+"start": 22.727,
+"end": 22.767
+},
+{
+"word": "hill",
+"start": 22.767,
+"end": 23.147
+},
+{
+"word": "above",
+"start": 23.147,
+"end": 23.417
+},
+{
+"word": "the",
+"start": 23.417,
+"end": 23.507
+},
+{
+"word": "town",
+"start": 23.507,
+"end": 23.937
+},
+{
+"word": "he",
+"start": 23.937,
+"end": 24.077
+},
+{
+"word": "put",
+"start": 24.077,
+"end": 24.277
+},
+{
+"word": "up",
+"start": 24.277,
+"end": 24.427
+},
+{
+"word": "a",
+"start": 24.427,
+"end": 24.457
+},
+{
+"word": "wooden",
+"start": 24.457,
+"end": 24.907
+},
+{
+"word": "barn,",
+"start": 24.907,
+"end": 25.427
+},
+{
+"word": "with",
+"start": 25.707,
+"end": 25.827
+},
+{
+"word": "a",
+"start": 25.827,
+"end": 25.877
+},
+{
+"word": "tall",
+"start": 25.877,
+"end": 26.337
+},
+{
+"word": "mast",
+"start": 26.337,
+"end": 26.797
+},
+{
+"word": "through",
+"start": 26.797,
+"end": 27.047
+},
+{
+"word": "the",
+"start": 27.047,
+"end": 27.127
+},
+{
+"word": "roof.",
+"start": 27.127,
+"end": 27.687,
+"eos": true
+},
+{
+"word": "Inside,",
+"start": 28.041,
+"end": 28.651
+},
+{
+"word": "he",
+"start": 28.651,
+"end": 28.821
+},
+{
+"word": "wound",
+"start": 28.821,
+"end": 29.151
+},
+{
+"word": "the",
+"start": 29.151,
+"end": 29.221
+},
+{
+"word": "biggest",
+"start": 29.221,
+"end": 29.691
+},
+{
+"word": "coil",
+"start": 29.691,
+"end": 30.091
+},
+{
+"word": "of",
+"start": 30.091,
+"end": 30.171
+},
+{
+"word": "its",
+"start": 30.171,
+"end": 30.301
+},
+{
+"word": "kind",
+"start": 30.301,
+"end": 30.851
+},
+{
+"word": "ever",
+"start": 30.851,
+"end": 31.081
+},
+{
+"word": "built.",
+"start": 31.081,
+"end": 31.521,
+"eos": true
+},
+{
+"word": "49",
+"start": 31.871,
+"end": 32.451
+},
+{
+"word": "feet",
+"start": 32.451,
+"end": 32.711
+},
+{
+"word": "across.",
+"start": 32.711,
+"end": 33.361,
 "eos": true
 },
 {
 "word": "Then",
-"start": 5.629,
-"end": 5.769
+"start": 33.714,
+"end": 33.844
+},
+{
+"word": "one",
+"start": 33.844,
+"end": 34.084
+},
+{
+"word": "evening,",
+"start": 34.084,
+"end": 34.574
+},
+{
+"word": "he",
+"start": 34.654,
+"end": 34.784
+},
+{
+"word": "ran",
+"start": 34.784,
+"end": 35.064
 },
 {
 "word": "it",
-"start": 5.769,
-"end": 5.839
+"start": 35.064,
+"end": 35.194
 },
 {
-"word": "knocked",
-"start": 5.839,
-"end": 6.209
+"word": "at",
+"start": 35.194,
+"end": 35.304
 },
 {
-"word": "out",
-"start": 6.209,
-"end": 6.339
-},
-{
-"word": "a",
-"start": 6.339,
-"end": 6.369
-},
-{
-"word": "whole",
-"start": 6.369,
-"end": 6.649
-},
-{
-"word": "town's",
-"start": 6.649,
-"end": 7.089
+"word": "full",
+"start": 35.304,
+"end": 35.604
 },
 {
 "word": "power.",
-"start": 7.089,
-"end": 7.669,
+"start": 35.604,
+"end": 36.204,
 "eos": true
 },
 {
-"word": "He",
-"start": 8.015,
-"end": 8.075
+"word": "Blue",
+"start": 36.55,
+"end": 36.77
 },
 {
-"word": "had",
-"start": 8.075,
-"end": 8.175
+"word": "fire",
+"start": 36.77,
+"end": 37.21
 },
 {
-"word": "come",
-"start": 8.175,
-"end": 8.425
+"word": "crawled",
+"start": 37.21,
+"end": 37.59
 },
 {
-"word": "to",
-"start": 8.425,
-"end": 8.525
-},
-{
-"word": "Colorado",
-"start": 8.525,
-"end": 9.155
-},
-{
-"word": "Springs",
-"start": 9.155,
-"end": 9.785
-},
-{
-"word": "for",
-"start": 9.785,
-"end": 9.895
+"word": "over",
+"start": 37.59,
+"end": 37.71
 },
 {
 "word": "the",
-"start": 9.895,
-"end": 9.985
+"start": 37.71,
+"end": 37.78
 },
 {
-"word": "thin,",
-"start": 9.985,
-"end": 10.465
-},
-{
-"word": "dry",
-"start": 10.465,
-"end": 10.895
-},
-{
-"word": "mountain",
-"start": 10.895,
-"end": 11.375
-},
-{
-"word": "air.",
-"start": 11.375,
-"end": 11.755,
+"word": "coil.",
+"start": 37.78,
+"end": 38.26,
 "eos": true
 },
 {
-"word": "It",
-"start": 12.103,
-"end": 12.193
-},
-{
-"word": "was",
-"start": 12.193,
-"end": 12.373
+"word": "Then",
+"start": 38.607,
+"end": 38.797
 },
 {
 "word": "the",
-"start": 12.373,
-"end": 12.453
-},
-{
-"word": "perfect",
-"start": 12.453,
-"end": 12.923
-},
-{
-"word": "place",
-"start": 12.923,
-"end": 13.253
-},
-{
-"word": "to",
-"start": 13.253,
-"end": 13.363
-},
-{
-"word": "play",
-"start": 13.363,
-"end": 13.663
-},
-{
-"word": "with",
-"start": 13.663,
-"end": 13.833
-},
-{
-"word": "enormous",
-"start": 13.833,
-"end": 14.363
-},
-{
-"word": "voltages.",
-"start": 14.363,
-"end": 15.183,
-"eos": true
-},
-{
-"word": "Inside",
-"start": 15.533,
-"end": 16.133
-},
-{
-"word": "a",
-"start": 16.133,
-"end": 16.183
-},
-{
-"word": "wooden",
-"start": 16.183,
-"end": 16.613
-},
-{
-"word": "barn,",
-"start": 16.613,
-"end": 17.093
-},
-{
-"word": "he",
-"start": 17.203,
-"end": 17.333
-},
-{
-"word": "built",
-"start": 17.333,
-"end": 17.593
-},
-{
-"word": "the",
-"start": 17.593,
-"end": 17.693
-},
-{
-"word": "largest",
-"start": 17.693,
-"end": 18.383
-},
-{
-"word": "Tesla",
-"start": 18.383,
-"end": 18.733
-},
-{
-"word": "coil",
-"start": 18.733,
-"end": 19.143
-},
-{
-"word": "ever",
-"start": 19.143,
-"end": 19.363
-},
-{
-"word": "made,",
-"start": 19.363,
-"end": 19.873
-},
-{
-"word": "about",
-"start": 20.193,
-"end": 20.473
-},
-{
-"word": "49",
-"start": 20.473,
-"end": 21.213
-},
-{
-"word": "feet",
-"start": 21.213,
-"end": 21.463
-},
-{
-"word": "across.",
-"start": 21.463,
-"end": 22.173,
-"eos": true
-},
-{
-"word": "He",
-"start": 22.522,
-"end": 22.622
-},
-{
-"word": "called",
-"start": 22.622,
-"end": 22.952
-},
-{
-"word": "it",
-"start": 22.952,
-"end": 23.022
-},
-{
-"word": "his",
-"start": 23.022,
-"end": 23.222
-},
-{
-"word": "magnifying",
-"start": 23.222,
-"end": 23.992
-},
-{
-"word": "transmitter.",
-"start": 23.992,
-"end": 24.742,
-"eos": true
-},
-{
-"word": "One",
-"start": 25.089,
-"end": 25.329
-},
-{
-"word": "night,",
-"start": 25.329,
-"end": 25.689
-},
-{
-"word": "he",
-"start": 25.689,
-"end": 25.879
-},
-{
-"word": "told",
-"start": 25.879,
-"end": 26.169
-},
-{
-"word": "his",
-"start": 26.169,
-"end": 26.319
-},
-{
-"word": "assistant",
-"start": 26.319,
-"end": 26.859
-},
-{
-"word": "to",
-"start": 26.859,
-"end": 26.949
-},
-{
-"word": "throw",
-"start": 26.949,
-"end": 27.339
-},
-{
-"word": "the",
-"start": 27.339,
-"end": 27.449
-},
-{
-"word": "switch,",
-"start": 27.449,
-"end": 28.009
-},
-{
-"word": "and",
-"start": 28.009,
-"end": 28.229
-},
-{
-"word": "hold",
-"start": 28.229,
-"end": 28.589
-},
-{
-"word": "it.",
-"start": 28.589,
-"end": 28.709,
-"eos": true
-},
-{
-"word": "Bolts",
-"start": 29.064,
-"end": 29.554
-},
-{
-"word": "of",
-"start": 29.554,
-"end": 29.684
-},
-{
-"word": "artificial",
-"start": 29.684,
-"end": 30.444
-},
-{
-"word": "lightning,",
-"start": 30.444,
-"end": 30.984
-},
-{
-"word": "up",
-"start": 31.054,
-"end": 31.214
-},
-{
-"word": "to",
-"start": 31.214,
-"end": 31.404
-},
-{
-"word": "135",
-"start": 31.404,
-"end": 32.824
-},
-{
-"word": "feet",
-"start": 32.824,
-"end": 33.124
-},
-{
-"word": "long,",
-"start": 33.124,
-"end": 33.574
-},
-{
-"word": "leapt",
-"start": 33.894,
-"end": 34.174
-},
-{
-"word": "from",
-"start": 34.174,
-"end": 34.364
-},
-{
-"word": "the",
-"start": 34.364,
-"end": 34.424
+"start": 38.797,
+"end": 38.867
 },
 {
 "word": "mast",
-"start": 34.424,
-"end": 34.964
+"start": 38.867,
+"end": 39.287
 },
 {
-"word": "on",
-"start": 34.964,
-"end": 35.094
+"word": "began",
+"start": 39.287,
+"end": 39.647
+},
+{
+"word": "throwing",
+"start": 39.647,
+"end": 40.157
+},
+{
+"word": "bolts",
+"start": 40.157,
+"end": 40.557
+},
+{
+"word": "into",
+"start": 40.557,
+"end": 40.717
 },
 {
 "word": "the",
-"start": 35.094,
-"end": 35.174
+"start": 40.717,
+"end": 40.797
 },
 {
-"word": "roof.",
-"start": 35.174,
-"end": 35.734,
+"word": "sky.",
+"start": 40.797,
+"end": 41.367,
 "eos": true
 },
 {
 "word": "Millions",
-"start": 36.08,
-"end": 36.57
+"start": 41.722,
+"end": 42.212
 },
 {
 "word": "of",
-"start": 36.57,
-"end": 36.66
+"start": 42.212,
+"end": 42.302
 },
 {
-"word": "volts,",
-"start": 36.66,
-"end": 37.14
-},
-{
-"word": "cracking",
-"start": 37.14,
-"end": 37.65
-},
-{
-"word": "over",
-"start": 37.65,
-"end": 37.78
-},
-{
-"word": "the",
-"start": 37.78,
-"end": 37.86
-},
-{
-"word": "prairie.",
-"start": 37.86,
-"end": 38.4,
+"word": "volts.",
+"start": 42.302,
+"end": 42.862,
 "eos": true
 },
 {
-"word": "In",
-"start": 38.747,
-"end": 38.887
+"word": "Thunder",
+"start": 43.21,
+"end": 43.59
+},
+{
+"word": "rolled",
+"start": 43.59,
+"end": 44.0
+},
+{
+"word": "across",
+"start": 44.0,
+"end": 44.32
+},
+{
+"word": "the",
+"start": 44.32,
+"end": 44.4
+},
+{
+"word": "prairie.",
+"start": 44.4,
+"end": 44.94,
+"eos": true
+},
+{
+"word": "Down",
+"start": 45.289,
+"end": 45.569
+},
+{
+"word": "in",
+"start": 45.569,
+"end": 45.679
 },
 {
 "word": "town,",
-"start": 38.887,
-"end": 39.377
+"start": 45.679,
+"end": 46.179
+},
+{
+"word": "people",
+"start": 46.179,
+"end": 46.539
+},
+{
+"word": "told",
+"start": 46.539,
+"end": 46.789
 },
 {
 "word": "strange",
-"start": 39.377,
-"end": 39.917
+"start": 46.789,
+"end": 47.219
 },
 {
-"word": "things",
-"start": 39.917,
-"end": 40.217
-},
-{
-"word": "started",
-"start": 40.217,
-"end": 40.587
-},
-{
-"word": "to",
-"start": 40.587,
-"end": 40.657
-},
-{
-"word": "happen.",
-"start": 40.657,
-"end": 41.187,
+"word": "stories.",
+"start": 47.219,
+"end": 47.889,
 "eos": true
 },
 {
 "word": "Sparks",
-"start": 41.538,
-"end": 42.018
+"start": 48.236,
+"end": 48.686
 },
 {
-"word": "jumped",
-"start": 42.018,
-"end": 42.408
+"word": "snapped",
+"start": 48.686,
+"end": 49.016
 },
 {
 "word": "between",
-"start": 42.408,
-"end": 42.708
+"start": 49.016,
+"end": 49.316
 },
 {
-"word": "people's",
-"start": 42.708,
-"end": 43.158
+"word": "their",
+"start": 49.316,
+"end": 49.436
 },
 {
-"word": "feet",
-"start": 43.158,
-"end": 43.458
+"word": "shoes",
+"start": 49.436,
+"end": 49.926
 },
 {
 "word": "and",
-"start": 43.458,
-"end": 43.578
+"start": 49.926,
+"end": 50.036
 },
 {
 "word": "the",
-"start": 43.578,
-"end": 43.638
+"start": 50.036,
+"end": 50.096
 },
 {
 "word": "ground.",
-"start": 43.638,
-"end": 44.188,
+"start": 50.096,
+"end": 50.666,
+"eos": true
+},
+{
+"word": "Water",
+"start": 51.012,
+"end": 51.312
+},
+{
+"word": "taps",
+"start": 51.312,
+"end": 51.622
+},
+{
+"word": "spat",
+"start": 51.622,
+"end": 51.942
+},
+{
+"word": "sparks.",
+"start": 51.942,
+"end": 52.582,
 "eos": true
 },
 {
 "word": "Light",
-"start": 44.535,
-"end": 44.835
+"start": 52.934,
+"end": 53.214
 },
 {
 "word": "bulbs",
-"start": 44.835,
-"end": 45.235
+"start": 53.214,
+"end": 53.694
 },
 {
-"word": "glowed,",
-"start": 45.235,
-"end": 45.815
+"word": "near",
+"start": 53.694,
+"end": 53.894
 },
 {
-"word": "even",
-"start": 45.945,
-"end": 46.265
+"word": "the",
+"start": 53.894,
+"end": 53.984
 },
 {
-"word": "when",
-"start": 46.265,
-"end": 46.375
+"word": "lab",
+"start": 53.984,
+"end": 54.334
+},
+{
+"word": "glowed",
+"start": 54.334,
+"end": 54.764
+},
+{
+"word": "while",
+"start": 54.764,
+"end": 54.954
 },
 {
 "word": "they",
-"start": 46.375,
-"end": 46.475
+"start": 54.954,
+"end": 55.054
 },
 {
 "word": "were",
-"start": 46.475,
-"end": 46.575
+"start": 55.054,
+"end": 55.154
 },
 {
 "word": "switched",
-"start": 46.575,
-"end": 46.965
+"start": 55.154,
+"end": 55.544
 },
 {
 "word": "off.",
-"start": 46.965,
-"end": 47.345,
+"start": 55.544,
+"end": 55.914,
 "eos": true
 },
 {
 "word": "Horses",
-"start": 47.698,
-"end": 48.148
+"start": 56.267,
+"end": 56.657
 },
 {
-"word": "bolted",
-"start": 48.148,
-"end": 48.628
+"word": "got",
+"start": 56.657,
+"end": 56.897
 },
 {
-"word": "from",
-"start": 48.628,
-"end": 48.778
-},
-{
-"word": "their",
-"start": 48.778,
-"end": 48.898
-},
-{
-"word": "stable,",
-"start": 48.898,
-"end": 49.418
-},
-{
-"word": "shocked",
-"start": 49.658,
-"end": 50.078
+"word": "shocks",
+"start": 56.897,
+"end": 57.317
 },
 {
 "word": "through",
-"start": 50.078,
-"end": 50.278
+"start": 57.317,
+"end": 57.487
 },
 {
 "word": "their",
-"start": 50.278,
-"end": 50.458
+"start": 57.487,
+"end": 57.647
 },
 {
 "word": "iron",
-"start": 50.458,
-"end": 50.808
+"start": 57.647,
+"end": 57.997
 },
 {
-"word": "shoes.",
-"start": 50.808,
-"end": 51.418,
+"word": "shoes,",
+"start": 57.997,
+"end": 58.517
+},
+{
+"word": "and",
+"start": 58.617,
+"end": 58.797
+},
+{
+"word": "bolted.",
+"start": 58.797,
+"end": 59.397,
 "eos": true
 },
 {
 "word": "Even",
-"start": 51.77,
-"end": 52.11
+"start": 59.744,
+"end": 60.074
 },
 {
 "word": "butterflies",
-"start": 52.11,
-"end": 52.91
+"start": 60.074,
+"end": 60.874
 },
 {
 "word": "were",
-"start": 52.91,
-"end": 53.01
+"start": 60.874,
+"end": 60.984
 },
 {
-"word": "seen",
-"start": 53.01,
-"end": 53.34
+"word": "said",
+"start": 60.984,
+"end": 61.254
 },
 {
-"word": "circling,",
-"start": 53.34,
-"end": 53.97
+"word": "to",
+"start": 61.254,
+"end": 61.334
+},
+{
+"word": "circle",
+"start": 61.334,
+"end": 61.784
 },
 {
 "word": "with",
-"start": 54.28,
-"end": 54.41
-},
-{
-"word": "halos",
-"start": 54.41,
-"end": 55.02
-},
-{
-"word": "of",
-"start": 55.02,
-"end": 55.15
+"start": 61.784,
+"end": 61.954
 },
 {
 "word": "blue",
-"start": 55.15,
-"end": 55.42
+"start": 61.954,
+"end": 62.234
 },
 {
 "word": "fire",
-"start": 55.42,
-"end": 55.98
+"start": 62.234,
+"end": 62.754
 },
 {
 "word": "on",
-"start": 55.98,
-"end": 56.11
+"start": 62.754,
+"end": 62.904
 },
 {
 "word": "their",
-"start": 56.11,
-"end": 56.24
+"start": 62.904,
+"end": 63.034
 },
 {
 "word": "wings.",
-"start": 56.24,
-"end": 56.91,
+"start": 63.034,
+"end": 63.654,
 "eos": true
 },
 {
-"word": "Then,",
-"start": 57.61,
-"end": 57.87
+"word": "And",
+"start": 64.409,
+"end": 64.559
 },
 {
-"word": "silence.",
-"start": 57.87,
-"end": 58.55,
+"word": "then,",
+"start": 64.559,
+"end": 64.799
+},
+{
+"word": "in",
+"start": 64.799,
+"end": 64.909
+},
+{
+"word": "the",
+"start": 64.909,
+"end": 64.979
+},
+{
+"word": "middle",
+"start": 64.979,
+"end": 65.249
+},
+{
+"word": "of",
+"start": 65.249,
+"end": 65.339
+},
+{
+"word": "it",
+"start": 65.339,
+"end": 65.429
+},
+{
+"word": "all,",
+"start": 65.429,
+"end": 65.799
+},
+{
+"word": "the",
+"start": 65.869,
+"end": 65.939
+},
+{
+"word": "lightning",
+"start": 65.939,
+"end": 66.399
+},
+{
+"word": "stopped.",
+"start": 66.399,
+"end": 66.999,
 "eos": true
 },
 {
 "word": "The",
-"start": 58.9,
-"end": 58.97
+"start": 67.353,
+"end": 67.443
 },
 {
-"word": "lightning",
-"start": 58.97,
-"end": 59.47
+"word": "lab",
+"start": 67.443,
+"end": 67.793
 },
 {
-"word": "died.",
-"start": 59.47,
-"end": 59.99,
+"word": "went",
+"start": 67.793,
+"end": 67.953
+},
+{
+"word": "dark.",
+"start": 67.953,
+"end": 68.443,
 "eos": true
 },
 {
 "word": "Tesla",
-"start": 60.345,
-"end": 60.675
+"start": 68.796,
+"end": 69.126
 },
 {
 "word": "was",
-"start": 60.675,
-"end": 60.885
+"start": 69.126,
+"end": 69.306
 },
 {
-"word": "furious,",
-"start": 60.885,
-"end": 61.515
-},
-{
-"word": "until",
-"start": 61.625,
-"end": 61.825
-},
-{
-"word": "he",
-"start": 61.825,
-"end": 61.905
-},
-{
-"word": "found",
-"start": 61.905,
-"end": 62.245
-},
-{
-"word": "out",
-"start": 62.245,
-"end": 62.395
-},
-{
-"word": "why.",
-"start": 62.395,
-"end": 62.945,
+"word": "furious.",
+"start": 69.306,
+"end": 69.946,
 "eos": true
 },
 {
-"word": "He",
-"start": 63.291,
-"end": 63.421
+"word": "Who",
+"start": 70.292,
+"end": 70.402
 },
 {
 "word": "had",
-"start": 63.421,
-"end": 63.551
+"start": 70.402,
+"end": 70.512
 },
 {
-"word": "knocked",
-"start": 63.551,
-"end": 63.921
+"word": "cut",
+"start": 70.512,
+"end": 70.722
 },
 {
-"word": "out",
-"start": 63.921,
-"end": 64.081
+"word": "his",
+"start": 70.722,
+"end": 70.862
 },
 {
-"word": "a",
-"start": 64.081,
-"end": 64.121
-},
-{
-"word": "generator",
-"start": 64.121,
-"end": 64.901
-},
-{
-"word": "at",
-"start": 64.901,
-"end": 64.981
-},
-{
-"word": "the",
-"start": 64.981,
-"end": 65.051
-},
-{
-"word": "power",
-"start": 65.051,
-"end": 65.421
-},
-{
-"word": "station.",
-"start": 65.421,
-"end": 66.011,
+"word": "power?",
+"start": 70.862,
+"end": 71.462,
 "eos": true
 },
 {
-"word": "Colorado",
-"start": 66.361,
-"end": 66.941
+"word": "Nobody",
+"start": 71.811,
+"end": 72.261
 },
 {
-"word": "Springs",
-"start": 66.941,
-"end": 67.431
+"word": "had.",
+"start": 72.261,
+"end": 72.711,
+"eos": true
 },
 {
-"word": "went",
-"start": 67.431,
-"end": 67.641
+"word": "His",
+"start": 73.066,
+"end": 73.246
 },
 {
-"word": "dark.",
-"start": 67.641,
-"end": 68.101,
+"word": "own",
+"start": 73.246,
+"end": 73.466
+},
+{
+"word": "machine",
+"start": 73.466,
+"end": 74.046
+},
+{
+"word": "had",
+"start": 74.046,
+"end": 74.266
+},
+{
+"word": "burned",
+"start": 74.266,
+"end": 74.686
+},
+{
+"word": "out",
+"start": 74.686,
+"end": 74.846
+},
+{
+"word": "a",
+"start": 74.846,
+"end": 74.896
+},
+{
+"word": "generator",
+"start": 74.896,
+"end": 75.666
+},
+{
+"word": "at",
+"start": 75.666,
+"end": 75.746
+},
+{
+"word": "the",
+"start": 75.746,
+"end": 75.816
+},
+{
+"word": "town's",
+"start": 75.816,
+"end": 76.316
+},
+{
+"word": "power",
+"start": 76.316,
+"end": 76.656
+},
+{
+"word": "station.",
+"start": 76.656,
+"end": 77.186,
+"eos": true
+},
+{
+"word": "Years",
+"start": 77.537,
+"end": 77.857
+},
+{
+"word": "later",
+"start": 77.857,
+"end": 78.227
+},
+{
+"word": "he",
+"start": 78.227,
+"end": 78.387
+},
+{
+"word": "wrote",
+"start": 78.387,
+"end": 78.717
+},
+{
+"word": "that",
+"start": 78.717,
+"end": 78.847
+},
+{
+"word": "it",
+"start": 78.847,
+"end": 78.927
+},
+{
+"word": "happened",
+"start": 78.927,
+"end": 79.397
+},
+{
+"word": "more",
+"start": 79.397,
+"end": 79.667
+},
+{
+"word": "than",
+"start": 79.667,
+"end": 79.827
+},
+{
+"word": "once,",
+"start": 79.827,
+"end": 80.307
+},
+{
+"word": "to",
+"start": 80.537,
+"end": 80.637
+},
+{
+"word": "dynamos",
+"start": 80.637,
+"end": 81.287
+},
+{
+"word": "six",
+"start": 81.287,
+"end": 81.657
+},
+{
+"word": "miles",
+"start": 81.657,
+"end": 82.037
+},
+{
+"word": "away.",
+"start": 82.037,
+"end": 82.507,
 "eos": true
 },
 {
 "word": "By",
-"start": 68.454,
-"end": 68.614
+"start": 82.853,
+"end": 82.983
 },
 {
-"word": "his",
-"start": 68.614,
-"end": 68.834
-},
-{
-"word": "own",
-"start": 68.834,
-"end": 69.114
-},
-{
-"word": "later",
-"start": 69.114,
-"end": 69.484
-},
-{
-"word": "account,",
-"start": 69.484,
-"end": 69.984
+"word": "January",
+"start": 82.983,
+"end": 83.573
 },
 {
 "word": "he",
-"start": 70.204,
-"end": 70.334
+"start": 83.573,
+"end": 83.693
 },
 {
-"word": "burned",
-"start": 70.334,
-"end": 70.764
+"word": "was",
+"start": 83.693,
+"end": 83.853
 },
 {
-"word": "out",
-"start": 70.764,
-"end": 70.974
-},
-{
-"word": "dynamos",
-"start": 70.974,
-"end": 71.704
-},
-{
-"word": "in",
-"start": 71.704,
-"end": 71.804
-},
-{
-"word": "a",
-"start": 71.804,
-"end": 71.844
-},
-{
-"word": "power",
-"start": 71.844,
-"end": 72.284
-},
-{
-"word": "house",
-"start": 72.284,
-"end": 72.564
-},
-{
-"word": "six",
-"start": 72.564,
-"end": 72.924
-},
-{
-"word": "miles",
-"start": 72.924,
-"end": 73.304
-},
-{
-"word": "away,",
-"start": 73.304,
-"end": 73.784
-},
-{
-"word": "more",
-"start": 74.024,
-"end": 74.304
-},
-{
-"word": "than",
-"start": 74.304,
-"end": 74.474
-},
-{
-"word": "once.",
-"start": 74.474,
-"end": 75.034,
-"eos": true
-},
-{
-"word": "Tesla",
-"start": 75.383,
-"end": 75.713
-},
-{
-"word": "left",
-"start": 75.713,
-"end": 76.013
-},
-{
-"word": "the",
-"start": 76.013,
-"end": 76.083
-},
-{
-"word": "following",
-"start": 76.083,
-"end": 76.603
-},
-{
-"word": "winter.",
-"start": 76.603,
-"end": 77.073,
+"word": "gone.",
+"start": 83.853,
+"end": 84.343,
 "eos": true
 },
 {
 "word": "The",
-"start": 77.419,
-"end": 77.499
+"start": 84.69,
+"end": 84.78
 },
 {
-"word": "lab",
-"start": 77.499,
-"end": 77.949
+"word": "barn",
+"start": 84.78,
+"end": 85.17
 },
 {
 "word": "was",
-"start": 77.949,
-"end": 78.119
+"start": 85.17,
+"end": 85.36
 },
 {
 "word": "torn",
-"start": 78.119,
-"end": 78.509
+"start": 85.36,
+"end": 85.72
 },
 {
 "word": "down",
-"start": 78.509,
-"end": 78.889
+"start": 85.72,
+"end": 86.06
 },
 {
 "word": "in",
-"start": 78.889,
-"end": 78.989
+"start": 86.06,
+"end": 86.18
 },
 {
-"word": "1904,",
-"start": 78.989,
-"end": 80.029
-},
-{
-"word": "and",
-"start": 80.279,
-"end": 80.409
-},
-{
-"word": "its",
-"start": 80.409,
-"end": 80.539
-},
-{
-"word": "contents",
-"start": 80.539,
-"end": 81.039
-},
-{
-"word": "were",
-"start": 81.039,
-"end": 81.219
-},
-{
-"word": "auctioned",
-"start": 81.219,
-"end": 81.729
+"word": "1904",
+"start": 86.18,
+"end": 87.19
 },
 {
 "word": "to",
-"start": 81.729,
-"end": 81.809
+"start": 87.23,
+"end": 87.33
 },
 {
 "word": "pay",
-"start": 81.809,
-"end": 82.079
+"start": 87.33,
+"end": 87.6
 },
 {
 "word": "his",
-"start": 82.079,
-"end": 82.269
+"start": 87.6,
+"end": 87.79
 },
 {
 "word": "debts.",
-"start": 82.269,
-"end": 82.809,
+"start": 87.79,
+"end": 88.3,
 "eos": true
 },
 {
 "word": "But",
-"start": 83.156,
-"end": 83.256
+"start": 88.655,
+"end": 88.755
 },
 {
 "word": "for",
-"start": 83.256,
-"end": 83.446
+"start": 88.755,
+"end": 88.955
 },
 {
 "word": "a",
-"start": 83.446,
-"end": 83.476
+"start": 88.955,
+"end": 88.985
 },
 {
 "word": "few",
-"start": 83.476,
-"end": 83.756
+"start": 88.985,
+"end": 89.255
 },
 {
 "word": "months,",
-"start": 83.756,
-"end": 84.206
-},
-{
-"word": "on",
-"start": 84.206,
-"end": 84.406
+"start": 89.255,
+"end": 89.765
 },
 {
 "word": "a",
-"start": 84.406,
-"end": 84.436
+"start": 90.045,
+"end": 90.105
 },
 {
-"word": "hill",
-"start": 84.436,
-"end": 84.846
+"word": "town",
+"start": 90.105,
+"end": 90.635
 },
 {
 "word": "in",
-"start": 84.846,
-"end": 84.966
+"start": 90.635,
+"end": 90.765
 },
 {
-"word": "Colorado,",
-"start": 84.966,
-"end": 85.896
+"word": "Colorado",
+"start": 90.765,
+"end": 91.595
 },
 {
-"word": "one",
-"start": 86.186,
-"end": 86.436
+"word": "lived",
+"start": 91.595,
+"end": 92.005
+},
+{
+"word": "next",
+"start": 92.005,
+"end": 92.345
+},
+{
+"word": "door",
+"start": 92.345,
+"end": 92.615
+},
+{
+"word": "to",
+"start": 92.615,
+"end": 92.815
+},
+{
+"word": "a",
+"start": 92.815,
+"end": 92.845
 },
 {
 "word": "man",
-"start": 86.436,
-"end": 86.786
+"start": 92.845,
+"end": 93.245
+},
+{
+"word": "who",
+"start": 93.245,
+"end": 93.395
 },
 {
 "word": "made",
-"start": 86.786,
-"end": 87.026
+"start": 93.395,
+"end": 93.655
 },
 {
 "word": "his",
-"start": 87.026,
-"end": 87.216
+"start": 93.655,
+"end": 93.825
 },
 {
 "word": "own",
-"start": 87.216,
-"end": 87.506
+"start": 93.825,
+"end": 94.105
 },
 {
 "word": "thunderstorms.",
-"start": 87.506,
-"end": 88.576,
+"start": 94.105,
+"end": 95.155,
 "eos": true
 }
 ]

@@ -1,5 +1,5 @@
 {
-"duration": 90.226,
+"duration": 96.804,
 "title": "The night Tesla blacked out a town",
 "mood": "tension",
 "cues": [
@@ -9,41 +9,65 @@
 "sfx": [
 [
 "zap",
-0.0
+2.2
 ],
 [
 "thunder",
-0.3
+2.6
 ]
 ]
 },
 {
-"name": "hook2",
-"t": 5.379,
+"name": "name",
+"t": 7.837,
 "sfx": [
 [
 "boom",
+3.2
+]
+]
+},
+{
+"name": "air",
+"t": 13.323,
+"sfx": [
+[
+"wind",
 0.0
 ]
 ]
 },
 {
-"name": "arrive",
-"t": 7.765
-},
-{
-"name": "arrive2",
-"t": 11.853,
+"name": "volts",
+"t": 18.85,
 "sfx": [
 [
 "zap",
-0.8
+1.2
+]
+]
+},
+{
+"name": "barn",
+"t": 22.347,
+"sfx": [
+[
+"tick",
+0.6
+],
+[
+"tick",
+1.4
+],
+[
+"tick",
+2.2
 ]
 ]
 },
 {
 "name": "coil",
-"t": 15.283,
+"t": 27.791,
 "sfx": [
 [
 "riser",
@@ -52,22 +76,32 @@
 ]
 },
 {
-"name": "coil2",
-"t": 22.272
-},
-{
 "name": "switch",
-"t": 24.839,
+"t": 33.464,
 "sfx": [
 [
 "tick",
-1.3
+1.9
+],
+[
+"boom",
+2.0
 ]
 ]
 },
 {
-"name": "bolts",
-"t": 28.814,
+"name": "fire",
+"t": 36.3,
+"sfx": [
+[
+"crackle",
+0.0
+]
+]
+},
+{
+"name": "mast",
+"t": 38.357,
 "sfx": [
 [
 "zap",
@@ -75,75 +109,97 @@
 ],
 [
 "thunder",
-0.2
-],
-[
-"zap",
-1.6
-]
-]
-},
-{
-"name": "bolts2",
-"t": 35.83,
-"sfx": [
-[
-"thunder",
-0.0
-]
-]
-},
-{
-"name": "town",
-"t": 38.497,
-"sfx": [
-[
-"zap",
-2.5
-]
-]
-},
-{
-"name": "bulbs",
-"t": 44.285,
-"sfx": [
-[
-"ding",
 0.4
 ]
 ]
 },
 {
-"name": "horses",
-"t": 47.448,
+"name": "million",
+"t": 41.472,
 "sfx": [
 [
-"drum",
+"thunder",
 0.0
 ],
 [
-"drum",
-0.3
+"zap",
+1.2
 ],
 [
-"drum",
+"rumble",
+1.5
+]
+]
+},
+{
+"name": "town",
+"t": 45.039,
+"sfx": [
+[
+"zap",
+2.6
+],
+[
+"zap",
+3.4
+]
+]
+},
+{
+"name": "taps",
+"t": 50.762,
+"sfx": [
+[
+"zap",
+0.5
+]
+]
+},
+{
+"name": "bulbs",
+"t": 52.684,
+"sfx": [
+[
+"ding",
 0.6
 ]
 ]
 },
 {
+"name": "horses",
+"t": 56.017,
+"sfx": [
+[
+"zap",
+0.4
+],
+[
+"drum",
+1.4
+],
+[
+"drum",
+1.7
+],
+[
+"drum",
+2.0
+]
+]
+},
+{
 "name": "butterfly",
-"t": 51.52,
+"t": 59.494,
 "sfx": [
 [
 "ding",
-0.0
+0.6
 ]
 ]
 },
 {
 "name": "dark",
-"t": 57.36,
+"t": 64.159,
 "sfx": [
 [
 "boom",
@@ -153,35 +209,31 @@
 },
 {
 "name": "furious",
-"t": 60.095
+"t": 68.546,
+"sfx": [
+[
+"tick",
+0.3
+]
+]
 },
 {
 "name": "dynamo",
-"t": 63.041,
+"t": 71.561,
 "sfx": [
 [
 "crackle",
-0.0
+1.2
 ],
 [
 "rumble",
-0.0
-]
-]
-},
-{
-"name": "blackout",
-"t": 66.111,
-"sfx": [
-[
-"boom",
-0.0
+1.4
 ]
 ]
 },
 {
 "name": "six",
-"t": 68.204,
+"t": 77.287,
 "sfx": [
 [
 "crackle",
@@ -190,8 +242,8 @@
 ]
 },
 {
-"name": "end",
-"t": 75.133,
+"name": "gone",
+"t": 82.603,
 "sfx": [
 [
 "wind",
@@ -200,12 +252,22 @@
 ]
 },
 {
-"name": "last",
-"t": 82.906,
+"name": "torn",
+"t": 84.44,
+"sfx": [
+[
+"tick",
+0.8
+]
+]
+},
+{
+"name": "end",
+"t": 88.405,
 "sfx": [
 [
 "thunder",
-1.0
+2.4
 ]
 ]
 }

@@ -402,7 +402,7 @@ export const fx = {
  *  easier in a narrow 9:16 frame: sx -1 (left edge) .. 1 (right edge), sd = metres in front of the camera. The spot is
  *  worked out from the shot's mid-point camera and then stays put in the world while the camera moves. */
 export type HeroDir = {
-  at?: V3; sx?: number; sd?: number; gy?: number; outfit?: WorldOutfit; look?: number; arm?: number; tap?: number; expr?: HeroExpr; walk?: number; facing?: "front" | "back";
+  at?: V3; sx?: number; sd?: number; gy?: number; outfit?: WorldOutfit; look?: number; arm?: number; /** the arm stays exactly at `arm`, no sway: for a hand resting on a lever or a rail */ hold?: boolean; tap?: number; expr?: HeroExpr; walk?: number; facing?: "front" | "back";
   pose?: "default" | "crossedArms" | "point" | "handsUp" | "sneak"; comicFx?: "none" | "squiggles" | "spark" | "exclaim"; hatPopY?: number;
   talk?: boolean; scale?: number; mustache?: string; glasses?: boolean; scarf?: [string, string, string]; who?: string; bob?: number;
   design?: HeroDesign;   // a character of its own (reel/characters.ts) instead of one of the stock outfits
@@ -424,7 +424,7 @@ export class Puppet {
     const d = { ...this.base, ...d0 }, k = post().heroK ?? 1.5;
     const tq = Math.round(T * POSE_HZ) / POSE_HZ, blink = blinkAt(T, this.seed * 3 + 1, 0.7 + 0.3 * this.seed);
     const talk = d.talk !== false && speaking; const { vis, amp } = talk ? visemeAt(T) : { vis: "_" as const, amp: 0 };
-    const arm = (d.arm ?? 0) * (0.86 + 0.14 * Math.sin(tq * 2.3 + this.seed));
+    const arm = (d.arm ?? 0) * (d.hold ? 1 : 0.86 + 0.14 * Math.sin(tq * 2.3 + this.seed));
     const tap = d.tap ?? ((d.arm ?? 0) > 0.4 && talk ? Math.min(1, amp * 0.9) : 0);
     const look = d.look ?? 0, walk = d.walk ?? 0, pos = v3(d.at ?? [0, 0, 0]); if (d.bob) pos.y += d.bob;
     const key = [d.design ? "c:" + d.design.id : d.outfit, tq, look.toFixed(2), arm.toFixed(2), tap.toFixed(1), walk.toFixed(2), d.expr, blink, vis, d.facing, d.pose, d.comicFx, d.hatPopY ?? 0, d.mustache, d.glasses].join("_");

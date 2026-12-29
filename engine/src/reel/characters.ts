@@ -19,7 +19,11 @@ const dark = (c: string, k = 0.35) => mix(c, "#0e0a12", k);
 /** neat hair with a parting: `part` -1..1 moves the parting (0 = centre), `low` how far it comes down the forehead */
 const hairParted = (col: string, part = 0, low = 10) => (p: Pen, g: Geo) => {
   const { hc } = g, px = 300 + part * 60 + g.lk * 12;
-  if (g.facing === "back") { p.poly([...arc(300, hc - 6, 124, 122, 160, 380), [392, hc + 62], [300, hc + 84], [208, hc + 62]], col, 11); return; }
+  if (g.facing === "back") {
+    p.ell(300, hc - 2, 125, 124, col, 11);   // from behind the hair covers the whole ball of the head: any skin left at the bottom reads as a grin
+    p.stroke([[300 - part * 60, hc - 118], [300 - part * 60 + 4, hc - 40]], 4, mix(col, "#ffffff", 0.3)); p.stroke(arc(300, hc - 6, 98, 96, 198, 248, 8), 5, mix(col, "#ffffff", 0.2));   // sheen high on one side (an arc across the middle reads as a smile)
+    return;
+  }
   // two curtains of hair that fall from the parting to the temples; the forehead shows between them
   p.poly([...arc(300, hc - 4, 123, 120, 176, 364, 22), [406, hc + low], [384, hc - 30], [px + 46, hc - 66], [px + 6, hc - 92], [px - 6, hc - 92], [px - 46, hc - 66], [216, hc - 30], [194, hc + low]], col, 11);
   p.stroke([[px, hc - 90], [px + 2, hc - 118]], 4, mix(col, "#ffffff", 0.35));   // the parting
@@ -28,14 +32,14 @@ const hairParted = (col: string, part = 0, low = 10) => (p: Pen, g: Geo) => {
 /** short working haircut: cap of hair, slightly ragged fringe */
 const hairShort = (col: string) => (p: Pen, g: Geo) => {
   const { hc } = g;
-  if (g.facing === "back") { p.poly([...arc(300, hc - 6, 124, 122, 165, 375), [380, hc + 40], [300, hc + 58], [220, hc + 40]], col, 11); return; }
+  if (g.facing === "back") { p.ell(300, hc - 2, 125, 124, col, 11); p.stroke(arc(300, hc - 6, 98, 96, 198, 248, 8), 5, mix(col, "#ffffff", 0.2)); return; }
   p.poly([...arc(300, hc - 4, 123, 120, 176, 364, 22), [408, hc - 8], [372, hc - 40], [338, hc - 30], [300, hc - 46], [262, hc - 30], [228, hc - 40], [192, hc - 8]], col, 11);
 };
 /** hair gathered up in a bun on top (1890s) */
 const hairBun = (col: string) => (p: Pen, g: Geo) => {
   const { hc } = g;
   p.ell(300, hc - 136, 46, 38, col, 11);
-  if (g.facing === "back") { p.poly([...arc(300, hc - 6, 124, 122, 160, 380), [388, hc + 52], [300, hc + 70], [212, hc + 52]], col, 11); return; }
+  if (g.facing === "back") { p.ell(300, hc - 2, 125, 124, col, 11); p.stroke(arc(300, hc - 6, 98, 96, 198, 248, 8), 5, mix(col, "#ffffff", 0.2)); return; }
   p.poly([...arc(300, hc - 4, 124, 121, 170, 370, 22), [416, hc + 26], [396, hc - 14], [352, hc - 52], [300, hc - 62], [248, hc - 52], [204, hc - 14], [184, hc + 26]], col, 11);
 };
 
@@ -91,7 +95,7 @@ const suit = (o: { jacket: string; vest?: string; shirt?: string; tie?: string; 
 /** high white collar that stands up to the chin (1890s) */
 const wingCollar = (col = "#f6f2e8") => (p: Pen, g: Geo) => {
   const { chin } = g;
-  if (g.facing === "back") { p.band([[262, chin + 2], [338, chin + 2]], col, 14, 5, "round"); return; }
+  if (g.facing === "back") return;   // the jacket hides the collar from behind (a white arc under a round head reads as a grin)
   p.poly([[256, chin - 26], [300, chin + 4], [286, chin + 22], [250, chin + 4]], col, 7);
   p.poly([[344, chin - 26], [300, chin + 4], [314, chin + 22], [350, chin + 4]], col, 7);
 };

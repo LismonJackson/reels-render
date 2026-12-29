@@ -770,7 +770,7 @@ export function drawWorldHero(p: Pen, o: WorldHeroOpts) {
 
   // ---------------- face (20-Expression System! Skipped when facing === "back") ----------------
   if (facing === "back") {
-    p.stroke(curve([242, hc + 55], [300, hc + 72], [358, hc + 55]), 7, "rgba(36,23,38,0.28)");
+    if (!D) p.stroke(curve([242, hc + 55], [300, hc + 72], [358, hc + 55]), 7, "rgba(36,23,38,0.28)");
     p.rot = null;
     return;
   }
