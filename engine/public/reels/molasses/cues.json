@@ -1,0 +1,121 @@
+{
+"duration": 94.337,
+"title": "The Great Molasses Flood",
+"mood": "tension",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"rumble",
+0.0
+]
+]
+},
+{
+"name": "hook2",
+"t": 8.141,
+"sfx": [
+[
+"pop",
+0.0
+]
+]
+},
+{
+"name": "tank",
+"t": 10.261
+},
+{
+"name": "leak",
+"t": 20.338,
+"sfx": [
+[
+"bubble",
+0.0
+]
+]
+},
+{
+"name": "warm",
+"t": 24.766
+},
+{
+"name": "burst",
+"t": 31.786,
+"sfx": [
+[
+"crash",
+0.0
+],
+[
+"boom",
+0.3
+]
+]
+},
+{
+"name": "wave",
+"t": 40.035,
+"sfx": [
+[
+"rumble",
+0.0
+],
+[
+"crash",
+2.0
+]
+]
+},
+{
+"name": "stuck",
+"t": 50.83,
+"sfx": [
+[
+"bubble",
+0.0
+]
+]
+},
+{
+"name": "toll",
+"t": 59.038
+},
+{
+"name": "clean",
+"t": 63.43,
+"sfx": [
+[
+"splash",
+0.0
+]
+]
+},
+{
+"name": "why",
+"t": 69.501
+},
+{
+"name": "court",
+"t": 78.435,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "smell",
+"t": 86.729,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+}
+]
+}

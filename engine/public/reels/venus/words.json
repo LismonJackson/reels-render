@@ -1,0 +1,1293 @@
+[
+{
+"word": "On",
+"start": 0.35,
+"end": 0.51
+},
+{
+"word": "Venus,",
+"start": 0.51,
+"end": 1.02
+},
+{
+"word": "a",
+"start": 1.09,
+"end": 1.15
+},
+{
+"word": "day",
+"start": 1.15,
+"end": 1.39
+},
+{
+"word": "lasts",
+"start": 1.39,
+"end": 1.81
+},
+{
+"word": "longer",
+"start": 1.81,
+"end": 2.16
+},
+{
+"word": "than",
+"start": 2.16,
+"end": 2.3
+},
+{
+"word": "a",
+"start": 2.3,
+"end": 2.34
+},
+{
+"word": "year.",
+"start": 2.34,
+"end": 2.77,
+"eos": true
+},
+{
+"word": "Venus",
+"start": 3.116,
+"end": 3.576
+},
+{
+"word": "circles",
+"start": 3.576,
+"end": 3.976
+},
+{
+"word": "the",
+"start": 3.976,
+"end": 4.076
+},
+{
+"word": "Sun",
+"start": 4.076,
+"end": 4.476
+},
+{
+"word": "in",
+"start": 4.476,
+"end": 4.646
+},
+{
+"word": "two",
+"start": 4.646,
+"end": 4.916
+},
+{
+"word": "hundred",
+"start": 4.916,
+"end": 5.346
+},
+{
+"word": "and",
+"start": 5.346,
+"end": 5.496
+},
+{
+"word": "twenty",
+"start": 5.496,
+"end": 5.776
+},
+{
+"word": "five",
+"start": 5.776,
+"end": 6.106
+},
+{
+"word": "Earth",
+"start": 6.106,
+"end": 6.356
+},
+{
+"word": "days.",
+"start": 6.356,
+"end": 6.876,
+"eos": true
+},
+{
+"word": "That",
+"start": 7.229,
+"end": 7.439
+},
+{
+"word": "is",
+"start": 7.439,
+"end": 7.589
+},
+{
+"word": "its",
+"start": 7.589,
+"end": 7.769
+},
+{
+"word": "year.",
+"start": 7.769,
+"end": 8.219,
+"eos": true
+},
+{
+"word": "But",
+"start": 8.569,
+"end": 8.669
+},
+{
+"word": "it",
+"start": 8.669,
+"end": 8.779
+},
+{
+"word": "turns",
+"start": 8.779,
+"end": 9.179
+},
+{
+"word": "so",
+"start": 9.179,
+"end": 9.519
+},
+{
+"word": "slowly",
+"start": 9.519,
+"end": 10.209
+},
+{
+"word": "that",
+"start": 10.209,
+"end": 10.539
+},
+{
+"word": "a",
+"start": 10.539,
+"end": 10.579
+},
+{
+"word": "single",
+"start": 10.579,
+"end": 11.029
+},
+{
+"word": "rotation",
+"start": 11.029,
+"end": 11.769
+},
+{
+"word": "takes",
+"start": 11.769,
+"end": 12.109
+},
+{
+"word": "two",
+"start": 12.109,
+"end": 12.399
+},
+{
+"word": "hundred",
+"start": 12.399,
+"end": 12.799
+},
+{
+"word": "and",
+"start": 12.799,
+"end": 12.919
+},
+{
+"word": "forty",
+"start": 12.919,
+"end": 13.249
+},
+{
+"word": "three",
+"start": 13.249,
+"end": 13.569
+},
+{
+"word": "Earth",
+"start": 13.569,
+"end": 13.799
+},
+{
+"word": "days.",
+"start": 13.799,
+"end": 14.349,
+"eos": true
+},
+{
+"word": "At",
+"start": 14.695,
+"end": 14.825
+},
+{
+"word": "the",
+"start": 14.825,
+"end": 14.955
+},
+{
+"word": "equator,",
+"start": 14.955,
+"end": 15.525
+},
+{
+"word": "the",
+"start": 15.665,
+"end": 15.745
+},
+{
+"word": "ground",
+"start": 15.745,
+"end": 16.185
+},
+{
+"word": "moves",
+"start": 16.185,
+"end": 16.635
+},
+{
+"word": "at",
+"start": 16.635,
+"end": 16.755
+},
+{
+"word": "six",
+"start": 16.755,
+"end": 17.105
+},
+{
+"word": "and",
+"start": 17.105,
+"end": 17.195
+},
+{
+"word": "a",
+"start": 17.195,
+"end": 17.225
+},
+{
+"word": "half",
+"start": 17.225,
+"end": 17.525
+},
+{
+"word": "kilometres",
+"start": 17.525,
+"end": 18.135
+},
+{
+"word": "an",
+"start": 18.135,
+"end": 18.225
+},
+{
+"word": "hour.",
+"start": 18.225,
+"end": 18.665,
+"eos": true
+},
+{
+"word": "You",
+"start": 19.019,
+"end": 19.159
+},
+{
+"word": "could",
+"start": 19.159,
+"end": 19.299
+},
+{
+"word": "outpace",
+"start": 19.299,
+"end": 19.749
+},
+{
+"word": "the",
+"start": 19.749,
+"end": 19.829
+},
+{
+"word": "planet's",
+"start": 19.829,
+"end": 20.339
+},
+{
+"word": "spin",
+"start": 20.339,
+"end": 20.699
+},
+{
+"word": "at",
+"start": 20.699,
+"end": 20.829
+},
+{
+"word": "a",
+"start": 20.829,
+"end": 20.879
+},
+{
+"word": "brisk",
+"start": 20.879,
+"end": 21.249
+},
+{
+"word": "walk.",
+"start": 21.249,
+"end": 21.699,
+"eos": true
+},
+{
+"word": "And",
+"start": 22.047,
+"end": 22.177
+},
+{
+"word": "it",
+"start": 22.177,
+"end": 22.237
+},
+{
+"word": "spins",
+"start": 22.237,
+"end": 22.637
+},
+{
+"word": "backwards.",
+"start": 22.637,
+"end": 23.387,
+"eos": true
+},
+{
+"word": "On",
+"start": 23.733,
+"end": 23.883
+},
+{
+"word": "Venus,",
+"start": 23.883,
+"end": 24.383
+},
+{
+"word": "the",
+"start": 24.383,
+"end": 24.523
+},
+{
+"word": "Sun",
+"start": 24.523,
+"end": 24.833
+},
+{
+"word": "rises",
+"start": 24.833,
+"end": 25.363
+},
+{
+"word": "in",
+"start": 25.363,
+"end": 25.463
+},
+{
+"word": "the",
+"start": 25.463,
+"end": 25.533
+},
+{
+"word": "west",
+"start": 25.533,
+"end": 26.023
+},
+{
+"word": "and",
+"start": 26.023,
+"end": 26.153
+},
+{
+"word": "sets",
+"start": 26.153,
+"end": 26.493
+},
+{
+"word": "in",
+"start": 26.493,
+"end": 26.593
+},
+{
+"word": "the",
+"start": 26.593,
+"end": 26.933
+},
+{
+"word": "east.",
+"start": 26.933,
+"end": 27.213,
+"eos": true
+},
+{
+"word": "Because",
+"start": 27.562,
+"end": 27.892
+},
+{
+"word": "of",
+"start": 27.892,
+"end": 27.972
+},
+{
+"word": "that",
+"start": 27.972,
+"end": 28.172
+},
+{
+"word": "backwards",
+"start": 28.172,
+"end": 28.772
+},
+{
+"word": "spin,",
+"start": 28.772,
+"end": 29.292
+},
+{
+"word": "sunrise",
+"start": 29.592,
+"end": 30.232
+},
+{
+"word": "to",
+"start": 30.232,
+"end": 30.342
+},
+{
+"word": "sunrise",
+"start": 30.342,
+"end": 31.022
+},
+{
+"word": "takes",
+"start": 31.022,
+"end": 31.322
+},
+{
+"word": "one",
+"start": 31.322,
+"end": 31.592
+},
+{
+"word": "hundred",
+"start": 31.592,
+"end": 32.032
+},
+{
+"word": "and",
+"start": 32.032,
+"end": 32.142
+},
+{
+"word": "seventeen",
+"start": 32.142,
+"end": 32.732
+},
+{
+"word": "Earth",
+"start": 32.732,
+"end": 32.972
+},
+{
+"word": "days.",
+"start": 32.972,
+"end": 33.532,
+"eos": true
+},
+{
+"word": "So",
+"start": 33.884,
+"end": 34.194
+},
+{
+"word": "in",
+"start": 34.194,
+"end": 34.264
+},
+{
+"word": "a",
+"start": 34.264,
+"end": 34.304
+},
+{
+"word": "whole",
+"start": 34.304,
+"end": 34.694
+},
+{
+"word": "Venus",
+"start": 34.694,
+"end": 35.114
+},
+{
+"word": "year,",
+"start": 35.114,
+"end": 35.484
+},
+{
+"word": "you",
+"start": 35.714,
+"end": 35.814
+},
+{
+"word": "get",
+"start": 35.814,
+"end": 35.994
+},
+{
+"word": "barely",
+"start": 35.994,
+"end": 36.404
+},
+{
+"word": "two",
+"start": 36.404,
+"end": 36.654
+},
+{
+"word": "sunrises.",
+"start": 36.654,
+"end": 37.554,
+"eos": true
+},
+{
+"word": "Nobody",
+"start": 37.909,
+"end": 38.379
+},
+{
+"word": "is",
+"start": 38.379,
+"end": 38.439
+},
+{
+"word": "sure",
+"start": 38.439,
+"end": 38.659
+},
+{
+"word": "why.",
+"start": 38.659,
+"end": 39.129,
+"eos": true
+},
+{
+"word": "Maybe",
+"start": 39.476,
+"end": 39.746
+},
+{
+"word": "a",
+"start": 39.746,
+"end": 39.786
+},
+{
+"word": "giant",
+"start": 39.786,
+"end": 40.186
+},
+{
+"word": "collision,",
+"start": 40.186,
+"end": 40.716
+},
+{
+"word": "long",
+"start": 40.806,
+"end": 41.116
+},
+{
+"word": "ago.",
+"start": 41.116,
+"end": 41.556,
+"eos": true
+},
+{
+"word": "Maybe",
+"start": 41.911,
+"end": 42.281
+},
+{
+"word": "its",
+"start": 42.281,
+"end": 42.481
+},
+{
+"word": "thick",
+"start": 42.481,
+"end": 42.721
+},
+{
+"word": "atmosphere",
+"start": 42.721,
+"end": 43.381
+},
+{
+"word": "slowly",
+"start": 43.381,
+"end": 43.941
+},
+{
+"word": "dragged",
+"start": 43.941,
+"end": 44.361
+},
+{
+"word": "the",
+"start": 44.361,
+"end": 44.431
+},
+{
+"word": "planet",
+"start": 44.431,
+"end": 44.841
+},
+{
+"word": "to",
+"start": 44.841,
+"end": 45.021
+},
+{
+"word": "a",
+"start": 45.021,
+"end": 45.051
+},
+{
+"word": "stop,",
+"start": 45.051,
+"end": 45.611
+},
+{
+"word": "and",
+"start": 45.891,
+"end": 46.071
+},
+{
+"word": "then",
+"start": 46.071,
+"end": 46.281
+},
+{
+"word": "beyond.",
+"start": 46.281,
+"end": 46.941,
+"eos": true
+},
+{
+"word": "Not",
+"start": 47.292,
+"end": 47.532
+},
+{
+"word": "that",
+"start": 47.532,
+"end": 47.652
+},
+{
+"word": "you",
+"start": 47.652,
+"end": 47.802
+},
+{
+"word": "would",
+"start": 47.802,
+"end": 47.912
+},
+{
+"word": "ever",
+"start": 47.912,
+"end": 48.232
+},
+{
+"word": "see",
+"start": 48.232,
+"end": 48.452
+},
+{
+"word": "the",
+"start": 48.452,
+"end": 48.532
+},
+{
+"word": "Sun.",
+"start": 48.532,
+"end": 49.002,
+"eos": true
+},
+{
+"word": "The",
+"start": 49.352,
+"end": 49.422
+},
+{
+"word": "sky",
+"start": 49.422,
+"end": 49.802
+},
+{
+"word": "is",
+"start": 49.802,
+"end": 49.962
+},
+{
+"word": "a",
+"start": 49.962,
+"end": 50.012
+},
+{
+"word": "permanent",
+"start": 50.012,
+"end": 50.492
+},
+{
+"word": "ceiling",
+"start": 50.492,
+"end": 50.952
+},
+{
+"word": "of",
+"start": 50.952,
+"end": 51.092
+},
+{
+"word": "sulphuric",
+"start": 51.092,
+"end": 51.752
+},
+{
+"word": "acid",
+"start": 51.752,
+"end": 52.152
+},
+{
+"word": "clouds.",
+"start": 52.152,
+"end": 52.802,
+"eos": true
+},
+{
+"word": "The",
+"start": 53.15,
+"end": 53.33
+},
+{
+"word": "air",
+"start": 53.33,
+"end": 53.65
+},
+{
+"word": "is",
+"start": 53.65,
+"end": 53.8
+},
+{
+"word": "almost",
+"start": 53.8,
+"end": 54.32
+},
+{
+"word": "pure",
+"start": 54.32,
+"end": 54.73
+},
+{
+"word": "carbon",
+"start": 54.73,
+"end": 55.2
+},
+{
+"word": "dioxide,",
+"start": 55.2,
+"end": 56.15
+},
+{
+"word": "and",
+"start": 56.45,
+"end": 56.57
+},
+{
+"word": "it",
+"start": 56.57,
+"end": 56.65
+},
+{
+"word": "presses",
+"start": 56.65,
+"end": 57.1
+},
+{
+"word": "down",
+"start": 57.1,
+"end": 57.39
+},
+{
+"word": "ninety",
+"start": 57.39,
+"end": 57.77
+},
+{
+"word": "three",
+"start": 57.77,
+"end": 58.02
+},
+{
+"word": "times",
+"start": 58.02,
+"end": 58.49
+},
+{
+"word": "harder",
+"start": 58.49,
+"end": 58.94
+},
+{
+"word": "than",
+"start": 58.94,
+"end": 59.1
+},
+{
+"word": "on",
+"start": 59.1,
+"end": 59.27
+},
+{
+"word": "Earth.",
+"start": 59.27,
+"end": 59.74,
+"eos": true
+},
+{
+"word": "Like",
+"start": 60.092,
+"end": 60.342
+},
+{
+"word": "standing",
+"start": 60.342,
+"end": 60.802
+},
+{
+"word": "under",
+"start": 60.802,
+"end": 61.042
+},
+{
+"word": "a",
+"start": 61.042,
+"end": 61.072
+},
+{
+"word": "kilometre",
+"start": 61.072,
+"end": 61.732
+},
+{
+"word": "of",
+"start": 61.732,
+"end": 61.832
+},
+{
+"word": "ocean.",
+"start": 61.832,
+"end": 62.402,
+"eos": true
+},
+{
+"word": "The",
+"start": 62.749,
+"end": 62.829
+},
+{
+"word": "surface",
+"start": 62.829,
+"end": 63.349
+},
+{
+"word": "is",
+"start": 63.349,
+"end": 63.549
+},
+{
+"word": "four",
+"start": 63.549,
+"end": 63.919
+},
+{
+"word": "hundred",
+"start": 63.919,
+"end": 64.349
+},
+{
+"word": "and",
+"start": 64.349,
+"end": 64.559
+},
+{
+"word": "sixty",
+"start": 64.559,
+"end": 64.929
+},
+{
+"word": "four",
+"start": 64.929,
+"end": 65.189
+},
+{
+"word": "degrees",
+"start": 65.189,
+"end": 65.559
+},
+{
+"word": "Celsius.",
+"start": 65.559,
+"end": 66.269,
+"eos": true
+},
+{
+"word": "Hot",
+"start": 66.616,
+"end": 66.856
+},
+{
+"word": "enough",
+"start": 66.856,
+"end": 67.096
+},
+{
+"word": "to",
+"start": 67.096,
+"end": 67.216
+},
+{
+"word": "melt",
+"start": 67.216,
+"end": 67.526
+},
+{
+"word": "lead.",
+"start": 67.526,
+"end": 68.016,
+"eos": true
+},
+{
+"word": "Hotter",
+"start": 68.366,
+"end": 68.736
+},
+{
+"word": "than",
+"start": 68.736,
+"end": 68.926
+},
+{
+"word": "Mercury,",
+"start": 68.926,
+"end": 69.576
+},
+{
+"word": "which",
+"start": 69.746,
+"end": 69.916
+},
+{
+"word": "is",
+"start": 69.916,
+"end": 70.056
+},
+{
+"word": "far",
+"start": 70.056,
+"end": 70.316
+},
+{
+"word": "closer",
+"start": 70.316,
+"end": 70.756
+},
+{
+"word": "to",
+"start": 70.756,
+"end": 70.856
+},
+{
+"word": "the",
+"start": 70.856,
+"end": 70.946
+},
+{
+"word": "Sun.",
+"start": 70.946,
+"end": 71.426,
+"eos": true
+},
+{
+"word": "The",
+"start": 71.778,
+"end": 71.848
+},
+{
+"word": "Soviet",
+"start": 71.848,
+"end": 72.318
+},
+{
+"word": "Union",
+"start": 72.318,
+"end": 72.728
+},
+{
+"word": "landed",
+"start": 72.728,
+"end": 73.188
+},
+{
+"word": "probes",
+"start": 73.188,
+"end": 73.628
+},
+{
+"word": "there.",
+"start": 73.628,
+"end": 73.978,
+"eos": true
+},
+{
+"word": "The",
+"start": 74.329,
+"end": 74.429
+},
+{
+"word": "toughest",
+"start": 74.429,
+"end": 74.889
+},
+{
+"word": "one",
+"start": 74.889,
+"end": 75.099
+},
+{
+"word": "lasted",
+"start": 75.099,
+"end": 75.589
+},
+{
+"word": "about",
+"start": 75.589,
+"end": 75.919
+},
+{
+"word": "two",
+"start": 75.919,
+"end": 76.239
+},
+{
+"word": "hours",
+"start": 76.239,
+"end": 76.689
+},
+{
+"word": "before",
+"start": 76.689,
+"end": 77.019
+},
+{
+"word": "it",
+"start": 77.019,
+"end": 77.079
+},
+{
+"word": "was",
+"start": 77.079,
+"end": 77.239
+},
+{
+"word": "cooked",
+"start": 77.239,
+"end": 77.599
+},
+{
+"word": "and",
+"start": 77.599,
+"end": 77.739
+},
+{
+"word": "crushed.",
+"start": 77.739,
+"end": 78.319,
+"eos": true
+},
+{
+"word": "And",
+"start": 78.665,
+"end": 78.795
+},
+{
+"word": "yet",
+"start": 78.795,
+"end": 78.985
+},
+{
+"word": "Venus",
+"start": 78.985,
+"end": 79.465
+},
+{
+"word": "is",
+"start": 79.465,
+"end": 79.615
+},
+{
+"word": "almost",
+"start": 79.615,
+"end": 80.035
+},
+{
+"word": "exactly",
+"start": 80.035,
+"end": 80.675
+},
+{
+"word": "the",
+"start": 80.675,
+"end": 80.765
+},
+{
+"word": "size",
+"start": 80.765,
+"end": 81.245
+},
+{
+"word": "of",
+"start": 81.245,
+"end": 81.315
+},
+{
+"word": "Earth.",
+"start": 81.315,
+"end": 81.785,
+"eos": true
+},
+{
+"word": "Our",
+"start": 82.137,
+"end": 82.257
+},
+{
+"word": "twin,",
+"start": 82.257,
+"end": 82.617
+},
+{
+"word": "gone",
+"start": 82.617,
+"end": 82.857
+},
+{
+"word": "terribly",
+"start": 82.857,
+"end": 83.307
+},
+{
+"word": "wrong.",
+"start": 83.307,
+"end": 83.697,
+"eos": true
+},
+{
+"word": "So",
+"start": 84.052,
+"end": 84.212
+},
+{
+"word": "the",
+"start": 84.212,
+"end": 84.302
+},
+{
+"word": "next",
+"start": 84.302,
+"end": 84.572
+},
+{
+"word": "time",
+"start": 84.572,
+"end": 84.862
+},
+{
+"word": "you",
+"start": 84.862,
+"end": 84.952
+},
+{
+"word": "have",
+"start": 84.952,
+"end": 85.152
+},
+{
+"word": "a",
+"start": 85.152,
+"end": 85.182
+},
+{
+"word": "long",
+"start": 85.182,
+"end": 85.562
+},
+{
+"word": "day,",
+"start": 85.562,
+"end": 85.842
+},
+{
+"word": "remember.",
+"start": 85.842,
+"end": 86.452,
+"eos": true
+},
+{
+"word": "On",
+"start": 86.798,
+"end": 87.008
+},
+{
+"word": "Venus,",
+"start": 87.008,
+"end": 87.498
+},
+{
+"word": "it",
+"start": 87.498,
+"end": 87.628
+},
+{
+"word": "would",
+"start": 87.628,
+"end": 87.788
+},
+{
+"word": "have",
+"start": 87.788,
+"end": 87.878
+},
+{
+"word": "lasted",
+"start": 87.878,
+"end": 88.328
+},
+{
+"word": "eight",
+"start": 88.328,
+"end": 88.518
+},
+{
+"word": "months.",
+"start": 88.518,
+"end": 89.058,
+"eos": true
+}
+]

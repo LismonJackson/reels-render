@@ -1,0 +1,31 @@
+# title: A visitor older than the Sun
+# mood: mystery
+# source: https://en.wikipedia.org/wiki/3I/ATLAS
+@hook sfx=riser
+In July {2025|twenty twenty five}, a telescope in Chile spotted something falling toward the Sun that does not belong to our solar system.
+@name
+It was named {3I/ATLAS|three eye atlas}. Three I, because it is only the third interstellar object ever seen.
+@how sfx=tick
+How do we know it came from another star? Speed.
+@speed sfx=whoosh
+It arrived at fifty eight kilometres every second. Far too fast for the Sun's gravity to hold on to. Its path is not a loop. It is a line that bends once and leaves.
+@comet
+As it warmed up, it grew a hazy tail. It is a comet. A ball of ice and dust, probably less than a kilometre across.
+@old sfx=ding
+And it may be ancient. By one estimate, between seven and fourteen billion years old. Our Sun is only four and a half billion.
+@older
+So this lump of ice may have been drifting between the stars since before the Earth existed.
+@look
+Every telescope we had turned to watch. Hubble. The James Webb Space Telescope. Even spacecraft orbiting Mars.
+@mars
+In October it passed twenty nine million kilometres from Mars, and orbiters there photographed it.
+@made
+Webb found it unusually rich in carbon dioxide.
+@water sfx=splash
+And it was pouring out water vapour. About seventy Olympic swimming pools of it every day.
+@safe
+It never came close to us. At its nearest, it was farther from Earth than the Sun is.
+@leave sfx=whoosh
+In March {2026|twenty twenty six} it swept past Jupiter. Now it is on its way out.
+@end
+It will never come back. A messenger from a place we will never see, passing through just once.

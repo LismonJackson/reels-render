@@ -1,0 +1,107 @@
+{
+"duration": 92.258,
+"title": "The 2,000 year old computer",
+"mood": "mystery",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"splash",
+0.0
+]
+]
+},
+{
+"name": "divers",
+"t": 10.259
+},
+{
+"name": "lump",
+"t": 18.104
+},
+{
+"name": "gear",
+"t": 22.688,
+"sfx": [
+[
+"tick",
+0.0
+]
+]
+},
+{
+"name": "box",
+"t": 30.711
+},
+{
+"name": "crank",
+"t": 39.717,
+"sfx": [
+[
+"tick",
+0.0
+],
+[
+"tick",
+0.4
+],
+[
+"tick",
+0.8
+]
+]
+},
+{
+"name": "sky",
+"t": 44.563
+},
+{
+"name": "moon",
+"t": 48.746
+},
+{
+"name": "eclipse",
+"t": 51.856,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "games",
+"t": 55.203,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "xray",
+"t": 59.844,
+"sfx": [
+[
+"zap",
+0.0
+]
+]
+},
+{
+"name": "lost",
+"t": 68.754
+},
+{
+"name": "who",
+"t": 79.047
+},
+{
+"name": "end",
+"t": 82.944
+}
+]
+}

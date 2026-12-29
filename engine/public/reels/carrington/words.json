@@ -1,0 +1,1291 @@
+[
+{
+"word": "In",
+"start": 0.35,
+"end": 0.47
+},
+{
+"word": "1859,",
+"start": 0.47,
+"end": 1.78
+},
+{
+"word": "a",
+"start": 2.01,
+"end": 2.09
+},
+{
+"word": "storm",
+"start": 2.09,
+"end": 2.61
+},
+{
+"word": "from",
+"start": 2.61,
+"end": 2.82
+},
+{
+"word": "the",
+"start": 2.82,
+"end": 2.91
+},
+{
+"word": "Sun",
+"start": 2.91,
+"end": 3.35
+},
+{
+"word": "hit",
+"start": 3.35,
+"end": 3.63
+},
+{
+"word": "the",
+"start": 3.63,
+"end": 3.74
+},
+{
+"word": "telegraph",
+"start": 3.74,
+"end": 4.35
+},
+{
+"word": "network",
+"start": 4.35,
+"end": 4.79
+},
+{
+"word": "so",
+"start": 4.79,
+"end": 5.14
+},
+{
+"word": "hard",
+"start": 5.14,
+"end": 5.69
+},
+{
+"word": "that",
+"start": 5.88,
+"end": 6.02
+},
+{
+"word": "operators",
+"start": 6.02,
+"end": 6.79
+},
+{
+"word": "could",
+"start": 6.79,
+"end": 6.97
+},
+{
+"word": "send",
+"start": 6.97,
+"end": 7.34
+},
+{
+"word": "messages",
+"start": 7.34,
+"end": 8.05
+},
+{
+"word": "with",
+"start": 8.05,
+"end": 8.19
+},
+{
+"word": "their",
+"start": 8.19,
+"end": 8.34
+},
+{
+"word": "batteries",
+"start": 8.34,
+"end": 9.02
+},
+{
+"word": "unplugged.",
+"start": 9.02,
+"end": 9.83,
+"eos": true
+},
+{
+"word": "On",
+"start": 10.183,
+"end": 10.313
+},
+{
+"word": "the",
+"start": 10.313,
+"end": 10.373
+},
+{
+"word": "first",
+"start": 10.373,
+"end": 10.763
+},
+{
+"word": "of",
+"start": 10.763,
+"end": 10.823
+},
+{
+"word": "September,",
+"start": 10.823,
+"end": 11.453
+},
+{
+"word": "an",
+"start": 11.653,
+"end": 11.853
+},
+{
+"word": "English",
+"start": 11.853,
+"end": 12.313
+},
+{
+"word": "astronomer",
+"start": 12.313,
+"end": 13.033
+},
+{
+"word": "named",
+"start": 13.033,
+"end": 13.373
+},
+{
+"word": "Richard",
+"start": 13.373,
+"end": 13.803
+},
+{
+"word": "Carrington",
+"start": 13.803,
+"end": 14.443
+},
+{
+"word": "was",
+"start": 14.443,
+"end": 14.633
+},
+{
+"word": "sketching",
+"start": 14.633,
+"end": 15.173
+},
+{
+"word": "sunspots.",
+"start": 15.173,
+"end": 16.073,
+"eos": true
+},
+{
+"word": "Suddenly,",
+"start": 16.424,
+"end": 16.994
+},
+{
+"word": "patches",
+"start": 17.074,
+"end": 17.584
+},
+{
+"word": "of",
+"start": 17.584,
+"end": 17.714
+},
+{
+"word": "brilliant",
+"start": 17.714,
+"end": 18.224
+},
+{
+"word": "white",
+"start": 18.224,
+"end": 18.564
+},
+{
+"word": "light",
+"start": 18.564,
+"end": 18.864
+},
+{
+"word": "flared",
+"start": 18.864,
+"end": 19.264
+},
+{
+"word": "up",
+"start": 19.264,
+"end": 19.434
+},
+{
+"word": "on",
+"start": 19.434,
+"end": 19.564
+},
+{
+"word": "the",
+"start": 19.564,
+"end": 19.634
+},
+{
+"word": "Sun.",
+"start": 19.634,
+"end": 20.044,
+"eos": true
+},
+{
+"word": "It",
+"start": 20.395,
+"end": 20.485
+},
+{
+"word": "was",
+"start": 20.485,
+"end": 20.645
+},
+{
+"word": "the",
+"start": 20.645,
+"end": 20.725
+},
+{
+"word": "first",
+"start": 20.725,
+"end": 21.155
+},
+{
+"word": "solar",
+"start": 21.155,
+"end": 21.475
+},
+{
+"word": "flare",
+"start": 21.475,
+"end": 21.935
+},
+{
+"word": "anyone",
+"start": 22.055,
+"end": 22.425
+},
+{
+"word": "had",
+"start": 22.425,
+"end": 22.575
+},
+{
+"word": "ever",
+"start": 22.575,
+"end": 22.815
+},
+{
+"word": "recorded.",
+"start": 22.815,
+"end": 23.435,
+"eos": true
+},
+{
+"word": "The",
+"start": 23.783,
+"end": 23.853
+},
+{
+"word": "Sun",
+"start": 23.853,
+"end": 24.163
+},
+{
+"word": "had",
+"start": 24.163,
+"end": 24.313
+},
+{
+"word": "also",
+"start": 24.313,
+"end": 24.693
+},
+{
+"word": "hurled",
+"start": 24.693,
+"end": 25.033
+},
+{
+"word": "a",
+"start": 25.033,
+"end": 25.063
+},
+{
+"word": "huge",
+"start": 25.063,
+"end": 25.513
+},
+{
+"word": "cloud",
+"start": 25.513,
+"end": 25.943
+},
+{
+"word": "of",
+"start": 25.943,
+"end": 26.033
+},
+{
+"word": "charged",
+"start": 26.033,
+"end": 26.613
+},
+{
+"word": "gas",
+"start": 26.613,
+"end": 27.103
+},
+{
+"word": "toward",
+"start": 27.103,
+"end": 27.513
+},
+{
+"word": "Earth.",
+"start": 27.513,
+"end": 27.913,
+"eos": true
+},
+{
+"word": "Clouds",
+"start": 28.262,
+"end": 28.672
+},
+{
+"word": "like",
+"start": 28.672,
+"end": 28.842
+},
+{
+"word": "that",
+"start": 28.842,
+"end": 29.002
+},
+{
+"word": "usually",
+"start": 29.002,
+"end": 29.492
+},
+{
+"word": "take",
+"start": 29.492,
+"end": 29.792
+},
+{
+"word": "several",
+"start": 29.792,
+"end": 30.222
+},
+{
+"word": "days",
+"start": 30.222,
+"end": 30.552
+},
+{
+"word": "to",
+"start": 30.552,
+"end": 30.722
+},
+{
+"word": "arrive.",
+"start": 30.722,
+"end": 31.192,
+"eos": true
+},
+{
+"word": "This",
+"start": 31.545,
+"end": 31.755
+},
+{
+"word": "one",
+"start": 31.755,
+"end": 31.985
+},
+{
+"word": "took",
+"start": 31.985,
+"end": 32.215
+},
+{
+"word": "under",
+"start": 32.215,
+"end": 32.475
+},
+{
+"word": "eighteen",
+"start": 32.475,
+"end": 32.875
+},
+{
+"word": "hours.",
+"start": 32.875,
+"end": 33.495,
+"eos": true
+},
+{
+"word": "That",
+"start": 33.851,
+"end": 34.041
+},
+{
+"word": "night,",
+"start": 34.041,
+"end": 34.281
+},
+{
+"word": "the",
+"start": 34.281,
+"end": 34.361
+},
+{
+"word": "sky",
+"start": 34.361,
+"end": 34.681
+},
+{
+"word": "lit",
+"start": 34.681,
+"end": 34.881
+},
+{
+"word": "up.",
+"start": 34.881,
+"end": 35.191,
+"eos": true
+},
+{
+"word": "Auroras",
+"start": 35.537,
+"end": 36.157
+},
+{
+"word": "were",
+"start": 36.157,
+"end": 36.287
+},
+{
+"word": "seen",
+"start": 36.287,
+"end": 36.667
+},
+{
+"word": "in",
+"start": 36.667,
+"end": 36.797
+},
+{
+"word": "Cuba,",
+"start": 36.797,
+"end": 37.337
+},
+{
+"word": "in",
+"start": 37.337,
+"end": 37.467
+},
+{
+"word": "Hawaii,",
+"start": 37.467,
+"end": 38.157
+},
+{
+"word": "and",
+"start": 38.157,
+"end": 38.397
+},
+{
+"word": "in",
+"start": 38.397,
+"end": 38.517
+},
+{
+"word": "Colombia,",
+"start": 38.517,
+"end": 39.177
+},
+{
+"word": "close",
+"start": 39.337,
+"end": 39.657
+},
+{
+"word": "to",
+"start": 39.657,
+"end": 39.757
+},
+{
+"word": "the",
+"start": 39.757,
+"end": 39.897
+},
+{
+"word": "equator.",
+"start": 39.897,
+"end": 40.477,
+"eos": true
+},
+{
+"word": "In",
+"start": 40.832,
+"end": 40.942
+},
+{
+"word": "the",
+"start": 40.942,
+"end": 41.012
+},
+{
+"word": "Rocky",
+"start": 41.012,
+"end": 41.442
+},
+{
+"word": "Mountains,",
+"start": 41.442,
+"end": 42.172
+},
+{
+"word": "gold",
+"start": 42.172,
+"end": 42.652
+},
+{
+"word": "miners",
+"start": 42.652,
+"end": 43.132
+},
+{
+"word": "woke",
+"start": 43.132,
+"end": 43.432
+},
+{
+"word": "up,",
+"start": 43.432,
+"end": 43.702
+},
+{
+"word": "thought",
+"start": 43.832,
+"end": 44.082
+},
+{
+"word": "it",
+"start": 44.082,
+"end": 44.142
+},
+{
+"word": "was",
+"start": 44.142,
+"end": 44.312
+},
+{
+"word": "morning,",
+"start": 44.312,
+"end": 44.892
+},
+{
+"word": "and",
+"start": 44.892,
+"end": 45.032
+},
+{
+"word": "started",
+"start": 45.032,
+"end": 45.452
+},
+{
+"word": "making",
+"start": 45.452,
+"end": 45.832
+},
+{
+"word": "breakfast.",
+"start": 45.832,
+"end": 46.512,
+"eos": true
+},
+{
+"word": "In",
+"start": 46.862,
+"end": 46.982
+},
+{
+"word": "the",
+"start": 46.982,
+"end": 47.052
+},
+{
+"word": "northeastern",
+"start": 47.052,
+"end": 47.882
+},
+{
+"word": "United",
+"start": 47.882,
+"end": 48.332
+},
+{
+"word": "States,",
+"start": 48.332,
+"end": 48.872
+},
+{
+"word": "people",
+"start": 49.062,
+"end": 49.472
+},
+{
+"word": "could",
+"start": 49.472,
+"end": 49.652
+},
+{
+"word": "read",
+"start": 49.652,
+"end": 49.942
+},
+{
+"word": "a",
+"start": 49.942,
+"end": 49.972
+},
+{
+"word": "newspaper",
+"start": 49.972,
+"end": 50.722
+},
+{
+"word": "by",
+"start": 50.722,
+"end": 50.912
+},
+{
+"word": "the",
+"start": 50.912,
+"end": 51.012
+},
+{
+"word": "light",
+"start": 51.012,
+"end": 51.452
+},
+{
+"word": "of",
+"start": 51.452,
+"end": 51.582
+},
+{
+"word": "the",
+"start": 51.582,
+"end": 51.712
+},
+{
+"word": "aurora.",
+"start": 51.712,
+"end": 52.352,
+"eos": true
+},
+{
+"word": "But",
+"start": 52.701,
+"end": 52.811
+},
+{
+"word": "the",
+"start": 52.811,
+"end": 52.881
+},
+{
+"word": "strangest",
+"start": 52.881,
+"end": 53.601
+},
+{
+"word": "things",
+"start": 53.601,
+"end": 53.951
+},
+{
+"word": "happened",
+"start": 53.951,
+"end": 54.391
+},
+{
+"word": "on",
+"start": 54.391,
+"end": 54.521
+},
+{
+"word": "the",
+"start": 54.521,
+"end": 54.601
+},
+{
+"word": "telegraph",
+"start": 54.601,
+"end": 55.181
+},
+{
+"word": "lines.",
+"start": 55.181,
+"end": 55.731,
+"eos": true
+},
+{
+"word": "Operators",
+"start": 56.08,
+"end": 56.64
+},
+{
+"word": "got",
+"start": 56.64,
+"end": 56.82
+},
+{
+"word": "electric",
+"start": 56.82,
+"end": 57.29
+},
+{
+"word": "shocks.",
+"start": 57.29,
+"end": 57.88,
+"eos": true
+},
+{
+"word": "Sparks",
+"start": 58.235,
+"end": 58.695
+},
+{
+"word": "flew",
+"start": 58.695,
+"end": 58.955
+},
+{
+"word": "from",
+"start": 58.955,
+"end": 59.125
+},
+{
+"word": "the",
+"start": 59.125,
+"end": 59.255
+},
+{
+"word": "equipment.",
+"start": 59.255,
+"end": 59.835,
+"eos": true
+},
+{
+"word": "Then",
+"start": 60.19,
+"end": 60.41
+},
+{
+"word": "two",
+"start": 60.41,
+"end": 60.69
+},
+{
+"word": "operators,",
+"start": 60.69,
+"end": 61.5
+},
+{
+"word": "in",
+"start": 61.5,
+"end": 61.68
+},
+{
+"word": "Boston",
+"start": 61.68,
+"end": 62.22
+},
+{
+"word": "and",
+"start": 62.22,
+"end": 62.33
+},
+{
+"word": "in",
+"start": 62.33,
+"end": 62.47
+},
+{
+"word": "Portland,",
+"start": 62.47,
+"end": 63.06
+},
+{
+"word": "tried",
+"start": 63.27,
+"end": 63.6
+},
+{
+"word": "an",
+"start": 63.6,
+"end": 63.68
+},
+{
+"word": "experiment.",
+"start": 63.68,
+"end": 64.44,
+"eos": true
+},
+{
+"word": "They",
+"start": 64.792,
+"end": 64.962
+},
+{
+"word": "disconnected",
+"start": 64.962,
+"end": 65.662
+},
+{
+"word": "their",
+"start": 65.662,
+"end": 65.812
+},
+{
+"word": "batteries.",
+"start": 65.812,
+"end": 66.502,
+"eos": true
+},
+{
+"word": "The",
+"start": 66.85,
+"end": 66.93
+},
+{
+"word": "line",
+"start": 66.93,
+"end": 67.27
+},
+{
+"word": "kept",
+"start": 67.27,
+"end": 67.56
+},
+{
+"word": "working.",
+"start": 67.56,
+"end": 68.1,
+"eos": true
+},
+{
+"word": "For",
+"start": 68.454,
+"end": 68.604
+},
+{
+"word": "about",
+"start": 68.604,
+"end": 68.894
+},
+{
+"word": "two",
+"start": 68.894,
+"end": 69.214
+},
+{
+"word": "hours,",
+"start": 69.214,
+"end": 69.824
+},
+{
+"word": "they",
+"start": 69.824,
+"end": 70.004
+},
+{
+"word": "chatted",
+"start": 70.004,
+"end": 70.514
+},
+{
+"word": "using",
+"start": 70.514,
+"end": 70.844
+},
+{
+"word": "nothing",
+"start": 70.844,
+"end": 71.364
+},
+{
+"word": "but",
+"start": 71.364,
+"end": 71.494
+},
+{
+"word": "the",
+"start": 71.494,
+"end": 71.564
+},
+{
+"word": "current",
+"start": 71.564,
+"end": 72.014
+},
+{
+"word": "from",
+"start": 72.014,
+"end": 72.204
+},
+{
+"word": "the",
+"start": 72.204,
+"end": 72.324
+},
+{
+"word": "aurora.",
+"start": 72.324,
+"end": 72.934,
+"eos": true
+},
+{
+"word": "Back",
+"start": 73.282,
+"end": 73.542
+},
+{
+"word": "then,",
+"start": 73.542,
+"end": 73.912
+},
+{
+"word": "the",
+"start": 73.912,
+"end": 74.032
+},
+{
+"word": "telegraph",
+"start": 74.032,
+"end": 74.732
+},
+{
+"word": "was",
+"start": 74.732,
+"end": 74.922
+},
+{
+"word": "the",
+"start": 74.922,
+"end": 75.062
+},
+{
+"word": "only",
+"start": 75.062,
+"end": 75.482
+},
+{
+"word": "electrical",
+"start": 75.482,
+"end": 76.082
+},
+{
+"word": "network",
+"start": 76.082,
+"end": 76.522
+},
+{
+"word": "on",
+"start": 76.522,
+"end": 76.702
+},
+{
+"word": "Earth.",
+"start": 76.702,
+"end": 77.182,
+"eos": true
+},
+{
+"word": "Today",
+"start": 77.531,
+"end": 77.841
+},
+{
+"word": "we",
+"start": 77.841,
+"end": 77.991
+},
+{
+"word": "have",
+"start": 77.991,
+"end": 78.161
+},
+{
+"word": "power",
+"start": 78.161,
+"end": 78.501
+},
+{
+"word": "grids,",
+"start": 78.501,
+"end": 79.011
+},
+{
+"word": "satellites,",
+"start": 79.071,
+"end": 79.771
+},
+{
+"word": "and",
+"start": 79.771,
+"end": 79.921
+},
+{
+"word": "the",
+"start": 79.921,
+"end": 80.051
+},
+{
+"word": "internet.",
+"start": 80.051,
+"end": 80.501,
+"eos": true
+},
+{
+"word": "One",
+"start": 80.85,
+"end": 81.11
+},
+{
+"word": "estimate",
+"start": 81.11,
+"end": 81.66
+},
+{
+"word": "says",
+"start": 81.66,
+"end": 81.98
+},
+{
+"word": "a",
+"start": 81.98,
+"end": 82.03
+},
+{
+"word": "similar",
+"start": 82.03,
+"end": 82.56
+},
+{
+"word": "storm",
+"start": 82.56,
+"end": 83.11
+},
+{
+"word": "could",
+"start": 83.11,
+"end": 83.29
+},
+{
+"word": "cost",
+"start": 83.29,
+"end": 83.69
+},
+{
+"word": "the",
+"start": 83.69,
+"end": 83.76
+},
+{
+"word": "United",
+"start": 83.76,
+"end": 84.26
+},
+{
+"word": "States",
+"start": 84.26,
+"end": 84.64
+},
+{
+"word": "alone",
+"start": 84.64,
+"end": 85.19
+},
+{
+"word": "up",
+"start": 85.41,
+"end": 85.56
+},
+{
+"word": "to",
+"start": 85.56,
+"end": 85.67
+},
+{
+"word": "$2.6 trillion.",
+"start": 85.67,
+"end": 87.83,
+"eos": true
+},
+{
+"word": "And",
+"start": 88.183,
+"end": 88.313
+},
+{
+"word": "in",
+"start": 88.313,
+"end": 88.453
+},
+{
+"word": "July",
+"start": 88.453,
+"end": 88.923
+},
+{
+"word": "2012,",
+"start": 88.923,
+"end": 89.823
+},
+{
+"word": "a",
+"start": 90.093,
+"end": 90.153
+},
+{
+"word": "storm",
+"start": 90.153,
+"end": 90.663
+},
+{
+"word": "of",
+"start": 90.663,
+"end": 90.753
+},
+{
+"word": "the",
+"start": 90.753,
+"end": 90.833
+},
+{
+"word": "same",
+"start": 90.833,
+"end": 91.233
+},
+{
+"word": "class",
+"start": 91.233,
+"end": 91.653
+},
+{
+"word": "tore",
+"start": 91.653,
+"end": 92.053
+},
+{
+"word": "across",
+"start": 92.053,
+"end": 92.473
+},
+{
+"word": "Earth's",
+"start": 92.473,
+"end": 92.853
+},
+{
+"word": "orbit.",
+"start": 92.853,
+"end": 93.273,
+"eos": true
+},
+{
+"word": "It",
+"start": 93.621,
+"end": 93.731
+},
+{
+"word": "missed",
+"start": 93.731,
+"end": 94.001
+},
+{
+"word": "us",
+"start": 94.001,
+"end": 94.121
+},
+{
+"word": "by",
+"start": 94.121,
+"end": 94.311
+},
+{
+"word": "about",
+"start": 94.311,
+"end": 94.591
+},
+{
+"word": "nine",
+"start": 94.591,
+"end": 94.941
+},
+{
+"word": "days.",
+"start": 94.941,
+"end": 95.451,
+"eos": true
+},
+{
+"word": "Sooner",
+"start": 95.804,
+"end": 96.164
+},
+{
+"word": "or",
+"start": 96.164,
+"end": 96.274
+},
+{
+"word": "later,",
+"start": 96.274,
+"end": 96.704
+},
+{
+"word": "the",
+"start": 96.804,
+"end": 96.884
+},
+{
+"word": "Sun",
+"start": 96.884,
+"end": 97.194
+},
+{
+"word": "will",
+"start": 97.194,
+"end": 97.334
+},
+{
+"word": "do",
+"start": 97.334,
+"end": 97.534
+},
+{
+"word": "it",
+"start": 97.534,
+"end": 97.694
+},
+{
+"word": "again.",
+"start": 97.694,
+"end": 98.114,
+"eos": true
+}
+]

@@ -1,0 +1,131 @@
+{
+"duration": 96.427,
+"title": "The strangest marathon ever run",
+"mood": "playful",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"drum",
+0.0
+]
+]
+},
+{
+"name": "heat",
+"t": 5.77
+},
+{
+"name": "dust",
+"t": 11.666,
+"sfx": [
+[
+"rumble",
+0.0
+]
+]
+},
+{
+"name": "water",
+"t": 19.724,
+"sfx": [
+[
+"splash",
+0.0
+]
+]
+},
+{
+"name": "lorz",
+"t": 23.283,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "hicks",
+"t": 32.776
+},
+{
+"name": "poison",
+"t": 39.225,
+"sfx": [
+[
+"bubble",
+0.0
+]
+]
+},
+{
+"name": "carry",
+"t": 47.934,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "carv",
+"t": 54.691
+},
+{
+"name": "clothes",
+"t": 62.067,
+"sfx": [
+[
+"tick",
+0.0
+]
+]
+},
+{
+"name": "apples",
+"t": 64.915,
+"sfx": [
+[
+"pop",
+0.0
+]
+]
+},
+{
+"name": "fourth",
+"t": 75.399,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "dog",
+"t": 77.057,
+"sfx": [
+[
+"drum",
+0.0
+],
+[
+"drum",
+0.3
+]
+]
+},
+{
+"name": "toll",
+"t": 86.158
+},
+{
+"name": "end",
+"t": 89.138
+}
+]
+}

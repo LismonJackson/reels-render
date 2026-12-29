@@ -1,0 +1,1281 @@
+[
+{
+"word": "On",
+"start": 0.35,
+"end": 0.47
+},
+{
+"word": "the",
+"start": 0.47,
+"end": 0.54
+},
+{
+"word": "third",
+"start": 0.54,
+"end": 0.96
+},
+{
+"word": "of",
+"start": 0.96,
+"end": 1.04
+},
+{
+"word": "September,",
+"start": 1.04,
+"end": 1.77
+},
+{
+"word": "1967,",
+"start": 1.77,
+"end": 3.23
+},
+{
+"word": "at",
+"start": 3.43,
+"end": 3.58
+},
+{
+"word": "exactly",
+"start": 3.58,
+"end": 4.17
+},
+{
+"word": "five",
+"start": 4.17,
+"end": 4.64
+},
+{
+"word": "in",
+"start": 4.64,
+"end": 4.74
+},
+{
+"word": "the",
+"start": 4.74,
+"end": 4.8
+},
+{
+"word": "morning,",
+"start": 4.8,
+"end": 5.35
+},
+{
+"word": "an",
+"start": 5.56,
+"end": 5.69
+},
+{
+"word": "entire",
+"start": 5.69,
+"end": 6.24
+},
+{
+"word": "country",
+"start": 6.24,
+"end": 6.78
+},
+{
+"word": "switched",
+"start": 6.78,
+"end": 7.23
+},
+{
+"word": "to",
+"start": 7.23,
+"end": 7.31
+},
+{
+"word": "the",
+"start": 7.31,
+"end": 7.46
+},
+{
+"word": "other",
+"start": 7.46,
+"end": 7.7
+},
+{
+"word": "side",
+"start": 7.7,
+"end": 8.03
+},
+{
+"word": "of",
+"start": 8.03,
+"end": 8.11
+},
+{
+"word": "the",
+"start": 8.11,
+"end": 8.18
+},
+{
+"word": "road.",
+"start": 8.18,
+"end": 8.75,
+"eos": true
+},
+{
+"word": "Sweden",
+"start": 9.098,
+"end": 9.498
+},
+{
+"word": "drove",
+"start": 9.498,
+"end": 9.838
+},
+{
+"word": "on",
+"start": 9.838,
+"end": 9.978
+},
+{
+"word": "the",
+"start": 9.978,
+"end": 10.048
+},
+{
+"word": "left.",
+"start": 10.048,
+"end": 10.538,
+"eos": true
+},
+{
+"word": "Every",
+"start": 10.889,
+"end": 11.139
+},
+{
+"word": "one",
+"start": 11.139,
+"end": 11.319
+},
+{
+"word": "of",
+"start": 11.319,
+"end": 11.389
+},
+{
+"word": "its",
+"start": 11.389,
+"end": 11.549
+},
+{
+"word": "neighbours",
+"start": 11.549,
+"end": 12.039
+},
+{
+"word": "drove",
+"start": 12.039,
+"end": 12.509
+},
+{
+"word": "on",
+"start": 12.509,
+"end": 12.639
+},
+{
+"word": "the",
+"start": 12.639,
+"end": 12.709
+},
+{
+"word": "right.",
+"start": 12.709,
+"end": 13.189,
+"eos": true
+},
+{
+"word": "Stranger",
+"start": 13.541,
+"end": 14.151
+},
+{
+"word": "still,",
+"start": 14.151,
+"end": 14.681
+},
+{
+"word": "more",
+"start": 14.912,
+"end": 15.151
+},
+{
+"word": "than",
+"start": 15.151,
+"end": 15.331
+},
+{
+"word": "ninety",
+"start": 15.331,
+"end": 15.701
+},
+{
+"word": "percent",
+"start": 15.701,
+"end": 16.111
+},
+{
+"word": "of",
+"start": 16.111,
+"end": 16.191
+},
+{
+"word": "Swedish",
+"start": 16.191,
+"end": 16.631
+},
+{
+"word": "cars",
+"start": 16.631,
+"end": 17.142
+},
+{
+"word": "had",
+"start": 17.142,
+"end": 17.322
+},
+{
+"word": "the",
+"start": 17.322,
+"end": 17.381
+},
+{
+"word": "steering",
+"start": 17.381,
+"end": 17.892
+},
+{
+"word": "wheel",
+"start": 17.892,
+"end": 18.212
+},
+{
+"word": "on",
+"start": 18.212,
+"end": 18.341
+},
+{
+"word": "the",
+"start": 18.341,
+"end": 18.401
+},
+{
+"word": "left.",
+"start": 18.401,
+"end": 18.901,
+"eos": true
+},
+{
+"word": "Overtaking",
+"start": 19.257,
+"end": 19.917
+},
+{
+"word": "on",
+"start": 19.917,
+"end": 20.047
+},
+{
+"word": "a",
+"start": 20.047,
+"end": 20.087
+},
+{
+"word": "narrow",
+"start": 20.087,
+"end": 20.487
+},
+{
+"word": "road",
+"start": 20.487,
+"end": 20.887
+},
+{
+"word": "was",
+"start": 20.887,
+"end": 21.097
+},
+{
+"word": "a",
+"start": 21.097,
+"end": 21.127
+},
+{
+"word": "gamble.",
+"start": 21.127,
+"end": 21.687,
+"eos": true
+},
+{
+"word": "The",
+"start": 22.036,
+"end": 22.106
+},
+{
+"word": "public",
+"start": 22.106,
+"end": 22.506
+},
+{
+"word": "hated",
+"start": 22.506,
+"end": 22.866
+},
+{
+"word": "the",
+"start": 22.866,
+"end": 23.006
+},
+{
+"word": "idea.",
+"start": 23.006,
+"end": 23.596,
+"eos": true
+},
+{
+"word": "In",
+"start": 23.943,
+"end": 24.063
+},
+{
+"word": "a",
+"start": 24.063,
+"end": 24.103
+},
+{
+"word": "referendum",
+"start": 24.103,
+"end": 24.943
+},
+{
+"word": "in",
+"start": 24.943,
+"end": 25.093
+},
+{
+"word": "1955,",
+"start": 25.093,
+"end": 26.413
+},
+{
+"word": "83%",
+"start": 26.773,
+"end": 27.873
+},
+{
+"word": "voted",
+"start": 27.873,
+"end": 28.283
+},
+{
+"word": "to",
+"start": 28.283,
+"end": 28.373
+},
+{
+"word": "stay",
+"start": 28.373,
+"end": 28.763
+},
+{
+"word": "on",
+"start": 28.763,
+"end": 28.933
+},
+{
+"word": "the",
+"start": 28.933,
+"end": 28.993
+},
+{
+"word": "left.",
+"start": 28.993,
+"end": 29.523,
+"eos": true
+},
+{
+"word": "Parliament",
+"start": 29.878,
+"end": 30.348
+},
+{
+"word": "went",
+"start": 30.348,
+"end": 30.508
+},
+{
+"word": "ahead",
+"start": 30.508,
+"end": 30.838
+},
+{
+"word": "anyway.",
+"start": 30.838,
+"end": 31.418,
+"eos": true
+},
+{
+"word": "The",
+"start": 31.764,
+"end": 31.824
+},
+{
+"word": "preparation",
+"start": 31.824,
+"end": 32.564
+},
+{
+"word": "took",
+"start": 32.564,
+"end": 32.764
+},
+{
+"word": "four",
+"start": 32.764,
+"end": 33.094
+},
+{
+"word": "years.",
+"start": 33.094,
+"end": 33.654,
+"eos": true
+},
+{
+"word": "About",
+"start": 34.001,
+"end": 34.301
+},
+{
+"word": "350,000",
+"start": 34.301,
+"end": 36.101
+},
+{
+"word": "road",
+"start": 36.101,
+"end": 36.371
+},
+{
+"word": "signs",
+"start": 36.371,
+"end": 36.911
+},
+{
+"word": "had",
+"start": 37.031,
+"end": 37.221
+},
+{
+"word": "to",
+"start": 37.221,
+"end": 37.291
+},
+{
+"word": "be",
+"start": 37.291,
+"end": 37.431
+},
+{
+"word": "removed",
+"start": 37.431,
+"end": 38.061
+},
+{
+"word": "or",
+"start": 38.061,
+"end": 38.361
+},
+{
+"word": "replaced.",
+"start": 38.361,
+"end": 39.131,
+"eos": true
+},
+{
+"word": "Thousands",
+"start": 39.484,
+"end": 39.974
+},
+{
+"word": "of",
+"start": 39.974,
+"end": 40.044
+},
+{
+"word": "buses",
+"start": 40.044,
+"end": 40.584
+},
+{
+"word": "got",
+"start": 40.584,
+"end": 40.844
+},
+{
+"word": "new",
+"start": 40.844,
+"end": 41.114
+},
+{
+"word": "doors",
+"start": 41.114,
+"end": 41.544
+},
+{
+"word": "on",
+"start": 41.544,
+"end": 41.654
+},
+{
+"word": "the",
+"start": 41.654,
+"end": 41.784
+},
+{
+"word": "other",
+"start": 41.784,
+"end": 41.994
+},
+{
+"word": "side.",
+"start": 41.994,
+"end": 42.524,
+"eos": true
+},
+{
+"word": "Every",
+"start": 42.876,
+"end": 43.126
+},
+{
+"word": "car",
+"start": 43.126,
+"end": 43.446
+},
+{
+"word": "needed",
+"start": 43.446,
+"end": 43.806
+},
+{
+"word": "new",
+"start": 43.806,
+"end": 43.986
+},
+{
+"word": "headlights.",
+"start": 43.986,
+"end": 44.676,
+"eos": true
+},
+{
+"word": "There",
+"start": 45.023,
+"end": 45.153
+},
+{
+"word": "was",
+"start": 45.153,
+"end": 45.323
+},
+{
+"word": "a",
+"start": 45.323,
+"end": 45.363
+},
+{
+"word": "logo,",
+"start": 45.363,
+"end": 46.023
+},
+{
+"word": "printed",
+"start": 46.123,
+"end": 46.473
+},
+{
+"word": "on",
+"start": 46.473,
+"end": 46.663
+},
+{
+"word": "milk",
+"start": 46.663,
+"end": 46.953
+},
+{
+"word": "cartons,",
+"start": 46.953,
+"end": 47.613
+},
+{
+"word": "and",
+"start": 47.613,
+"end": 47.763
+},
+{
+"word": "even",
+"start": 47.763,
+"end": 48.133
+},
+{
+"word": "on",
+"start": 48.133,
+"end": 48.333
+},
+{
+"word": "underwear.",
+"start": 48.333,
+"end": 49.013,
+"eos": true
+},
+{
+"word": "And",
+"start": 49.366,
+"end": 49.476
+},
+{
+"word": "there",
+"start": 49.476,
+"end": 49.566
+},
+{
+"word": "was",
+"start": 49.566,
+"end": 49.676
+},
+{
+"word": "a",
+"start": 49.676,
+"end": 49.726
+},
+{
+"word": "pop",
+"start": 49.726,
+"end": 50.056
+},
+{
+"word": "song,",
+"start": 50.056,
+"end": 50.456
+},
+{
+"word": "called,",
+"start": 50.456,
+"end": 50.996
+},
+{
+"word": "Keep",
+"start": 50.996,
+"end": 51.236
+},
+{
+"word": "to",
+"start": 51.236,
+"end": 51.346
+},
+{
+"word": "the",
+"start": 51.346,
+"end": 51.426
+},
+{
+"word": "right,",
+"start": 51.426,
+"end": 51.766
+},
+{
+"word": "Svensson.",
+"start": 51.766,
+"end": 52.446,
+"eos": true
+},
+{
+"word": "Then",
+"start": 52.793,
+"end": 53.043
+},
+{
+"word": "came",
+"start": 53.043,
+"end": 53.293
+},
+{
+"word": "the",
+"start": 53.293,
+"end": 53.363
+},
+{
+"word": "night",
+"start": 53.363,
+"end": 53.633
+},
+{
+"word": "itself.",
+"start": 53.633,
+"end": 54.293,
+"eos": true
+},
+{
+"word": "They",
+"start": 54.639,
+"end": 54.809
+},
+{
+"word": "called",
+"start": 54.809,
+"end": 55.149
+},
+{
+"word": "it",
+"start": 55.149,
+"end": 55.209
+},
+{
+"word": "Day",
+"start": 55.209,
+"end": 55.499
+},
+{
+"word": "H.",
+"start": 55.499,
+"end": 55.939,
+"eos": true
+},
+{
+"word": "Most",
+"start": 56.288,
+"end": 56.538
+},
+{
+"word": "traffic",
+"start": 56.538,
+"end": 57.008
+},
+{
+"word": "was",
+"start": 57.008,
+"end": 57.158
+},
+{
+"word": "banned",
+"start": 57.158,
+"end": 57.578
+},
+{
+"word": "from",
+"start": 57.578,
+"end": 57.818
+},
+{
+"word": "one",
+"start": 57.818,
+"end": 57.998
+},
+{
+"word": "in",
+"start": 57.998,
+"end": 58.098
+},
+{
+"word": "the",
+"start": 58.098,
+"end": 58.158
+},
+{
+"word": "morning.",
+"start": 58.158,
+"end": 58.658,
+"eos": true
+},
+{
+"word": "At",
+"start": 59.008,
+"end": 59.138
+},
+{
+"word": "ten",
+"start": 59.138,
+"end": 59.338
+},
+{
+"word": "to",
+"start": 59.338,
+"end": 59.398
+},
+{
+"word": "five,",
+"start": 59.398,
+"end": 59.918
+},
+{
+"word": "every",
+"start": 60.068,
+"end": 60.348
+},
+{
+"word": "vehicle",
+"start": 60.348,
+"end": 60.728
+},
+{
+"word": "still",
+"start": 60.728,
+"end": 61.068
+},
+{
+"word": "on",
+"start": 61.068,
+"end": 61.228
+},
+{
+"word": "the",
+"start": 61.228,
+"end": 61.298
+},
+{
+"word": "road",
+"start": 61.298,
+"end": 61.658
+},
+{
+"word": "had",
+"start": 61.658,
+"end": 61.858
+},
+{
+"word": "to",
+"start": 61.858,
+"end": 61.948
+},
+{
+"word": "stop.",
+"start": 61.948,
+"end": 62.498,
+"eos": true
+},
+{
+"word": "Then,",
+"start": 62.845,
+"end": 63.065
+},
+{
+"word": "slowly",
+"start": 63.065,
+"end": 63.615
+},
+{
+"word": "and",
+"start": 63.615,
+"end": 63.725
+},
+{
+"word": "carefully,",
+"start": 63.725,
+"end": 64.305
+},
+{
+"word": "cross",
+"start": 64.555,
+"end": 64.925
+},
+{
+"word": "to",
+"start": 64.925,
+"end": 65.035
+},
+{
+"word": "the",
+"start": 65.035,
+"end": 65.175
+},
+{
+"word": "other",
+"start": 65.175,
+"end": 65.355
+},
+{
+"word": "side,",
+"start": 65.355,
+"end": 65.765
+},
+{
+"word": "and",
+"start": 65.765,
+"end": 65.885
+},
+{
+"word": "stop",
+"start": 65.885,
+"end": 66.255
+},
+{
+"word": "again.",
+"start": 66.255,
+"end": 66.695,
+"eos": true
+},
+{
+"word": "At",
+"start": 67.051,
+"end": 67.171
+},
+{
+"word": "five",
+"start": 67.171,
+"end": 67.491
+},
+{
+"word": "o'clock",
+"start": 67.491,
+"end": 67.871
+},
+{
+"word": "precisely,",
+"start": 67.871,
+"end": 68.591
+},
+{
+"word": "everyone",
+"start": 68.831,
+"end": 69.311
+},
+{
+"word": "set",
+"start": 69.311,
+"end": 69.561
+},
+{
+"word": "off",
+"start": 69.561,
+"end": 69.771
+},
+{
+"word": "again.",
+"start": 69.771,
+"end": 70.191,
+"eos": true
+},
+{
+"word": "On",
+"start": 70.538,
+"end": 70.698
+},
+{
+"word": "the",
+"start": 70.698,
+"end": 70.768
+},
+{
+"word": "right.",
+"start": 70.768,
+"end": 71.308,
+"eos": true
+},
+{
+"word": "So",
+"start": 71.654,
+"end": 71.844
+},
+{
+"word": "how",
+"start": 71.844,
+"end": 71.994
+},
+{
+"word": "many",
+"start": 71.994,
+"end": 72.204
+},
+{
+"word": "crashes?",
+"start": 72.204,
+"end": 72.934,
+"eos": true
+},
+{
+"word": "On",
+"start": 73.282,
+"end": 73.442
+},
+{
+"word": "the",
+"start": 73.442,
+"end": 73.512
+},
+{
+"word": "day,",
+"start": 73.512,
+"end": 73.912
+},
+{
+"word": "157",
+"start": 74.002,
+"end": 75.322
+},
+{
+"word": "minor",
+"start": 75.322,
+"end": 75.742
+},
+{
+"word": "accidents.",
+"start": 75.742,
+"end": 76.502,
+"eos": true
+},
+{
+"word": "The",
+"start": 76.849,
+"end": 76.919
+},
+{
+"word": "following",
+"start": 76.919,
+"end": 77.439
+},
+{
+"word": "Monday,",
+"start": 77.439,
+"end": 77.949
+},
+{
+"word": "fewer",
+"start": 78.119,
+"end": 78.509
+},
+{
+"word": "than",
+"start": 78.509,
+"end": 78.659
+},
+{
+"word": "on",
+"start": 78.659,
+"end": 78.779
+},
+{
+"word": "a",
+"start": 78.779,
+"end": 78.809
+},
+{
+"word": "normal",
+"start": 78.809,
+"end": 79.219
+},
+{
+"word": "Monday.",
+"start": 79.219,
+"end": 79.779,
+"eos": true
+},
+{
+"word": "Everyone",
+"start": 80.128,
+"end": 80.598
+},
+{
+"word": "was",
+"start": 80.598,
+"end": 80.808
+},
+{
+"word": "driving",
+"start": 80.808,
+"end": 81.288
+},
+{
+"word": "so",
+"start": 81.288,
+"end": 81.528
+},
+{
+"word": "nervously",
+"start": 81.528,
+"end": 82.208
+},
+{
+"word": "that",
+"start": 82.208,
+"end": 82.628
+},
+{
+"word": "the",
+"start": 82.628,
+"end": 82.698
+},
+{
+"word": "roads",
+"start": 82.698,
+"end": 83.178
+},
+{
+"word": "actually",
+"start": 83.178,
+"end": 83.688
+},
+{
+"word": "got",
+"start": 83.688,
+"end": 83.958
+},
+{
+"word": "safer.",
+"start": 83.958,
+"end": 84.548,
+"eos": true
+},
+{
+"word": "It",
+"start": 84.902,
+"end": 85.042
+},
+{
+"word": "did",
+"start": 85.042,
+"end": 85.192
+},
+{
+"word": "not",
+"start": 85.192,
+"end": 85.432
+},
+{
+"word": "last.",
+"start": 85.432,
+"end": 85.972,
+"eos": true
+},
+{
+"word": "Within",
+"start": 86.319,
+"end": 86.639
+},
+{
+"word": "six",
+"start": 86.639,
+"end": 86.959
+},
+{
+"word": "weeks,",
+"start": 86.959,
+"end": 87.379
+},
+{
+"word": "insurance",
+"start": 87.569,
+"end": 88.209
+},
+{
+"word": "claims",
+"start": 88.209,
+"end": 88.599
+},
+{
+"word": "were",
+"start": 88.599,
+"end": 88.689
+},
+{
+"word": "back",
+"start": 88.689,
+"end": 88.989
+},
+{
+"word": "to",
+"start": 88.989,
+"end": 89.099
+},
+{
+"word": "normal.",
+"start": 89.099,
+"end": 89.599,
+"eos": true
+},
+{
+"word": "One",
+"start": 89.951,
+"end": 90.211
+},
+{
+"word": "thing",
+"start": 90.211,
+"end": 90.431
+},
+{
+"word": "never",
+"start": 90.431,
+"end": 90.671
+},
+{
+"word": "changed,",
+"start": 90.671,
+"end": 91.201
+},
+{
+"word": "though.",
+"start": 91.201,
+"end": 91.581,
+"eos": true
+},
+{
+"word": "Sweden's",
+"start": 91.935,
+"end": 92.395
+},
+{
+"word": "trains,",
+"start": 92.395,
+"end": 92.955
+},
+{
+"word": "and",
+"start": 92.955,
+"end": 93.045
+},
+{
+"word": "the",
+"start": 93.045,
+"end": 93.105
+},
+{
+"word": "Stockholm",
+"start": 93.105,
+"end": 93.685
+},
+{
+"word": "metro,",
+"start": 93.685,
+"end": 94.165
+},
+{
+"word": "still",
+"start": 94.325,
+"end": 94.655
+},
+{
+"word": "run",
+"start": 94.655,
+"end": 94.975
+},
+{
+"word": "on",
+"start": 94.975,
+"end": 95.125
+},
+{
+"word": "the",
+"start": 95.125,
+"end": 95.185
+},
+{
+"word": "left.",
+"start": 95.185,
+"end": 95.715,
+"eos": true
+}
+]

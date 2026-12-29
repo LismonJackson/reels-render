@@ -1,0 +1,99 @@
+{
+"duration": 103.942,
+"title": "How to hear two black holes collide",
+"mood": "wonder",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"chirp",
+1.2
+]
+]
+},
+{
+"name": "einstein",
+"t": 7.713
+},
+{
+"name": "why",
+"t": 18.487
+},
+{
+"name": "ligo",
+"t": 23.016
+},
+{
+"name": "laser",
+"t": 30.789,
+"sfx": [
+[
+"zap",
+0.0
+]
+]
+},
+{
+"name": "cancel",
+"t": 37.141
+},
+{
+"name": "wave",
+"t": 43.55,
+"sfx": [
+[
+"whoosh",
+0.0
+]
+]
+},
+{
+"name": "flicker",
+"t": 49.534,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "tiny",
+"t": 53.348
+},
+{
+"name": "two",
+"t": 57.837
+},
+{
+"name": "catch",
+"t": 67.83,
+"sfx": [
+[
+"chirp",
+0.0
+]
+]
+},
+{
+"name": "source",
+"t": 76.773,
+"sfx": [
+[
+"boom",
+0.0
+]
+]
+},
+{
+"name": "power",
+"t": 87.271
+},
+{
+"name": "end",
+"t": 94.677
+}
+]
+}

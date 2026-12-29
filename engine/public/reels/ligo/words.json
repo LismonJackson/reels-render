@@ -1,0 +1,1365 @@
+[
+{
+"word": "Listen.",
+"start": 0.35,
+"end": 0.99,
+"eos": true
+},
+{
+"word": "That",
+"start": 1.337,
+"end": 1.507
+},
+{
+"word": "chirp",
+"start": 1.507,
+"end": 1.877
+},
+{
+"word": "is",
+"start": 1.877,
+"end": 2.037
+},
+{
+"word": "two",
+"start": 2.037,
+"end": 2.327
+},
+{
+"word": "black",
+"start": 2.327,
+"end": 2.677
+},
+{
+"word": "holes",
+"start": 2.677,
+"end": 3.067
+},
+{
+"word": "colliding,",
+"start": 3.067,
+"end": 3.707
+},
+{
+"word": "more",
+"start": 3.997,
+"end": 4.237
+},
+{
+"word": "than",
+"start": 4.237,
+"end": 4.377
+},
+{
+"word": "a",
+"start": 4.377,
+"end": 4.427
+},
+{
+"word": "billion",
+"start": 4.427,
+"end": 4.937
+},
+{
+"word": "light",
+"start": 4.937,
+"end": 5.177
+},
+{
+"word": "years",
+"start": 5.177,
+"end": 5.537
+},
+{
+"word": "away.",
+"start": 5.537,
+"end": 6.027,
+"eos": true
+},
+{
+"word": "Here",
+"start": 6.375,
+"end": 6.655
+},
+{
+"word": "is",
+"start": 6.655,
+"end": 6.764
+},
+{
+"word": "how",
+"start": 6.764,
+"end": 6.945
+},
+{
+"word": "we",
+"start": 6.945,
+"end": 7.065
+},
+{
+"word": "caught",
+"start": 7.065,
+"end": 7.345
+},
+{
+"word": "it.",
+"start": 7.345,
+"end": 7.615,
+"eos": true
+},
+{
+"word": "In",
+"start": 7.963,
+"end": 8.073
+},
+{
+"word": "1916,",
+"start": 8.073,
+"end": 9.223
+},
+{
+"word": "Einstein",
+"start": 9.563,
+"end": 10.203
+},
+{
+"word": "predicted",
+"start": 10.203,
+"end": 10.813
+},
+{
+"word": "that",
+"start": 10.813,
+"end": 10.973
+},
+{
+"word": "violent",
+"start": 10.973,
+"end": 11.563
+},
+{
+"word": "events",
+"start": 11.563,
+"end": 12.023
+},
+{
+"word": "send",
+"start": 12.023,
+"end": 12.273
+},
+{
+"word": "ripples",
+"start": 12.273,
+"end": 12.763
+},
+{
+"word": "through",
+"start": 12.763,
+"end": 13.013
+},
+{
+"word": "space",
+"start": 13.013,
+"end": 13.453
+},
+{
+"word": "itself.",
+"start": 13.453,
+"end": 14.103,
+"eos": true
+},
+{
+"word": "Gravitational",
+"start": 14.452,
+"end": 15.242
+},
+{
+"word": "waves.",
+"start": 15.242,
+"end": 15.812,
+"eos": true
+},
+{
+"word": "Even",
+"start": 16.159,
+"end": 16.409
+},
+{
+"word": "he",
+"start": 16.409,
+"end": 16.529
+},
+{
+"word": "was",
+"start": 16.529,
+"end": 16.689
+},
+{
+"word": "not",
+"start": 16.689,
+"end": 16.959
+},
+{
+"word": "always",
+"start": 16.959,
+"end": 17.309
+},
+{
+"word": "sure",
+"start": 17.309,
+"end": 17.629
+},
+{
+"word": "they",
+"start": 17.629,
+"end": 17.749
+},
+{
+"word": "were",
+"start": 17.749,
+"end": 17.909
+},
+{
+"word": "real.",
+"start": 17.909,
+"end": 18.389,
+"eos": true
+},
+{
+"word": "Because",
+"start": 18.737,
+"end": 19.047
+},
+{
+"word": "by",
+"start": 19.047,
+"end": 19.207
+},
+{
+"word": "the",
+"start": 19.207,
+"end": 19.297
+},
+{
+"word": "time",
+"start": 19.297,
+"end": 19.707
+},
+{
+"word": "those",
+"start": 19.707,
+"end": 19.997
+},
+{
+"word": "ripples",
+"start": 19.997,
+"end": 20.367
+},
+{
+"word": "reach",
+"start": 20.367,
+"end": 20.677
+},
+{
+"word": "Earth,",
+"start": 20.727,
+"end": 21.087
+},
+{
+"word": "they",
+"start": 21.327,
+"end": 21.517
+},
+{
+"word": "are",
+"start": 21.517,
+"end": 21.727
+},
+{
+"word": "absurdly",
+"start": 21.727,
+"end": 22.347
+},
+{
+"word": "small.",
+"start": 22.347,
+"end": 22.917,
+"eos": true
+},
+{
+"word": "So",
+"start": 23.266,
+"end": 23.446
+},
+{
+"word": "physicists",
+"start": 23.446,
+"end": 24.066
+},
+{
+"word": "built",
+"start": 24.066,
+"end": 24.336
+},
+{
+"word": "LIGO.",
+"start": 24.336,
+"end": 24.916,
+"eos": true
+},
+{
+"word": "A",
+"start": 25.265,
+"end": 25.335
+},
+{
+"word": "detector",
+"start": 25.335,
+"end": 25.885
+},
+{
+"word": "shaped",
+"start": 25.885,
+"end": 26.315
+},
+{
+"word": "like",
+"start": 26.315,
+"end": 26.495
+},
+{
+"word": "a",
+"start": 26.495,
+"end": 26.555
+},
+{
+"word": "giant",
+"start": 26.555,
+"end": 27.065
+},
+{
+"word": "letter",
+"start": 27.065,
+"end": 27.395
+},
+{
+"word": "L,",
+"start": 27.395,
+"end": 27.775
+},
+{
+"word": "with",
+"start": 27.995,
+"end": 28.135
+},
+{
+"word": "two",
+"start": 28.135,
+"end": 28.435
+},
+{
+"word": "arms,",
+"start": 28.435,
+"end": 28.995
+},
+{
+"word": "each",
+"start": 28.995,
+"end": 29.315
+},
+{
+"word": "four",
+"start": 29.315,
+"end": 29.585
+},
+{
+"word": "kilometres",
+"start": 29.585,
+"end": 30.205
+},
+{
+"word": "long.",
+"start": 30.205,
+"end": 30.685,
+"eos": true
+},
+{
+"word": "A",
+"start": 31.039,
+"end": 31.099
+},
+{
+"word": "laser",
+"start": 31.099,
+"end": 31.489
+},
+{
+"word": "beam",
+"start": 31.489,
+"end": 31.779
+},
+{
+"word": "is",
+"start": 31.779,
+"end": 31.849
+},
+{
+"word": "split",
+"start": 31.849,
+"end": 32.129
+},
+{
+"word": "in",
+"start": 32.129,
+"end": 32.249
+},
+{
+"word": "two.",
+"start": 32.249,
+"end": 32.699,
+"eos": true
+},
+{
+"word": "Each",
+"start": 33.053,
+"end": 33.283
+},
+{
+"word": "half",
+"start": 33.283,
+"end": 33.583
+},
+{
+"word": "races",
+"start": 33.583,
+"end": 34.083
+},
+{
+"word": "down",
+"start": 34.083,
+"end": 34.333
+},
+{
+"word": "an",
+"start": 34.333,
+"end": 34.413
+},
+{
+"word": "arm,",
+"start": 34.413,
+"end": 34.823
+},
+{
+"word": "bounces",
+"start": 35.023,
+"end": 35.523
+},
+{
+"word": "off",
+"start": 35.523,
+"end": 35.733
+},
+{
+"word": "a",
+"start": 35.733,
+"end": 35.773
+},
+{
+"word": "mirror,",
+"start": 35.773,
+"end": 36.203
+},
+{
+"word": "and",
+"start": 36.203,
+"end": 36.313
+},
+{
+"word": "comes",
+"start": 36.313,
+"end": 36.623
+},
+{
+"word": "back.",
+"start": 36.623,
+"end": 37.043,
+"eos": true
+},
+{
+"word": "The",
+"start": 37.391,
+"end": 37.521
+},
+{
+"word": "arms",
+"start": 37.521,
+"end": 37.921
+},
+{
+"word": "are",
+"start": 37.921,
+"end": 38.031
+},
+{
+"word": "tuned",
+"start": 38.031,
+"end": 38.661
+},
+{
+"word": "so",
+"start": 38.761,
+"end": 38.891
+},
+{
+"word": "the",
+"start": 38.891,
+"end": 38.991
+},
+{
+"word": "two",
+"start": 38.991,
+"end": 39.281
+},
+{
+"word": "returning",
+"start": 39.281,
+"end": 39.781
+},
+{
+"word": "beams",
+"start": 39.781,
+"end": 40.211
+},
+{
+"word": "cancel",
+"start": 40.211,
+"end": 40.681
+},
+{
+"word": "each",
+"start": 40.681,
+"end": 40.941
+},
+{
+"word": "other",
+"start": 40.941,
+"end": 41.201
+},
+{
+"word": "out.",
+"start": 41.201,
+"end": 41.581,
+"eos": true
+},
+{
+"word": "The",
+"start": 41.934,
+"end": 42.014
+},
+{
+"word": "detector",
+"start": 42.014,
+"end": 42.464
+},
+{
+"word": "sees",
+"start": 42.464,
+"end": 42.784
+},
+{
+"word": "darkness.",
+"start": 42.784,
+"end": 43.454,
+"eos": true
+},
+{
+"word": "But",
+"start": 43.8,
+"end": 43.9
+},
+{
+"word": "when",
+"start": 43.9,
+"end": 44.08
+},
+{
+"word": "a",
+"start": 44.08,
+"end": 44.15
+},
+{
+"word": "gravitational",
+"start": 44.15,
+"end": 45.1
+},
+{
+"word": "wave",
+"start": 45.1,
+"end": 45.54
+},
+{
+"word": "passes",
+"start": 45.54,
+"end": 46.12
+},
+{
+"word": "through,",
+"start": 46.12,
+"end": 46.58
+},
+{
+"word": "it",
+"start": 46.89,
+"end": 47.03
+},
+{
+"word": "stretches",
+"start": 47.03,
+"end": 47.53
+},
+{
+"word": "one",
+"start": 47.53,
+"end": 47.79
+},
+{
+"word": "arm",
+"start": 47.79,
+"end": 48.2
+},
+{
+"word": "and",
+"start": 48.2,
+"end": 48.33
+},
+{
+"word": "squeezes",
+"start": 48.33,
+"end": 48.91
+},
+{
+"word": "the",
+"start": 48.91,
+"end": 49.08
+},
+{
+"word": "other.",
+"start": 49.08,
+"end": 49.43,
+"eos": true
+},
+{
+"word": "The",
+"start": 49.784,
+"end": 49.874
+},
+{
+"word": "beams",
+"start": 49.874,
+"end": 50.374
+},
+{
+"word": "fall",
+"start": 50.374,
+"end": 50.634
+},
+{
+"word": "out",
+"start": 50.634,
+"end": 50.714
+},
+{
+"word": "of",
+"start": 50.714,
+"end": 50.794
+},
+{
+"word": "step,",
+"start": 50.794,
+"end": 51.254
+},
+{
+"word": "and",
+"start": 51.444,
+"end": 51.594
+},
+{
+"word": "a",
+"start": 51.594,
+"end": 51.624
+},
+{
+"word": "flicker",
+"start": 51.624,
+"end": 52.074
+},
+{
+"word": "of",
+"start": 52.074,
+"end": 52.184
+},
+{
+"word": "light",
+"start": 52.184,
+"end": 52.504
+},
+{
+"word": "gets",
+"start": 52.504,
+"end": 52.814
+},
+{
+"word": "through.",
+"start": 52.814,
+"end": 53.244,
+"eos": true
+},
+{
+"word": "How",
+"start": 53.598,
+"end": 53.828
+},
+{
+"word": "big",
+"start": 53.828,
+"end": 54.078
+},
+{
+"word": "is",
+"start": 54.078,
+"end": 54.188
+},
+{
+"word": "the",
+"start": 54.188,
+"end": 54.268
+},
+{
+"word": "stretch?",
+"start": 54.268,
+"end": 54.848,
+"eos": true
+},
+{
+"word": "About",
+"start": 55.194,
+"end": 55.464
+},
+{
+"word": "one",
+"start": 55.464,
+"end": 55.724
+},
+{
+"word": "thousandth",
+"start": 55.724,
+"end": 56.364
+},
+{
+"word": "the",
+"start": 56.364,
+"end": 56.494
+},
+{
+"word": "width",
+"start": 56.494,
+"end": 56.904
+},
+{
+"word": "of",
+"start": 56.904,
+"end": 56.994
+},
+{
+"word": "a",
+"start": 56.994,
+"end": 57.044
+},
+{
+"word": "proton.",
+"start": 57.044,
+"end": 57.734,
+"eos": true
+},
+{
+"word": "To",
+"start": 58.087,
+"end": 58.177
+},
+{
+"word": "be",
+"start": 58.177,
+"end": 58.287
+},
+{
+"word": "sure,",
+"start": 58.287,
+"end": 58.677
+},
+{
+"word": "there",
+"start": 58.677,
+"end": 58.807
+},
+{
+"word": "are",
+"start": 58.807,
+"end": 58.897
+},
+{
+"word": "two",
+"start": 58.897,
+"end": 59.137
+},
+{
+"word": "detectors.",
+"start": 59.137,
+"end": 59.887,
+"eos": true
+},
+{
+"word": "One",
+"start": 60.233,
+"end": 60.573
+},
+{
+"word": "in",
+"start": 60.573,
+"end": 60.763
+},
+{
+"word": "Louisiana,",
+"start": 60.763,
+"end": 61.663
+},
+{
+"word": "one",
+"start": 61.843,
+"end": 62.123
+},
+{
+"word": "in",
+"start": 62.123,
+"end": 62.233
+},
+{
+"word": "Washington",
+"start": 62.233,
+"end": 62.933
+},
+{
+"word": "state,",
+"start": 62.933,
+"end": 63.393
+},
+{
+"word": "three",
+"start": 63.593,
+"end": 63.893
+},
+{
+"word": "thousand",
+"start": 63.893,
+"end": 64.443
+},
+{
+"word": "kilometres",
+"start": 64.443,
+"end": 65.103
+},
+{
+"word": "apart.",
+"start": 65.103,
+"end": 65.663,
+"eos": true
+},
+{
+"word": "A",
+"start": 66.014,
+"end": 66.064
+},
+{
+"word": "real",
+"start": 66.064,
+"end": 66.404
+},
+{
+"word": "wave",
+"start": 66.404,
+"end": 66.744
+},
+{
+"word": "has",
+"start": 66.744,
+"end": 66.924
+},
+{
+"word": "to",
+"start": 66.924,
+"end": 67.014
+},
+{
+"word": "hit",
+"start": 67.014,
+"end": 67.224
+},
+{
+"word": "both.",
+"start": 67.224,
+"end": 67.724,
+"eos": true
+},
+{
+"word": "On",
+"start": 68.08,
+"end": 68.21
+},
+{
+"word": "the",
+"start": 68.21,
+"end": 68.27
+},
+{
+"word": "fourteenth",
+"start": 68.27,
+"end": 68.78
+},
+{
+"word": "of",
+"start": 68.78,
+"end": 68.85
+},
+{
+"word": "September,",
+"start": 68.85,
+"end": 69.5
+},
+{
+"word": "2015,",
+"start": 69.59,
+"end": 70.46
+},
+{
+"word": "it",
+"start": 70.46,
+"end": 70.58
+},
+{
+"word": "happened.",
+"start": 70.58,
+"end": 71.14,
+"eos": true
+},
+{
+"word": "The",
+"start": 71.489,
+"end": 71.559
+},
+{
+"word": "signal",
+"start": 71.559,
+"end": 72.019
+},
+{
+"word": "reached",
+"start": 72.019,
+"end": 72.379
+},
+{
+"word": "Louisiana,",
+"start": 72.379,
+"end": 73.269
+},
+{
+"word": "and",
+"start": 73.559,
+"end": 73.719
+},
+{
+"word": "seven",
+"start": 73.719,
+"end": 74.129
+},
+{
+"word": "thousandths",
+"start": 74.129,
+"end": 74.779
+},
+{
+"word": "of",
+"start": 74.779,
+"end": 74.929
+},
+{
+"word": "a",
+"start": 74.929,
+"end": 74.969
+},
+{
+"word": "second",
+"start": 74.969,
+"end": 75.369
+},
+{
+"word": "later,",
+"start": 75.369,
+"end": 75.779
+},
+{
+"word": "Washington.",
+"start": 75.779,
+"end": 76.669,
+"eos": true
+},
+{
+"word": "Two",
+"start": 77.023,
+"end": 77.253
+},
+{
+"word": "black",
+"start": 77.253,
+"end": 77.613
+},
+{
+"word": "holes,",
+"start": 77.613,
+"end": 78.163
+},
+{
+"word": "each",
+"start": 78.163,
+"end": 78.493
+},
+{
+"word": "about",
+"start": 78.493,
+"end": 78.783
+},
+{
+"word": "thirty",
+"start": 78.783,
+"end": 79.183
+},
+{
+"word": "times",
+"start": 79.183,
+"end": 79.663
+},
+{
+"word": "the",
+"start": 79.663,
+"end": 79.763
+},
+{
+"word": "mass",
+"start": 79.763,
+"end": 80.163
+},
+{
+"word": "of",
+"start": 80.163,
+"end": 80.263
+},
+{
+"word": "the",
+"start": 80.263,
+"end": 80.333
+},
+{
+"word": "Sun,",
+"start": 80.333,
+"end": 80.793
+},
+{
+"word": "had",
+"start": 81.113,
+"end": 81.273
+},
+{
+"word": "spiralled",
+"start": 81.273,
+"end": 81.933
+},
+{
+"word": "together",
+"start": 81.933,
+"end": 82.413
+},
+{
+"word": "and",
+"start": 82.413,
+"end": 82.533
+},
+{
+"word": "merged.",
+"start": 82.533,
+"end": 83.163,
+"eos": true
+},
+{
+"word": "Three",
+"start": 83.51,
+"end": 83.76
+},
+{
+"word": "Suns'",
+"start": 83.76,
+"end": 84.13
+},
+{
+"word": "worth",
+"start": 84.13,
+"end": 84.4
+},
+{
+"word": "of",
+"start": 84.4,
+"end": 84.49
+},
+{
+"word": "mass",
+"start": 84.49,
+"end": 84.9
+},
+{
+"word": "became",
+"start": 84.9,
+"end": 85.3
+},
+{
+"word": "pure",
+"start": 85.3,
+"end": 85.72
+},
+{
+"word": "gravitational",
+"start": 85.72,
+"end": 86.56
+},
+{
+"word": "waves.",
+"start": 86.56,
+"end": 87.17,
+"eos": true
+},
+{
+"word": "For",
+"start": 87.521,
+"end": 87.721
+},
+{
+"word": "an",
+"start": 87.721,
+"end": 87.811
+},
+{
+"word": "instant,",
+"start": 87.811,
+"end": 88.411
+},
+{
+"word": "the",
+"start": 88.551,
+"end": 88.641
+},
+{
+"word": "collision",
+"start": 88.641,
+"end": 89.181
+},
+{
+"word": "put",
+"start": 89.181,
+"end": 89.371
+},
+{
+"word": "out",
+"start": 89.371,
+"end": 89.571
+},
+{
+"word": "fifty",
+"start": 89.571,
+"end": 89.981
+},
+{
+"word": "times",
+"start": 89.981,
+"end": 90.451
+},
+{
+"word": "more",
+"start": 90.451,
+"end": 90.701
+},
+{
+"word": "power",
+"start": 90.701,
+"end": 91.261
+},
+{
+"word": "than",
+"start": 91.261,
+"end": 91.431
+},
+{
+"word": "every",
+"start": 91.431,
+"end": 91.831
+},
+{
+"word": "star",
+"start": 91.831,
+"end": 92.421
+},
+{
+"word": "in",
+"start": 92.421,
+"end": 92.551
+},
+{
+"word": "the",
+"start": 92.551,
+"end": 92.691
+},
+{
+"word": "observable",
+"start": 92.691,
+"end": 93.301
+},
+{
+"word": "universe",
+"start": 93.301,
+"end": 93.821
+},
+{
+"word": "combined.",
+"start": 93.821,
+"end": 94.581,
+"eos": true
+},
+{
+"word": "The",
+"start": 94.927,
+"end": 95.017
+},
+{
+"word": "signal",
+"start": 95.017,
+"end": 95.457
+},
+{
+"word": "lasted",
+"start": 95.457,
+"end": 95.887
+},
+{
+"word": "a",
+"start": 95.887,
+"end": 95.927
+},
+{
+"word": "fifth",
+"start": 95.927,
+"end": 96.287
+},
+{
+"word": "of",
+"start": 96.287,
+"end": 96.377
+},
+{
+"word": "a",
+"start": 96.377,
+"end": 96.427
+},
+{
+"word": "second.",
+"start": 96.427,
+"end": 96.977,
+"eos": true
+},
+{
+"word": "It",
+"start": 97.333,
+"end": 97.443
+},
+{
+"word": "took",
+"start": 97.443,
+"end": 97.613
+},
+{
+"word": "a",
+"start": 97.613,
+"end": 97.653
+},
+{
+"word": "hundred",
+"start": 97.653,
+"end": 98.163
+},
+{
+"word": "years",
+"start": 98.163,
+"end": 98.533
+},
+{
+"word": "to",
+"start": 98.533,
+"end": 98.633
+},
+{
+"word": "hear",
+"start": 98.633,
+"end": 98.943
+},
+{
+"word": "it.",
+"start": 98.943,
+"end": 99.053,
+"eos": true
+},
+{
+"word": "And",
+"start": 99.405,
+"end": 99.535
+},
+{
+"word": "in",
+"start": 99.535,
+"end": 99.655
+},
+{
+"word": "2017,",
+"start": 99.655,
+"end": 100.705
+},
+{
+"word": "it",
+"start": 100.805,
+"end": 100.895
+},
+{
+"word": "won",
+"start": 100.895,
+"end": 101.115
+},
+{
+"word": "the",
+"start": 101.115,
+"end": 101.185
+},
+{
+"word": "Nobel",
+"start": 101.185,
+"end": 101.615
+},
+{
+"word": "Prize.",
+"start": 101.615,
+"end": 102.295,
+"eos": true
+}
+]

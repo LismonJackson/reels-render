@@ -1,0 +1,33 @@
+# title: The pigeons and the Big Bang
+# mood: wonder
+# source: https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation
+@hook sfx=riser
+In {1964|nineteen sixty four}, two radio astronomers blamed pigeons for a strange hiss in their antenna. It turned out to be the afterglow of the Big Bang.
+@who
+Arno Penzias and Robert Wilson worked at Bell Labs, in New Jersey. They had a giant horn shaped antenna, six metres across, built to catch signals bounced off satellites.
+@hiss sfx=wind
+They wanted to measure faint radio waves from space. But wherever they pointed the horn, they picked up the same faint hiss.
+@rule
+It was there day and night. It came from every direction. It was not the Earth, not the Sun, and not the Milky Way.
+@check sfx=tick
+So they checked the equipment. They cooled the receiver almost to absolute zero. The hiss stayed.
+@pigeon sfx=pop
+Then they looked inside the horn, and found pigeons nesting there.
+@clean sfx=splash
+They removed the birds, and cleaned out the droppings.
+@still sfx=wind
+The hiss was still there.
+@call sfx=beep,beep+0.4
+Then a friend mentioned that physicists at nearby Princeton were predicting exactly this kind of signal. Penzias picked up the phone.
+@dicke
+The Princeton team, led by Robert Dicke, had worked out that if the universe began in a hot Big Bang, its glow should still be out there, stretched into microwaves.
+@scoop
+They were getting ready to search for it themselves. They had just been beaten to it, by accident.
+@what sfx=riser
+That hiss is the oldest light in the universe. It has been travelling for almost fourteen billion years, and it fills all of space.
+@temp
+Today, its temperature is measured at about two point seven degrees above absolute zero.
+@nobel sfx=ding
+In {1978|nineteen seventy eight}, Penzias and Wilson shared the Nobel Prize in physics.
+@end sfx=pop
+The pigeons were not credited.

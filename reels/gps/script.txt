@@ -1,0 +1,29 @@
+# title: Your phone needs Einstein to find you
+# mood: wonder
+# source: https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System
+@hook sfx=beep
+Without Einstein, the blue dot on your phone's map would drift by more than ten kilometres every single day.
+@how
+GPS works by timing. Around thirty satellites circle the Earth, each one carrying an atomic clock and constantly broadcasting the exact time.
+@phone
+Your phone listens to at least four of them, and compares how long each signal took to arrive.
+@light sfx=zap
+Radio travels at the speed of light. So a timing error of just one millionth of a second puts you three hundred metres off.
+@fast sfx=whoosh
+Here is the problem. The satellites move at about fourteen thousand kilometres an hour. And Einstein showed that moving clocks tick slower. That costs seven microseconds a day.
+@high
+But they are also twenty thousand kilometres up, where gravity is weaker. And Einstein also showed that clocks in weaker gravity tick faster. That adds forty five microseconds a day.
+@net sfx=ding
+Put the two together, and every satellite clock runs fast by thirty eight microseconds a day.
+@tiny
+That sounds like nothing.
+@drift sfx=riser
+But multiply it by the speed of light, and the error grows by about eleven kilometres a day. Within a week, your map thinks you are in another city.
+@fix sfx=tick
+So engineers cheat. Before launch, every clock is deliberately built to tick a tiny bit too slow.
+@orbit
+Once it reaches orbit, relativity speeds it up, and it keeps perfect time.
+@proof
+Nobody designed GPS to test Einstein. It simply does not work unless he was right.
+@end
+So every time you ask for directions, you are running an experiment that proves relativity. Twice.

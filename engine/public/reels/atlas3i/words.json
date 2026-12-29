@@ -1,0 +1,1297 @@
+[
+{
+"word": "In",
+"start": 0.35,
+"end": 0.53
+},
+{
+"word": "July",
+"start": 0.53,
+"end": 1.07
+},
+{
+"word": "2025,",
+"start": 1.07,
+"end": 2.29
+},
+{
+"word": "a",
+"start": 2.62,
+"end": 2.69
+},
+{
+"word": "telescope",
+"start": 2.69,
+"end": 3.45
+},
+{
+"word": "in",
+"start": 3.45,
+"end": 3.59
+},
+{
+"word": "Chile",
+"start": 3.59,
+"end": 4.06
+},
+{
+"word": "spotted",
+"start": 4.06,
+"end": 4.58
+},
+{
+"word": "something",
+"start": 4.58,
+"end": 5.0
+},
+{
+"word": "falling",
+"start": 5.0,
+"end": 5.52
+},
+{
+"word": "toward",
+"start": 5.52,
+"end": 5.92
+},
+{
+"word": "the",
+"start": 5.92,
+"end": 5.99
+},
+{
+"word": "Sun",
+"start": 5.99,
+"end": 6.48
+},
+{
+"word": "that",
+"start": 6.48,
+"end": 6.63
+},
+{
+"word": "does",
+"start": 6.63,
+"end": 6.84
+},
+{
+"word": "not",
+"start": 6.84,
+"end": 7.1
+},
+{
+"word": "belong",
+"start": 7.1,
+"end": 7.59
+},
+{
+"word": "to",
+"start": 7.59,
+"end": 7.75
+},
+{
+"word": "our",
+"start": 7.75,
+"end": 7.88
+},
+{
+"word": "solar",
+"start": 7.88,
+"end": 8.34
+},
+{
+"word": "system.",
+"start": 8.34,
+"end": 8.85,
+"eos": true
+},
+{
+"word": "It",
+"start": 9.197,
+"end": 9.267
+},
+{
+"word": "was",
+"start": 9.267,
+"end": 9.397
+},
+{
+"word": "named",
+"start": 9.397,
+"end": 9.677
+},
+{
+"word": "3I/ATLAS.",
+"start": 9.677,
+"end": 10.857,
+"eos": true
+},
+{
+"word": "Three",
+"start": 11.212,
+"end": 11.562
+},
+{
+"word": "I,",
+"start": 11.562,
+"end": 12.002
+},
+{
+"word": "because",
+"start": 12.002,
+"end": 12.372
+},
+{
+"word": "it",
+"start": 12.372,
+"end": 12.462
+},
+{
+"word": "is",
+"start": 12.462,
+"end": 12.592
+},
+{
+"word": "only",
+"start": 12.592,
+"end": 12.982
+},
+{
+"word": "the",
+"start": 12.982,
+"end": 13.072
+},
+{
+"word": "third",
+"start": 13.072,
+"end": 13.562
+},
+{
+"word": "interstellar",
+"start": 13.562,
+"end": 14.332
+},
+{
+"word": "object",
+"start": 14.332,
+"end": 14.912
+},
+{
+"word": "ever",
+"start": 14.912,
+"end": 15.142
+},
+{
+"word": "seen.",
+"start": 15.142,
+"end": 15.632,
+"eos": true
+},
+{
+"word": "How",
+"start": 15.985,
+"end": 16.195
+},
+{
+"word": "do",
+"start": 16.195,
+"end": 16.295
+},
+{
+"word": "we",
+"start": 16.295,
+"end": 16.415
+},
+{
+"word": "know",
+"start": 16.415,
+"end": 16.655
+},
+{
+"word": "it",
+"start": 16.655,
+"end": 16.735
+},
+{
+"word": "came",
+"start": 16.735,
+"end": 17.035
+},
+{
+"word": "from",
+"start": 17.035,
+"end": 17.205
+},
+{
+"word": "another",
+"start": 17.205,
+"end": 17.505
+},
+{
+"word": "star?",
+"start": 17.505,
+"end": 18.095,
+"eos": true
+},
+{
+"word": "Speed.",
+"start": 18.443,
+"end": 19.113,
+"eos": true
+},
+{
+"word": "It",
+"start": 19.465,
+"end": 19.605
+},
+{
+"word": "arrived",
+"start": 19.605,
+"end": 20.115
+},
+{
+"word": "at",
+"start": 20.115,
+"end": 20.205
+},
+{
+"word": "fifty",
+"start": 20.205,
+"end": 20.595
+},
+{
+"word": "eight",
+"start": 20.595,
+"end": 20.775
+},
+{
+"word": "kilometres",
+"start": 20.775,
+"end": 21.485
+},
+{
+"word": "every",
+"start": 21.485,
+"end": 21.775
+},
+{
+"word": "second.",
+"start": 21.775,
+"end": 22.315,
+"eos": true
+},
+{
+"word": "Far",
+"start": 22.667,
+"end": 22.947
+},
+{
+"word": "too",
+"start": 22.947,
+"end": 23.157
+},
+{
+"word": "fast",
+"start": 23.157,
+"end": 23.617
+},
+{
+"word": "for",
+"start": 23.617,
+"end": 23.747
+},
+{
+"word": "the",
+"start": 23.747,
+"end": 23.837
+},
+{
+"word": "Sun's",
+"start": 23.837,
+"end": 24.257
+},
+{
+"word": "gravity",
+"start": 24.257,
+"end": 24.787
+},
+{
+"word": "to",
+"start": 24.787,
+"end": 24.887
+},
+{
+"word": "hold",
+"start": 24.887,
+"end": 25.177
+},
+{
+"word": "on",
+"start": 25.177,
+"end": 25.447
+},
+{
+"word": "to.",
+"start": 25.447,
+"end": 25.747,
+"eos": true
+},
+{
+"word": "Its",
+"start": 26.103,
+"end": 26.293
+},
+{
+"word": "path",
+"start": 26.293,
+"end": 26.643
+},
+{
+"word": "is",
+"start": 26.643,
+"end": 26.773
+},
+{
+"word": "not",
+"start": 26.773,
+"end": 26.973
+},
+{
+"word": "a",
+"start": 26.973,
+"end": 27.003
+},
+{
+"word": "loop.",
+"start": 27.003,
+"end": 27.453,
+"eos": true
+},
+{
+"word": "It",
+"start": 27.798,
+"end": 27.908
+},
+{
+"word": "is",
+"start": 27.908,
+"end": 28.038
+},
+{
+"word": "a",
+"start": 28.038,
+"end": 28.068
+},
+{
+"word": "line",
+"start": 28.068,
+"end": 28.458
+},
+{
+"word": "that",
+"start": 28.458,
+"end": 28.578
+},
+{
+"word": "bends",
+"start": 28.578,
+"end": 28.938
+},
+{
+"word": "once",
+"start": 28.938,
+"end": 29.288
+},
+{
+"word": "and",
+"start": 29.288,
+"end": 29.398
+},
+{
+"word": "leaves.",
+"start": 29.398,
+"end": 29.958,
+"eos": true
+},
+{
+"word": "As",
+"start": 30.314,
+"end": 30.544
+},
+{
+"word": "it",
+"start": 30.544,
+"end": 30.614
+},
+{
+"word": "warmed",
+"start": 30.614,
+"end": 30.994
+},
+{
+"word": "up,",
+"start": 30.994,
+"end": 31.344
+},
+{
+"word": "it",
+"start": 31.344,
+"end": 31.454
+},
+{
+"word": "grew",
+"start": 31.454,
+"end": 31.644
+},
+{
+"word": "a",
+"start": 31.644,
+"end": 31.684
+},
+{
+"word": "hazy",
+"start": 31.684,
+"end": 32.084
+},
+{
+"word": "tail.",
+"start": 32.084,
+"end": 32.544,
+"eos": true
+},
+{
+"word": "It",
+"start": 32.893,
+"end": 33.043
+},
+{
+"word": "is",
+"start": 33.043,
+"end": 33.213
+},
+{
+"word": "a",
+"start": 33.213,
+"end": 33.253
+},
+{
+"word": "comet.",
+"start": 33.253,
+"end": 33.893,
+"eos": true
+},
+{
+"word": "A",
+"start": 34.242,
+"end": 34.312
+},
+{
+"word": "ball",
+"start": 34.312,
+"end": 34.712
+},
+{
+"word": "of",
+"start": 34.712,
+"end": 34.832
+},
+{
+"word": "ice",
+"start": 34.832,
+"end": 35.302
+},
+{
+"word": "and",
+"start": 35.302,
+"end": 35.492
+},
+{
+"word": "dust,",
+"start": 35.492,
+"end": 35.972
+},
+{
+"word": "probably",
+"start": 36.202,
+"end": 36.692
+},
+{
+"word": "less",
+"start": 36.692,
+"end": 36.982
+},
+{
+"word": "than",
+"start": 36.982,
+"end": 37.132
+},
+{
+"word": "a",
+"start": 37.132,
+"end": 37.172
+},
+{
+"word": "kilometre",
+"start": 37.172,
+"end": 37.742
+},
+{
+"word": "across.",
+"start": 37.742,
+"end": 38.402,
+"eos": true
+},
+{
+"word": "And",
+"start": 38.751,
+"end": 38.901
+},
+{
+"word": "it",
+"start": 38.901,
+"end": 38.961
+},
+{
+"word": "may",
+"start": 38.961,
+"end": 39.161
+},
+{
+"word": "be",
+"start": 39.161,
+"end": 39.341
+},
+{
+"word": "ancient.",
+"start": 39.341,
+"end": 39.971,
+"eos": true
+},
+{
+"word": "By",
+"start": 40.32,
+"end": 40.46
+},
+{
+"word": "one",
+"start": 40.46,
+"end": 40.75
+},
+{
+"word": "estimate,",
+"start": 40.75,
+"end": 41.28
+},
+{
+"word": "between",
+"start": 41.42,
+"end": 41.77
+},
+{
+"word": "seven",
+"start": 41.77,
+"end": 42.26
+},
+{
+"word": "and",
+"start": 42.26,
+"end": 42.39
+},
+{
+"word": "fourteen",
+"start": 42.39,
+"end": 42.94
+},
+{
+"word": "billion",
+"start": 42.94,
+"end": 43.37
+},
+{
+"word": "years",
+"start": 43.37,
+"end": 43.68
+},
+{
+"word": "old.",
+"start": 43.68,
+"end": 44.13,
+"eos": true
+},
+{
+"word": "Our",
+"start": 44.477,
+"end": 44.617
+},
+{
+"word": "Sun",
+"start": 44.617,
+"end": 44.937
+},
+{
+"word": "is",
+"start": 44.937,
+"end": 45.077
+},
+{
+"word": "only",
+"start": 45.077,
+"end": 45.357
+},
+{
+"word": "four",
+"start": 45.357,
+"end": 45.667
+},
+{
+"word": "and",
+"start": 45.667,
+"end": 45.757
+},
+{
+"word": "a",
+"start": 45.757,
+"end": 45.787
+},
+{
+"word": "half",
+"start": 45.787,
+"end": 46.067
+},
+{
+"word": "billion.",
+"start": 46.067,
+"end": 46.617,
+"eos": true
+},
+{
+"word": "So",
+"start": 46.969,
+"end": 47.149
+},
+{
+"word": "this",
+"start": 47.149,
+"end": 47.379
+},
+{
+"word": "lump",
+"start": 47.379,
+"end": 47.679
+},
+{
+"word": "of",
+"start": 47.679,
+"end": 47.799
+},
+{
+"word": "ice",
+"start": 47.799,
+"end": 48.239
+},
+{
+"word": "may",
+"start": 48.239,
+"end": 48.389
+},
+{
+"word": "have",
+"start": 48.389,
+"end": 48.499
+},
+{
+"word": "been",
+"start": 48.499,
+"end": 48.689
+},
+{
+"word": "drifting",
+"start": 48.689,
+"end": 49.209
+},
+{
+"word": "between",
+"start": 49.209,
+"end": 49.539
+},
+{
+"word": "the",
+"start": 49.539,
+"end": 49.609
+},
+{
+"word": "stars",
+"start": 49.609,
+"end": 50.189
+},
+{
+"word": "since",
+"start": 50.189,
+"end": 50.669
+},
+{
+"word": "before",
+"start": 50.859,
+"end": 51.239
+},
+{
+"word": "the",
+"start": 51.239,
+"end": 51.409
+},
+{
+"word": "Earth",
+"start": 51.409,
+"end": 51.689
+},
+{
+"word": "existed.",
+"start": 51.689,
+"end": 52.339,
+"eos": true
+},
+{
+"word": "Every",
+"start": 52.694,
+"end": 52.974
+},
+{
+"word": "telescope",
+"start": 52.974,
+"end": 53.674
+},
+{
+"word": "we",
+"start": 53.674,
+"end": 53.774
+},
+{
+"word": "had",
+"start": 53.774,
+"end": 53.894
+},
+{
+"word": "turned",
+"start": 53.894,
+"end": 54.164
+},
+{
+"word": "to",
+"start": 54.164,
+"end": 54.234
+},
+{
+"word": "watch.",
+"start": 54.234,
+"end": 54.814,
+"eos": true
+},
+{
+"word": "Hubble.",
+"start": 55.165,
+"end": 55.745,
+"eos": true
+},
+{
+"word": "The",
+"start": 56.098,
+"end": 56.188
+},
+{
+"word": "James",
+"start": 56.188,
+"end": 56.598
+},
+{
+"word": "Webb",
+"start": 56.598,
+"end": 56.828
+},
+{
+"word": "Space",
+"start": 56.828,
+"end": 57.198
+},
+{
+"word": "Telescope.",
+"start": 57.198,
+"end": 57.888,
+"eos": true
+},
+{
+"word": "Even",
+"start": 58.237,
+"end": 58.507
+},
+{
+"word": "spacecraft",
+"start": 58.507,
+"end": 59.217
+},
+{
+"word": "orbiting",
+"start": 59.217,
+"end": 59.617
+},
+{
+"word": "Mars.",
+"start": 59.617,
+"end": 60.187,
+"eos": true
+},
+{
+"word": "In",
+"start": 60.534,
+"end": 60.654
+},
+{
+"word": "October",
+"start": 60.654,
+"end": 61.294
+},
+{
+"word": "it",
+"start": 61.294,
+"end": 61.434
+},
+{
+"word": "passed",
+"start": 61.434,
+"end": 61.884
+},
+{
+"word": "twenty",
+"start": 61.884,
+"end": 62.204
+},
+{
+"word": "nine",
+"start": 62.204,
+"end": 62.594
+},
+{
+"word": "million",
+"start": 62.594,
+"end": 63.034
+},
+{
+"word": "kilometres",
+"start": 63.034,
+"end": 63.664
+},
+{
+"word": "from",
+"start": 63.664,
+"end": 63.844
+},
+{
+"word": "Mars,",
+"start": 63.844,
+"end": 64.474
+},
+{
+"word": "and",
+"start": 64.734,
+"end": 64.874
+},
+{
+"word": "orbiters",
+"start": 64.874,
+"end": 65.464
+},
+{
+"word": "there",
+"start": 65.464,
+"end": 65.614
+},
+{
+"word": "photographed",
+"start": 65.614,
+"end": 66.364
+},
+{
+"word": "it.",
+"start": 66.364,
+"end": 66.504,
+"eos": true
+},
+{
+"word": "Webb",
+"start": 66.858,
+"end": 67.078
+},
+{
+"word": "found",
+"start": 67.078,
+"end": 67.368
+},
+{
+"word": "it",
+"start": 67.368,
+"end": 67.498
+},
+{
+"word": "unusually",
+"start": 67.498,
+"end": 68.128
+},
+{
+"word": "rich",
+"start": 68.128,
+"end": 68.498
+},
+{
+"word": "in",
+"start": 68.498,
+"end": 68.628
+},
+{
+"word": "carbon",
+"start": 68.628,
+"end": 69.048
+},
+{
+"word": "dioxide.",
+"start": 69.048,
+"end": 69.948,
+"eos": true
+},
+{
+"word": "And",
+"start": 70.294,
+"end": 70.404
+},
+{
+"word": "it",
+"start": 70.404,
+"end": 70.464
+},
+{
+"word": "was",
+"start": 70.464,
+"end": 70.624
+},
+{
+"word": "pouring",
+"start": 70.624,
+"end": 71.094
+},
+{
+"word": "out",
+"start": 71.094,
+"end": 71.254
+},
+{
+"word": "water",
+"start": 71.254,
+"end": 71.574
+},
+{
+"word": "vapour.",
+"start": 71.574,
+"end": 72.124,
+"eos": true
+},
+{
+"word": "About",
+"start": 72.47,
+"end": 72.79
+},
+{
+"word": "seventy",
+"start": 72.79,
+"end": 73.36
+},
+{
+"word": "Olympic",
+"start": 73.36,
+"end": 73.78
+},
+{
+"word": "swimming",
+"start": 73.78,
+"end": 74.19
+},
+{
+"word": "pools",
+"start": 74.19,
+"end": 74.58
+},
+{
+"word": "of",
+"start": 74.58,
+"end": 74.68
+},
+{
+"word": "it",
+"start": 74.68,
+"end": 74.84
+},
+{
+"word": "every",
+"start": 74.84,
+"end": 75.12
+},
+{
+"word": "day.",
+"start": 75.12,
+"end": 75.48,
+"eos": true
+},
+{
+"word": "It",
+"start": 75.829,
+"end": 75.929
+},
+{
+"word": "never",
+"start": 75.929,
+"end": 76.209
+},
+{
+"word": "came",
+"start": 76.209,
+"end": 76.519
+},
+{
+"word": "close",
+"start": 76.519,
+"end": 76.849
+},
+{
+"word": "to",
+"start": 76.849,
+"end": 77.029
+},
+{
+"word": "us.",
+"start": 77.029,
+"end": 77.329,
+"eos": true
+},
+{
+"word": "At",
+"start": 77.68,
+"end": 77.8
+},
+{
+"word": "its",
+"start": 77.8,
+"end": 77.96
+},
+{
+"word": "nearest,",
+"start": 77.96,
+"end": 78.58
+},
+{
+"word": "it",
+"start": 78.58,
+"end": 78.71
+},
+{
+"word": "was",
+"start": 78.71,
+"end": 78.89
+},
+{
+"word": "farther",
+"start": 78.89,
+"end": 79.23
+},
+{
+"word": "from",
+"start": 79.23,
+"end": 79.43
+},
+{
+"word": "Earth",
+"start": 79.43,
+"end": 79.79
+},
+{
+"word": "than",
+"start": 79.79,
+"end": 79.93
+},
+{
+"word": "the",
+"start": 79.93,
+"end": 80.0
+},
+{
+"word": "Sun",
+"start": 80.0,
+"end": 80.31
+},
+{
+"word": "is.",
+"start": 80.31,
+"end": 80.69,
+"eos": true
+},
+{
+"word": "In",
+"start": 81.043,
+"end": 81.153
+},
+{
+"word": "March",
+"start": 81.153,
+"end": 81.493
+},
+{
+"word": "2026",
+"start": 81.493,
+"end": 82.523
+},
+{
+"word": "it",
+"start": 82.523,
+"end": 82.753
+},
+{
+"word": "swept",
+"start": 82.753,
+"end": 83.183
+},
+{
+"word": "past",
+"start": 83.183,
+"end": 83.563
+},
+{
+"word": "Jupiter.",
+"start": 83.563,
+"end": 84.153,
+"eos": true
+},
+{
+"word": "Now",
+"start": 84.506,
+"end": 84.826
+},
+{
+"word": "it",
+"start": 84.826,
+"end": 84.906
+},
+{
+"word": "is",
+"start": 84.906,
+"end": 85.056
+},
+{
+"word": "on",
+"start": 85.056,
+"end": 85.176
+},
+{
+"word": "its",
+"start": 85.176,
+"end": 85.306
+},
+{
+"word": "way",
+"start": 85.306,
+"end": 85.596
+},
+{
+"word": "out.",
+"start": 85.596,
+"end": 85.956,
+"eos": true
+},
+{
+"word": "It",
+"start": 86.31,
+"end": 86.4
+},
+{
+"word": "will",
+"start": 86.4,
+"end": 86.55
+},
+{
+"word": "never",
+"start": 86.55,
+"end": 86.84
+},
+{
+"word": "come",
+"start": 86.84,
+"end": 87.1
+},
+{
+"word": "back.",
+"start": 87.1,
+"end": 87.53,
+"eos": true
+},
+{
+"word": "A",
+"start": 87.884,
+"end": 87.954
+},
+{
+"word": "messenger",
+"start": 87.954,
+"end": 88.584
+},
+{
+"word": "from",
+"start": 88.584,
+"end": 88.754
+},
+{
+"word": "a",
+"start": 88.754,
+"end": 88.784
+},
+{
+"word": "place",
+"start": 88.784,
+"end": 89.154
+},
+{
+"word": "we",
+"start": 89.154,
+"end": 89.274
+},
+{
+"word": "will",
+"start": 89.274,
+"end": 89.424
+},
+{
+"word": "never",
+"start": 89.424,
+"end": 89.694
+},
+{
+"word": "see,",
+"start": 89.694,
+"end": 90.154
+},
+{
+"word": "passing",
+"start": 90.384,
+"end": 90.844
+},
+{
+"word": "through",
+"start": 90.844,
+"end": 91.114
+},
+{
+"word": "just",
+"start": 91.114,
+"end": 91.424
+},
+{
+"word": "once.",
+"start": 91.424,
+"end": 91.934,
+"eos": true
+}
+]

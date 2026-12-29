@@ -1,0 +1,1268 @@
+[
+{
+"word": "In",
+"start": 0.35,
+"end": 0.49
+},
+{
+"word": "April",
+"start": 0.49,
+"end": 0.97
+},
+{
+"word": "2026,",
+"start": 0.97,
+"end": 2.13
+},
+{
+"word": "four",
+"start": 2.39,
+"end": 2.71
+},
+{
+"word": "people",
+"start": 2.71,
+"end": 3.09
+},
+{
+"word": "travelled",
+"start": 3.09,
+"end": 3.58
+},
+{
+"word": "farther",
+"start": 3.58,
+"end": 4.06
+},
+{
+"word": "from",
+"start": 4.06,
+"end": 4.27
+},
+{
+"word": "Earth",
+"start": 4.27,
+"end": 4.64
+},
+{
+"word": "than",
+"start": 4.64,
+"end": 4.83
+},
+{
+"word": "any",
+"start": 4.83,
+"end": 5.09
+},
+{
+"word": "human",
+"start": 5.09,
+"end": 5.58
+},
+{
+"word": "in",
+"start": 5.58,
+"end": 5.69
+},
+{
+"word": "history.",
+"start": 5.69,
+"end": 6.35,
+"eos": true
+},
+{
+"word": "The",
+"start": 6.702,
+"end": 6.772
+},
+{
+"word": "last",
+"start": 6.772,
+"end": 7.122
+},
+{
+"word": "time",
+"start": 7.122,
+"end": 7.492
+},
+{
+"word": "anyone",
+"start": 7.492,
+"end": 7.972
+},
+{
+"word": "left",
+"start": 7.972,
+"end": 8.322
+},
+{
+"word": "Earth",
+"start": 8.322,
+"end": 8.592
+},
+{
+"word": "orbit",
+"start": 8.592,
+"end": 9.022
+},
+{
+"word": "was",
+"start": 9.022,
+"end": 9.262
+},
+{
+"word": "1972.",
+"start": 9.262,
+"end": 10.572,
+"eos": true
+},
+{
+"word": "For",
+"start": 10.918,
+"end": 11.038
+},
+{
+"word": "more",
+"start": 11.038,
+"end": 11.248
+},
+{
+"word": "than",
+"start": 11.248,
+"end": 11.389
+},
+{
+"word": "fifty",
+"start": 11.389,
+"end": 11.739
+},
+{
+"word": "years,",
+"start": 11.739,
+"end": 12.219
+},
+{
+"word": "nobody",
+"start": 12.248,
+"end": 12.739
+},
+{
+"word": "went",
+"start": 12.739,
+"end": 12.968
+},
+{
+"word": "back.",
+"start": 12.968,
+"end": 13.378,
+"eos": true
+},
+{
+"word": "Then,",
+"start": 13.731,
+"end": 14.111
+},
+{
+"word": "on",
+"start": 14.111,
+"end": 14.331
+},
+{
+"word": "the",
+"start": 14.331,
+"end": 14.391
+},
+{
+"word": "first",
+"start": 14.391,
+"end": 14.811
+},
+{
+"word": "of",
+"start": 14.811,
+"end": 14.881
+},
+{
+"word": "April,",
+"start": 14.881,
+"end": 15.381
+},
+{
+"word": "a",
+"start": 15.721,
+"end": 15.791
+},
+{
+"word": "rocket",
+"start": 15.791,
+"end": 16.281
+},
+{
+"word": "taller",
+"start": 16.281,
+"end": 16.811
+},
+{
+"word": "than",
+"start": 16.811,
+"end": 16.951
+},
+{
+"word": "the",
+"start": 16.951,
+"end": 17.011
+},
+{
+"word": "Statue",
+"start": 17.011,
+"end": 17.551
+},
+{
+"word": "of",
+"start": 17.551,
+"end": 17.661
+},
+{
+"word": "Liberty",
+"start": 17.661,
+"end": 18.111
+},
+{
+"word": "lifted",
+"start": 18.111,
+"end": 18.531
+},
+{
+"word": "off",
+"start": 18.531,
+"end": 18.771
+},
+{
+"word": "from",
+"start": 18.771,
+"end": 18.981
+},
+{
+"word": "Florida.",
+"start": 18.981,
+"end": 19.621,
+"eos": true
+},
+{
+"word": "On",
+"start": 19.976,
+"end": 20.176
+},
+{
+"word": "board",
+"start": 20.176,
+"end": 20.546
+},
+{
+"word": "were",
+"start": 20.546,
+"end": 20.706
+},
+{
+"word": "Reid",
+"start": 20.706,
+"end": 21.046
+},
+{
+"word": "Wiseman,",
+"start": 21.046,
+"end": 21.686
+},
+{
+"word": "Victor",
+"start": 21.856,
+"end": 22.226
+},
+{
+"word": "Glover,",
+"start": 22.226,
+"end": 22.716
+},
+{
+"word": "Christina",
+"start": 22.876,
+"end": 23.416
+},
+{
+"word": "Koch,",
+"start": 23.416,
+"end": 23.846
+},
+{
+"word": "and",
+"start": 23.846,
+"end": 24.156
+},
+{
+"word": "the",
+"start": 24.156,
+"end": 24.216
+},
+{
+"word": "Canadian",
+"start": 24.216,
+"end": 24.826
+},
+{
+"word": "Jeremy",
+"start": 24.826,
+"end": 25.276
+},
+{
+"word": "Hansen.",
+"start": 25.276,
+"end": 25.856,
+"eos": true
+},
+{
+"word": "Their",
+"start": 26.205,
+"end": 26.345
+},
+{
+"word": "capsule",
+"start": 26.345,
+"end": 26.985
+},
+{
+"word": "was",
+"start": 26.985,
+"end": 27.185
+},
+{
+"word": "named",
+"start": 27.185,
+"end": 27.525
+},
+{
+"word": "Integrity.",
+"start": 27.525,
+"end": 28.305,
+"eos": true
+},
+{
+"word": "Among",
+"start": 28.656,
+"end": 29.006
+},
+{
+"word": "them,",
+"start": 29.006,
+"end": 29.296
+},
+{
+"word": "the",
+"start": 29.296,
+"end": 29.416
+},
+{
+"word": "first",
+"start": 29.416,
+"end": 29.836
+},
+{
+"word": "woman,",
+"start": 29.836,
+"end": 30.266
+},
+{
+"word": "the",
+"start": 30.266,
+"end": 30.466
+},
+{
+"word": "first",
+"start": 30.466,
+"end": 30.876
+},
+{
+"word": "person",
+"start": 30.876,
+"end": 31.266
+},
+{
+"word": "of",
+"start": 31.266,
+"end": 31.356
+},
+{
+"word": "colour,",
+"start": 31.356,
+"end": 31.786
+},
+{
+"word": "and",
+"start": 31.786,
+"end": 32.176
+},
+{
+"word": "the",
+"start": 32.176,
+"end": 32.236
+},
+{
+"word": "first",
+"start": 32.236,
+"end": 32.716
+},
+{
+"word": "non",
+"start": 32.716,
+"end": 33.116
+},
+{
+"word": "American",
+"start": 33.116,
+"end": 33.646
+},
+{
+"word": "ever",
+"start": 33.646,
+"end": 33.956
+},
+{
+"word": "to",
+"start": 33.956,
+"end": 34.066
+},
+{
+"word": "fly",
+"start": 34.066,
+"end": 34.546
+},
+{
+"word": "around",
+"start": 34.546,
+"end": 34.836
+},
+{
+"word": "the",
+"start": 34.836,
+"end": 34.896
+},
+{
+"word": "Moon.",
+"start": 34.896,
+"end": 35.376,
+"eos": true
+},
+{
+"word": "They",
+"start": 35.726,
+"end": 35.896
+},
+{
+"word": "did",
+"start": 35.896,
+"end": 36.066
+},
+{
+"word": "not",
+"start": 36.066,
+"end": 36.306
+},
+{
+"word": "land.",
+"start": 36.306,
+"end": 36.836,
+"eos": true
+},
+{
+"word": "They",
+"start": 37.182,
+"end": 37.312
+},
+{
+"word": "swung",
+"start": 37.312,
+"end": 37.782
+},
+{
+"word": "around",
+"start": 37.782,
+"end": 38.102
+},
+{
+"word": "the",
+"start": 38.102,
+"end": 38.162
+},
+{
+"word": "far",
+"start": 38.162,
+"end": 38.512
+},
+{
+"word": "side",
+"start": 38.512,
+"end": 38.842
+},
+{
+"word": "of",
+"start": 38.842,
+"end": 38.932
+},
+{
+"word": "the",
+"start": 38.932,
+"end": 39.002
+},
+{
+"word": "Moon,",
+"start": 39.002,
+"end": 39.522
+},
+{
+"word": "on",
+"start": 39.772,
+"end": 39.912
+},
+{
+"word": "a",
+"start": 39.912,
+"end": 39.952
+},
+{
+"word": "path",
+"start": 39.952,
+"end": 40.452
+},
+{
+"word": "that",
+"start": 40.452,
+"end": 40.572
+},
+{
+"word": "would",
+"start": 40.572,
+"end": 40.722
+},
+{
+"word": "carry",
+"start": 40.722,
+"end": 41.062
+},
+{
+"word": "them",
+"start": 41.062,
+"end": 41.222
+},
+{
+"word": "home",
+"start": 41.222,
+"end": 41.602
+},
+{
+"word": "by",
+"start": 41.602,
+"end": 41.792
+},
+{
+"word": "itself.",
+"start": 41.792,
+"end": 42.492,
+"eos": true
+},
+{
+"word": "At",
+"start": 42.847,
+"end": 42.967
+},
+{
+"word": "the",
+"start": 42.967,
+"end": 43.037
+},
+{
+"word": "farthest",
+"start": 43.037,
+"end": 43.587
+},
+{
+"word": "point",
+"start": 43.587,
+"end": 43.987
+},
+{
+"word": "they",
+"start": 43.987,
+"end": 44.097
+},
+{
+"word": "were",
+"start": 44.097,
+"end": 44.207
+},
+{
+"word": "four",
+"start": 44.207,
+"end": 44.617
+},
+{
+"word": "hundred",
+"start": 44.617,
+"end": 45.087
+},
+{
+"word": "and",
+"start": 45.087,
+"end": 45.217
+},
+{
+"word": "six",
+"start": 45.217,
+"end": 45.577
+},
+{
+"word": "thousand",
+"start": 45.577,
+"end": 46.017
+},
+{
+"word": "kilometres",
+"start": 46.017,
+"end": 46.677
+},
+{
+"word": "from",
+"start": 46.677,
+"end": 46.857
+},
+{
+"word": "Earth.",
+"start": 46.857,
+"end": 47.307,
+"eos": true
+},
+{
+"word": "That",
+"start": 47.657,
+"end": 47.837
+},
+{
+"word": "broke",
+"start": 47.837,
+"end": 48.167
+},
+{
+"word": "the",
+"start": 48.167,
+"end": 48.247
+},
+{
+"word": "record",
+"start": 48.247,
+"end": 48.717
+},
+{
+"word": "set",
+"start": 48.717,
+"end": 48.977
+},
+{
+"word": "by",
+"start": 48.977,
+"end": 49.207
+},
+{
+"word": "Apollo",
+"start": 49.207,
+"end": 49.677
+},
+{
+"word": "Thirteen",
+"start": 49.677,
+"end": 50.297
+},
+{
+"word": "in",
+"start": 50.447,
+"end": 50.567
+},
+{
+"word": "1970.",
+"start": 50.567,
+"end": 51.677,
+"eos": true
+},
+{
+"word": "They",
+"start": 52.023,
+"end": 52.173
+},
+{
+"word": "passed",
+"start": 52.173,
+"end": 52.643
+},
+{
+"word": "about",
+"start": 52.643,
+"end": 52.953
+},
+{
+"word": "six",
+"start": 52.953,
+"end": 53.353
+},
+{
+"word": "and",
+"start": 53.353,
+"end": 53.443
+},
+{
+"word": "a",
+"start": 53.443,
+"end": 53.473
+},
+{
+"word": "half",
+"start": 53.473,
+"end": 53.883
+},
+{
+"word": "thousand",
+"start": 53.883,
+"end": 54.403
+},
+{
+"word": "kilometres",
+"start": 54.403,
+"end": 55.103
+},
+{
+"word": "above",
+"start": 55.103,
+"end": 55.423
+},
+{
+"word": "the",
+"start": 55.423,
+"end": 55.503
+},
+{
+"word": "lunar",
+"start": 55.503,
+"end": 55.903
+},
+{
+"word": "surface,",
+"start": 55.903,
+"end": 56.533
+},
+{
+"word": "and",
+"start": 56.823,
+"end": 56.983
+},
+{
+"word": "proposed",
+"start": 56.983,
+"end": 57.553
+},
+{
+"word": "names",
+"start": 57.553,
+"end": 58.053
+},
+{
+"word": "for",
+"start": 58.053,
+"end": 58.183
+},
+{
+"word": "two",
+"start": 58.183,
+"end": 58.453
+},
+{
+"word": "craters.",
+"start": 58.453,
+"end": 59.173,
+"eos": true
+},
+{
+"word": "Behind",
+"start": 59.526,
+"end": 59.836
+},
+{
+"word": "the",
+"start": 59.836,
+"end": 59.896
+},
+{
+"word": "Moon,",
+"start": 59.896,
+"end": 60.316
+},
+{
+"word": "they",
+"start": 60.316,
+"end": 60.426
+},
+{
+"word": "lost",
+"start": 60.426,
+"end": 60.776
+},
+{
+"word": "all",
+"start": 60.776,
+"end": 61.016
+},
+{
+"word": "contact",
+"start": 61.016,
+"end": 61.616
+},
+{
+"word": "with",
+"start": 61.616,
+"end": 61.766
+},
+{
+"word": "Earth.",
+"start": 61.816,
+"end": 62.226,
+"eos": true
+},
+{
+"word": "Then",
+"start": 62.575,
+"end": 62.765
+},
+{
+"word": "they",
+"start": 62.765,
+"end": 62.865
+},
+{
+"word": "watched",
+"start": 62.865,
+"end": 63.315
+},
+{
+"word": "a",
+"start": 63.315,
+"end": 63.355
+},
+{
+"word": "solar",
+"start": 63.355,
+"end": 63.855
+},
+{
+"word": "eclipse",
+"start": 63.855,
+"end": 64.325
+},
+{
+"word": "that",
+"start": 64.325,
+"end": 64.475
+},
+{
+"word": "lasted",
+"start": 64.475,
+"end": 64.925
+},
+{
+"word": "fifty",
+"start": 64.925,
+"end": 65.295
+},
+{
+"word": "seven",
+"start": 65.295,
+"end": 65.635
+},
+{
+"word": "minutes.",
+"start": 65.635,
+"end": 66.135,
+"eos": true
+},
+{
+"word": "It",
+"start": 66.489,
+"end": 66.579
+},
+{
+"word": "was",
+"start": 66.579,
+"end": 66.729
+},
+{
+"word": "not",
+"start": 66.729,
+"end": 66.929
+},
+{
+"word": "all",
+"start": 66.929,
+"end": 67.119
+},
+{
+"word": "glory.",
+"start": 67.119,
+"end": 67.759,
+"eos": true
+},
+{
+"word": "The",
+"start": 68.107,
+"end": 68.187
+},
+{
+"word": "toilet's",
+"start": 68.187,
+"end": 68.647
+},
+{
+"word": "plumbing",
+"start": 68.647,
+"end": 69.047
+},
+{
+"word": "froze,",
+"start": 69.047,
+"end": 69.707
+},
+{
+"word": "and",
+"start": 69.907,
+"end": 70.037
+},
+{
+"word": "had",
+"start": 70.037,
+"end": 70.217
+},
+{
+"word": "to",
+"start": 70.217,
+"end": 70.277
+},
+{
+"word": "be",
+"start": 70.277,
+"end": 70.377
+},
+{
+"word": "thawed",
+"start": 70.377,
+"end": 70.697
+},
+{
+"word": "out",
+"start": 70.697,
+"end": 70.867
+},
+{
+"word": "with",
+"start": 70.867,
+"end": 71.007
+},
+{
+"word": "heaters",
+"start": 71.007,
+"end": 71.627
+},
+{
+"word": "and",
+"start": 71.627,
+"end": 71.737
+},
+{
+"word": "sunlight.",
+"start": 71.737,
+"end": 72.267,
+"eos": true
+},
+{
+"word": "Coming",
+"start": 72.62,
+"end": 72.95
+},
+{
+"word": "home,",
+"start": 72.95,
+"end": 73.43
+},
+{
+"word": "they",
+"start": 73.54,
+"end": 73.66
+},
+{
+"word": "hit",
+"start": 73.66,
+"end": 73.9
+},
+{
+"word": "the",
+"start": 73.9,
+"end": 74.05
+},
+{
+"word": "atmosphere",
+"start": 74.05,
+"end": 74.77
+},
+{
+"word": "at",
+"start": 74.77,
+"end": 74.84
+},
+{
+"word": "nearly",
+"start": 74.84,
+"end": 75.19
+},
+{
+"word": "forty",
+"start": 75.19,
+"end": 75.74
+},
+{
+"word": "thousand",
+"start": 75.74,
+"end": 76.29
+},
+{
+"word": "kilometres",
+"start": 76.29,
+"end": 76.95
+},
+{
+"word": "an",
+"start": 76.95,
+"end": 77.1
+},
+{
+"word": "hour.",
+"start": 77.1,
+"end": 77.56,
+"eos": true
+},
+{
+"word": "Nine",
+"start": 77.915,
+"end": 78.265
+},
+{
+"word": "days",
+"start": 78.265,
+"end": 78.605
+},
+{
+"word": "after",
+"start": 78.605,
+"end": 78.865
+},
+{
+"word": "launch,",
+"start": 78.865,
+"end": 79.405
+},
+{
+"word": "the",
+"start": 79.475,
+"end": 79.555
+},
+{
+"word": "capsule",
+"start": 79.555,
+"end": 80.145
+},
+{
+"word": "splashed",
+"start": 80.145,
+"end": 80.675
+},
+{
+"word": "down",
+"start": 80.675,
+"end": 81.045
+},
+{
+"word": "in",
+"start": 81.045,
+"end": 81.125
+},
+{
+"word": "the",
+"start": 81.125,
+"end": 81.205
+},
+{
+"word": "Pacific,",
+"start": 81.205,
+"end": 81.885
+},
+{
+"word": "off",
+"start": 82.125,
+"end": 82.365
+},
+{
+"word": "San",
+"start": 82.365,
+"end": 82.635
+},
+{
+"word": "Diego.",
+"start": 82.635,
+"end": 83.285,
+"eos": true
+},
+{
+"word": "Nobody",
+"start": 83.637,
+"end": 84.087
+},
+{
+"word": "walked",
+"start": 84.087,
+"end": 84.447
+},
+{
+"word": "on",
+"start": 84.447,
+"end": 84.537
+},
+{
+"word": "the",
+"start": 84.537,
+"end": 84.607
+},
+{
+"word": "Moon",
+"start": 84.607,
+"end": 84.927
+},
+{
+"word": "this",
+"start": 84.927,
+"end": 85.117
+},
+{
+"word": "time.",
+"start": 85.117,
+"end": 85.547,
+"eos": true
+},
+{
+"word": "But",
+"start": 85.897,
+"end": 86.007
+},
+{
+"word": "for",
+"start": 86.007,
+"end": 86.127
+},
+{
+"word": "the",
+"start": 86.127,
+"end": 86.207
+},
+{
+"word": "first",
+"start": 86.207,
+"end": 86.597
+},
+{
+"word": "time",
+"start": 86.597,
+"end": 86.877
+},
+{
+"word": "in",
+"start": 86.877,
+"end": 86.947
+},
+{
+"word": "half",
+"start": 86.947,
+"end": 87.207
+},
+{
+"word": "a",
+"start": 87.207,
+"end": 87.247
+},
+{
+"word": "century,",
+"start": 87.247,
+"end": 87.877
+},
+{
+"word": "humans",
+"start": 88.047,
+"end": 88.527
+},
+{
+"word": "went",
+"start": 88.527,
+"end": 88.767
+},
+{
+"word": "there.",
+"start": 88.767,
+"end": 89.157,
+"eos": true
+},
+{
+"word": "And",
+"start": 89.508,
+"end": 89.628
+},
+{
+"word": "the",
+"start": 89.628,
+"end": 89.688
+},
+{
+"word": "plan",
+"start": 89.688,
+"end": 90.038
+},
+{
+"word": "is",
+"start": 90.038,
+"end": 90.148
+},
+{
+"word": "to",
+"start": 90.148,
+"end": 90.238
+},
+{
+"word": "go",
+"start": 90.238,
+"end": 90.408
+},
+{
+"word": "back,",
+"start": 90.408,
+"end": 90.808
+},
+{
+"word": "and",
+"start": 90.808,
+"end": 90.918
+},
+{
+"word": "land.",
+"start": 90.918,
+"end": 91.418,
+"eos": true
+}
+]

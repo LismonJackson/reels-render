@@ -1,0 +1,95 @@
+{
+"duration": 97.087,
+"title": "The camera that films the whole sky",
+"mood": "wonder",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "where",
+"t": 8.341
+},
+{
+"name": "camera",
+"t": 16.539,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "mirror",
+"t": 21.518
+},
+{
+"name": "moons",
+"t": 24.464
+},
+{
+"name": "screens",
+"t": 28.688
+},
+{
+"name": "scan",
+"t": 36.346,
+"sfx": [
+[
+"whoosh",
+0.0
+]
+]
+},
+{
+"name": "movie",
+"t": 46.541
+},
+{
+"name": "alerts",
+"t": 52.894,
+"sfx": [
+[
+"pop",
+0.0
+],
+[
+"pop",
+0.25
+],
+[
+"pop",
+0.5
+]
+]
+},
+{
+"name": "first",
+"t": 59.035
+},
+{
+"name": "start",
+"t": 67.95
+},
+{
+"name": "totals",
+"t": 72.346
+},
+{
+"name": "vera",
+"t": 78.957
+},
+{
+"name": "end",
+"t": 88.372
+}
+]
+}

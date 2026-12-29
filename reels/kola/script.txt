@@ -1,0 +1,32 @@
+# title: The deepest hole ever dug
+# mood: tension
+# source: https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole
+# source: https://en.wikipedia.org/wiki/Well_to_Hell
+@hook sfx=drum
+The deepest hole humans have ever dug is in the Russian Arctic. It is twelve kilometres deep, and just twenty three centimetres wide.
+@why
+In {1970|nineteen seventy}, Soviet scientists set out to drill as deep into the Earth's crust as they possibly could. Not for oil. Just to see what was down there.
+@drill sfx=rumble
+They kept drilling for nearly twenty years.
+@deep
+By {1989|nineteen eighty nine}, the hole reached twelve thousand, two hundred and sixty two metres. Deeper than Mount Everest is tall. Deeper than the deepest ocean trench.
+@water sfx=splash
+On the way down, the Earth kept surprising them. Kilometres below the surface, they found water, trapped inside solid rock.
+@fossil
+Six kilometres down, they found microscopic fossils of plankton.
+@basalt
+And the layer of basalt that geologists expected at seven kilometres was simply not there. Just more granite.
+@mud sfx=bubble
+The drilling mud came up bubbling with hydrogen, as if it were boiling.
+@heat sfx=crackle
+But the real problem was heat. Near the bottom it was one hundred and eighty degrees Celsius. Far hotter than anyone had predicted.
+@stop
+The target was fifteen kilometres. They never got there. Drilling stopped in {1992|nineteen ninety two}, and the money ran out soon after.
+@third
+After all that work, they were only about a third of the way through the crust.
+@apple sfx=whoosh
+Measured against the whole planet, it is less than a fifth of one percent of the way to the centre. If the Earth were an apple, we never broke the skin.
+@legend sfx=wind
+Today the site lies abandoned. A famous legend says microphones lowered into the hole recorded screams from hell. They did not.
+@end
+But the record still stands. Since {1979|nineteen seventy nine}, nobody on Earth has dug deeper.

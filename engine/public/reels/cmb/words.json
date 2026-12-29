@@ -1,0 +1,1347 @@
+[
+{
+"word": "In",
+"start": 0.35,
+"end": 0.47
+},
+{
+"word": "1964,",
+"start": 0.47,
+"end": 1.8
+},
+{
+"word": "two",
+"start": 2.1,
+"end": 2.38
+},
+{
+"word": "radio",
+"start": 2.38,
+"end": 2.9
+},
+{
+"word": "astronomers",
+"start": 2.9,
+"end": 3.63
+},
+{
+"word": "blamed",
+"start": 3.63,
+"end": 4.07
+},
+{
+"word": "pigeons",
+"start": 4.07,
+"end": 4.65
+},
+{
+"word": "for",
+"start": 4.65,
+"end": 4.83
+},
+{
+"word": "a",
+"start": 4.83,
+"end": 4.86
+},
+{
+"word": "strange",
+"start": 4.86,
+"end": 5.48
+},
+{
+"word": "hiss",
+"start": 5.48,
+"end": 5.8
+},
+{
+"word": "in",
+"start": 5.8,
+"end": 5.94
+},
+{
+"word": "their",
+"start": 5.94,
+"end": 6.14
+},
+{
+"word": "antenna.",
+"start": 6.14,
+"end": 6.75,
+"eos": true
+},
+{
+"word": "It",
+"start": 7.099,
+"end": 7.219
+},
+{
+"word": "turned",
+"start": 7.219,
+"end": 7.509
+},
+{
+"word": "out",
+"start": 7.509,
+"end": 7.709
+},
+{
+"word": "to",
+"start": 7.709,
+"end": 7.819
+},
+{
+"word": "be",
+"start": 7.819,
+"end": 7.939
+},
+{
+"word": "the",
+"start": 7.939,
+"end": 8.079
+},
+{
+"word": "afterglow",
+"start": 8.079,
+"end": 8.799
+},
+{
+"word": "of",
+"start": 8.799,
+"end": 8.889
+},
+{
+"word": "the",
+"start": 8.889,
+"end": 8.959
+},
+{
+"word": "Big",
+"start": 8.959,
+"end": 9.169
+},
+{
+"word": "Bang.",
+"start": 9.169,
+"end": 9.599,
+"eos": true
+},
+{
+"word": "Arno",
+"start": 9.948,
+"end": 10.268
+},
+{
+"word": "Penzias",
+"start": 10.268,
+"end": 11.008
+},
+{
+"word": "and",
+"start": 11.008,
+"end": 11.178
+},
+{
+"word": "Robert",
+"start": 11.178,
+"end": 11.528
+},
+{
+"word": "Wilson",
+"start": 11.528,
+"end": 12.028
+},
+{
+"word": "worked",
+"start": 12.028,
+"end": 12.408
+},
+{
+"word": "at",
+"start": 12.408,
+"end": 12.468
+},
+{
+"word": "Bell",
+"start": 12.468,
+"end": 12.718
+},
+{
+"word": "Labs,",
+"start": 12.718,
+"end": 13.238
+},
+{
+"word": "in",
+"start": 13.238,
+"end": 13.348
+},
+{
+"word": "New",
+"start": 13.348,
+"end": 13.508
+},
+{
+"word": "Jersey.",
+"start": 13.508,
+"end": 14.088,
+"eos": true
+},
+{
+"word": "They",
+"start": 14.438,
+"end": 14.578
+},
+{
+"word": "had",
+"start": 14.578,
+"end": 14.758
+},
+{
+"word": "a",
+"start": 14.758,
+"end": 14.808
+},
+{
+"word": "giant",
+"start": 14.808,
+"end": 15.348
+},
+{
+"word": "horn",
+"start": 15.348,
+"end": 15.748
+},
+{
+"word": "shaped",
+"start": 15.748,
+"end": 16.188
+},
+{
+"word": "antenna,",
+"start": 16.188,
+"end": 16.808
+},
+{
+"word": "six",
+"start": 16.968,
+"end": 17.308
+},
+{
+"word": "metres",
+"start": 17.308,
+"end": 17.648
+},
+{
+"word": "across,",
+"start": 17.648,
+"end": 18.258
+},
+{
+"word": "built",
+"start": 18.498,
+"end": 18.808
+},
+{
+"word": "to",
+"start": 18.808,
+"end": 18.908
+},
+{
+"word": "catch",
+"start": 18.908,
+"end": 19.228
+},
+{
+"word": "signals",
+"start": 19.228,
+"end": 19.778
+},
+{
+"word": "bounced",
+"start": 19.778,
+"end": 20.238
+},
+{
+"word": "off",
+"start": 20.238,
+"end": 20.448
+},
+{
+"word": "satellites.",
+"start": 20.448,
+"end": 21.248,
+"eos": true
+},
+{
+"word": "They",
+"start": 21.603,
+"end": 21.683
+},
+{
+"word": "wanted",
+"start": 21.683,
+"end": 21.963
+},
+{
+"word": "to",
+"start": 21.963,
+"end": 22.033
+},
+{
+"word": "measure",
+"start": 22.033,
+"end": 22.423
+},
+{
+"word": "faint",
+"start": 22.423,
+"end": 22.873
+},
+{
+"word": "radio",
+"start": 22.873,
+"end": 23.303
+},
+{
+"word": "waves",
+"start": 23.303,
+"end": 23.763
+},
+{
+"word": "from",
+"start": 23.763,
+"end": 23.933
+},
+{
+"word": "space.",
+"start": 23.933,
+"end": 24.553,
+"eos": true
+},
+{
+"word": "But",
+"start": 24.899,
+"end": 24.999
+},
+{
+"word": "wherever",
+"start": 24.999,
+"end": 25.409
+},
+{
+"word": "they",
+"start": 25.409,
+"end": 25.589
+},
+{
+"word": "pointed",
+"start": 25.589,
+"end": 26.029
+},
+{
+"word": "the",
+"start": 26.029,
+"end": 26.089
+},
+{
+"word": "horn,",
+"start": 26.089,
+"end": 26.599
+},
+{
+"word": "they",
+"start": 26.759,
+"end": 26.889
+},
+{
+"word": "picked",
+"start": 26.889,
+"end": 27.219
+},
+{
+"word": "up",
+"start": 27.219,
+"end": 27.369
+},
+{
+"word": "the",
+"start": 27.369,
+"end": 27.469
+},
+{
+"word": "same",
+"start": 27.469,
+"end": 27.869
+},
+{
+"word": "faint",
+"start": 27.869,
+"end": 28.259
+},
+{
+"word": "hiss.",
+"start": 28.259,
+"end": 28.699,
+"eos": true
+},
+{
+"word": "It",
+"start": 29.045,
+"end": 29.125
+},
+{
+"word": "was",
+"start": 29.125,
+"end": 29.315
+},
+{
+"word": "there",
+"start": 29.315,
+"end": 29.495
+},
+{
+"word": "day",
+"start": 29.495,
+"end": 29.765
+},
+{
+"word": "and",
+"start": 29.765,
+"end": 29.895
+},
+{
+"word": "night.",
+"start": 29.895,
+"end": 30.345,
+"eos": true
+},
+{
+"word": "It",
+"start": 30.699,
+"end": 30.819
+},
+{
+"word": "came",
+"start": 30.819,
+"end": 31.099
+},
+{
+"word": "from",
+"start": 31.099,
+"end": 31.329
+},
+{
+"word": "every",
+"start": 31.329,
+"end": 31.689
+},
+{
+"word": "direction.",
+"start": 31.689,
+"end": 32.359,
+"eos": true
+},
+{
+"word": "It",
+"start": 32.708,
+"end": 32.788
+},
+{
+"word": "was",
+"start": 32.788,
+"end": 32.968
+},
+{
+"word": "not",
+"start": 32.968,
+"end": 33.218
+},
+{
+"word": "the",
+"start": 33.218,
+"end": 33.398
+},
+{
+"word": "Earth,",
+"start": 33.398,
+"end": 33.738
+},
+{
+"word": "not",
+"start": 33.738,
+"end": 33.938
+},
+{
+"word": "the",
+"start": 33.938,
+"end": 34.008
+},
+{
+"word": "Sun,",
+"start": 34.008,
+"end": 34.468
+},
+{
+"word": "and",
+"start": 34.588,
+"end": 34.778
+},
+{
+"word": "not",
+"start": 34.778,
+"end": 35.018
+},
+{
+"word": "the",
+"start": 35.018,
+"end": 35.108
+},
+{
+"word": "Milky",
+"start": 35.108,
+"end": 35.518
+},
+{
+"word": "Way.",
+"start": 35.518,
+"end": 35.938,
+"eos": true
+},
+{
+"word": "So",
+"start": 36.291,
+"end": 36.461
+},
+{
+"word": "they",
+"start": 36.461,
+"end": 36.591
+},
+{
+"word": "checked",
+"start": 36.591,
+"end": 36.951
+},
+{
+"word": "the",
+"start": 36.951,
+"end": 37.111
+},
+{
+"word": "equipment.",
+"start": 37.111,
+"end": 37.741,
+"eos": true
+},
+{
+"word": "They",
+"start": 38.092,
+"end": 38.222
+},
+{
+"word": "cooled",
+"start": 38.222,
+"end": 38.592
+},
+{
+"word": "the",
+"start": 38.592,
+"end": 38.672
+},
+{
+"word": "receiver",
+"start": 38.672,
+"end": 39.262
+},
+{
+"word": "almost",
+"start": 39.262,
+"end": 39.712
+},
+{
+"word": "to",
+"start": 39.712,
+"end": 39.772
+},
+{
+"word": "absolute",
+"start": 39.772,
+"end": 40.392
+},
+{
+"word": "zero.",
+"start": 40.392,
+"end": 40.962,
+"eos": true
+},
+{
+"word": "The",
+"start": 41.317,
+"end": 41.437
+},
+{
+"word": "hiss",
+"start": 41.437,
+"end": 41.717
+},
+{
+"word": "stayed.",
+"start": 41.717,
+"end": 42.227,
+"eos": true
+},
+{
+"word": "Then",
+"start": 42.58,
+"end": 42.77
+},
+{
+"word": "they",
+"start": 42.77,
+"end": 42.87
+},
+{
+"word": "looked",
+"start": 42.87,
+"end": 43.18
+},
+{
+"word": "inside",
+"start": 43.18,
+"end": 43.64
+},
+{
+"word": "the",
+"start": 43.64,
+"end": 43.7
+},
+{
+"word": "horn,",
+"start": 43.7,
+"end": 44.17
+},
+{
+"word": "and",
+"start": 44.17,
+"end": 44.47
+},
+{
+"word": "found",
+"start": 44.47,
+"end": 44.81
+},
+{
+"word": "pigeons",
+"start": 44.81,
+"end": 45.28
+},
+{
+"word": "nesting",
+"start": 45.28,
+"end": 45.74
+},
+{
+"word": "there.",
+"start": 45.74,
+"end": 46.07,
+"eos": true
+},
+{
+"word": "They",
+"start": 46.423,
+"end": 46.563
+},
+{
+"word": "removed",
+"start": 46.563,
+"end": 47.013
+},
+{
+"word": "the",
+"start": 47.013,
+"end": 47.093
+},
+{
+"word": "birds,",
+"start": 47.093,
+"end": 47.643
+},
+{
+"word": "and",
+"start": 47.643,
+"end": 47.783
+},
+{
+"word": "cleaned",
+"start": 47.783,
+"end": 48.173
+},
+{
+"word": "out",
+"start": 48.173,
+"end": 48.323
+},
+{
+"word": "the",
+"start": 48.323,
+"end": 48.393
+},
+{
+"word": "droppings.",
+"start": 48.393,
+"end": 49.173,
+"eos": true
+},
+{
+"word": "The",
+"start": 49.521,
+"end": 49.621
+},
+{
+"word": "hiss",
+"start": 49.621,
+"end": 49.881
+},
+{
+"word": "was",
+"start": 49.881,
+"end": 50.031
+},
+{
+"word": "still",
+"start": 50.031,
+"end": 50.341
+},
+{
+"word": "there.",
+"start": 50.341,
+"end": 50.731,
+"eos": true
+},
+{
+"word": "Then",
+"start": 51.079,
+"end": 51.319
+},
+{
+"word": "a",
+"start": 51.319,
+"end": 51.449
+},
+{
+"word": "friend",
+"start": 51.449,
+"end": 51.979
+},
+{
+"word": "mentioned",
+"start": 51.979,
+"end": 52.519
+},
+{
+"word": "that",
+"start": 52.519,
+"end": 52.679
+},
+{
+"word": "physicists",
+"start": 52.679,
+"end": 53.399
+},
+{
+"word": "at",
+"start": 53.399,
+"end": 53.549
+},
+{
+"word": "nearby",
+"start": 53.549,
+"end": 54.089
+},
+{
+"word": "Princeton",
+"start": 54.089,
+"end": 54.699
+},
+{
+"word": "were",
+"start": 54.769,
+"end": 54.929
+},
+{
+"word": "predicting",
+"start": 54.929,
+"end": 55.529
+},
+{
+"word": "exactly",
+"start": 55.529,
+"end": 56.269
+},
+{
+"word": "this",
+"start": 56.269,
+"end": 56.489
+},
+{
+"word": "kind",
+"start": 56.489,
+"end": 56.719
+},
+{
+"word": "of",
+"start": 56.719,
+"end": 56.799
+},
+{
+"word": "signal.",
+"start": 56.799,
+"end": 57.309,
+"eos": true
+},
+{
+"word": "Penzias",
+"start": 57.659,
+"end": 58.159
+},
+{
+"word": "picked",
+"start": 58.159,
+"end": 58.409
+},
+{
+"word": "up",
+"start": 58.409,
+"end": 58.519
+},
+{
+"word": "the",
+"start": 58.519,
+"end": 58.579
+},
+{
+"word": "phone.",
+"start": 58.579,
+"end": 59.089,
+"eos": true
+},
+{
+"word": "The",
+"start": 59.444,
+"end": 59.514
+},
+{
+"word": "Princeton",
+"start": 59.514,
+"end": 60.084
+},
+{
+"word": "team,",
+"start": 60.084,
+"end": 60.584
+},
+{
+"word": "led",
+"start": 60.584,
+"end": 60.844
+},
+{
+"word": "by",
+"start": 60.844,
+"end": 61.074
+},
+{
+"word": "Robert",
+"start": 61.074,
+"end": 61.544
+},
+{
+"word": "Dicke,",
+"start": 61.544,
+"end": 61.934
+},
+{
+"word": "had",
+"start": 62.154,
+"end": 62.304
+},
+{
+"word": "worked",
+"start": 62.304,
+"end": 62.654
+},
+{
+"word": "out",
+"start": 62.654,
+"end": 62.904
+},
+{
+"word": "that",
+"start": 62.904,
+"end": 63.064
+},
+{
+"word": "if",
+"start": 63.064,
+"end": 63.204
+},
+{
+"word": "the",
+"start": 63.204,
+"end": 63.314
+},
+{
+"word": "universe",
+"start": 63.314,
+"end": 63.884
+},
+{
+"word": "began",
+"start": 63.884,
+"end": 64.374
+},
+{
+"word": "in",
+"start": 64.374,
+"end": 64.494
+},
+{
+"word": "a",
+"start": 64.494,
+"end": 64.534
+},
+{
+"word": "hot",
+"start": 64.534,
+"end": 64.904
+},
+{
+"word": "Big",
+"start": 64.904,
+"end": 65.184
+},
+{
+"word": "Bang,",
+"start": 65.184,
+"end": 65.644
+},
+{
+"word": "its",
+"start": 65.644,
+"end": 65.844
+},
+{
+"word": "glow",
+"start": 65.844,
+"end": 66.294
+},
+{
+"word": "should",
+"start": 66.294,
+"end": 66.524
+},
+{
+"word": "still",
+"start": 66.524,
+"end": 66.854
+},
+{
+"word": "be",
+"start": 66.854,
+"end": 67.074
+},
+{
+"word": "out",
+"start": 67.074,
+"end": 67.254
+},
+{
+"word": "there,",
+"start": 67.254,
+"end": 67.614
+},
+{
+"word": "stretched",
+"start": 67.884,
+"end": 68.354
+},
+{
+"word": "into",
+"start": 68.354,
+"end": 68.524
+},
+{
+"word": "microwaves.",
+"start": 68.524,
+"end": 69.554,
+"eos": true
+},
+{
+"word": "They",
+"start": 69.909,
+"end": 70.009
+},
+{
+"word": "were",
+"start": 70.009,
+"end": 70.119
+},
+{
+"word": "getting",
+"start": 70.119,
+"end": 70.469
+},
+{
+"word": "ready",
+"start": 70.469,
+"end": 70.729
+},
+{
+"word": "to",
+"start": 70.729,
+"end": 70.829
+},
+{
+"word": "search",
+"start": 70.829,
+"end": 71.219
+},
+{
+"word": "for",
+"start": 71.219,
+"end": 71.379
+},
+{
+"word": "it",
+"start": 71.379,
+"end": 71.469
+},
+{
+"word": "themselves.",
+"start": 71.469,
+"end": 72.239,
+"eos": true
+},
+{
+"word": "They",
+"start": 72.588,
+"end": 72.708
+},
+{
+"word": "had",
+"start": 72.708,
+"end": 72.808
+},
+{
+"word": "just",
+"start": 72.808,
+"end": 73.018
+},
+{
+"word": "been",
+"start": 73.018,
+"end": 73.208
+},
+{
+"word": "beaten",
+"start": 73.208,
+"end": 73.568
+},
+{
+"word": "to",
+"start": 73.568,
+"end": 73.828
+},
+{
+"word": "it,",
+"start": 73.828,
+"end": 73.948
+},
+{
+"word": "by",
+"start": 73.948,
+"end": 74.158
+},
+{
+"word": "accident.",
+"start": 74.158,
+"end": 74.888,
+"eos": true
+},
+{
+"word": "That",
+"start": 75.24,
+"end": 75.42
+},
+{
+"word": "hiss",
+"start": 75.42,
+"end": 75.76
+},
+{
+"word": "is",
+"start": 75.76,
+"end": 75.95
+},
+{
+"word": "the",
+"start": 75.95,
+"end": 76.07
+},
+{
+"word": "oldest",
+"start": 76.07,
+"end": 76.57
+},
+{
+"word": "light",
+"start": 76.57,
+"end": 76.92
+},
+{
+"word": "in",
+"start": 76.92,
+"end": 77.04
+},
+{
+"word": "the",
+"start": 77.04,
+"end": 77.11
+},
+{
+"word": "universe.",
+"start": 77.11,
+"end": 77.75,
+"eos": true
+},
+{
+"word": "It",
+"start": 78.101,
+"end": 78.181
+},
+{
+"word": "has",
+"start": 78.181,
+"end": 78.381
+},
+{
+"word": "been",
+"start": 78.381,
+"end": 78.561
+},
+{
+"word": "travelling",
+"start": 78.561,
+"end": 79.181
+},
+{
+"word": "for",
+"start": 79.181,
+"end": 79.361
+},
+{
+"word": "almost",
+"start": 79.361,
+"end": 79.841
+},
+{
+"word": "fourteen",
+"start": 79.841,
+"end": 80.481
+},
+{
+"word": "billion",
+"start": 80.481,
+"end": 80.951
+},
+{
+"word": "years,",
+"start": 80.951,
+"end": 81.431
+},
+{
+"word": "and",
+"start": 81.691,
+"end": 81.831
+},
+{
+"word": "it",
+"start": 81.831,
+"end": 81.911
+},
+{
+"word": "fills",
+"start": 81.911,
+"end": 82.301
+},
+{
+"word": "all",
+"start": 82.301,
+"end": 82.631
+},
+{
+"word": "of",
+"start": 82.631,
+"end": 82.711
+},
+{
+"word": "space.",
+"start": 82.711,
+"end": 83.341,
+"eos": true
+},
+{
+"word": "Today,",
+"start": 83.692,
+"end": 84.242
+},
+{
+"word": "its",
+"start": 84.242,
+"end": 84.452
+},
+{
+"word": "temperature",
+"start": 84.452,
+"end": 85.072
+},
+{
+"word": "is",
+"start": 85.072,
+"end": 85.212
+},
+{
+"word": "measured",
+"start": 85.212,
+"end": 85.792
+},
+{
+"word": "at",
+"start": 85.792,
+"end": 85.932
+},
+{
+"word": "about",
+"start": 85.932,
+"end": 86.232
+},
+{
+"word": "two",
+"start": 86.232,
+"end": 86.582
+},
+{
+"word": "point",
+"start": 86.582,
+"end": 87.002
+},
+{
+"word": "seven",
+"start": 87.002,
+"end": 87.382
+},
+{
+"word": "degrees",
+"start": 87.382,
+"end": 87.942
+},
+{
+"word": "above",
+"start": 87.942,
+"end": 88.182
+},
+{
+"word": "absolute",
+"start": 88.182,
+"end": 88.822
+},
+{
+"word": "zero.",
+"start": 88.822,
+"end": 89.372,
+"eos": true
+},
+{
+"word": "In",
+"start": 89.719,
+"end": 89.839
+},
+{
+"word": "1978,",
+"start": 89.839,
+"end": 91.079
+},
+{
+"word": "Penzias",
+"start": 91.359,
+"end": 91.919
+},
+{
+"word": "and",
+"start": 91.919,
+"end": 92.059
+},
+{
+"word": "Wilson",
+"start": 92.059,
+"end": 92.519
+},
+{
+"word": "shared",
+"start": 92.519,
+"end": 92.859
+},
+{
+"word": "the",
+"start": 92.859,
+"end": 92.929
+},
+{
+"word": "Nobel",
+"start": 92.929,
+"end": 93.419
+},
+{
+"word": "Prize",
+"start": 93.419,
+"end": 93.949
+},
+{
+"word": "in",
+"start": 93.949,
+"end": 94.059
+},
+{
+"word": "physics.",
+"start": 94.059,
+"end": 94.719,
+"eos": true
+},
+{
+"word": "The",
+"start": 95.066,
+"end": 95.136
+},
+{
+"word": "pigeons",
+"start": 95.136,
+"end": 95.706
+},
+{
+"word": "were",
+"start": 95.706,
+"end": 95.836
+},
+{
+"word": "not",
+"start": 95.836,
+"end": 96.106
+},
+{
+"word": "credited.",
+"start": 96.106,
+"end": 96.676,
+"eos": true
+}
+]

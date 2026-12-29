@@ -1,0 +1,1330 @@
+[
+{
+"word": "In",
+"start": 0.35,
+"end": 0.47
+},
+{
+"word": "1940,",
+"start": 0.47,
+"end": 1.55
+},
+{
+"word": "one",
+"start": 1.85,
+"end": 1.99
+},
+{
+"word": "of",
+"start": 1.99,
+"end": 2.08
+},
+{
+"word": "the",
+"start": 2.08,
+"end": 2.16
+},
+{
+"word": "longest",
+"start": 2.16,
+"end": 2.81
+},
+{
+"word": "suspension",
+"start": 2.81,
+"end": 3.51
+},
+{
+"word": "bridges",
+"start": 3.51,
+"end": 4.05
+},
+{
+"word": "in",
+"start": 4.05,
+"end": 4.16
+},
+{
+"word": "the",
+"start": 4.16,
+"end": 4.22
+},
+{
+"word": "world",
+"start": 4.22,
+"end": 4.6
+},
+{
+"word": "tore",
+"start": 4.6,
+"end": 4.95
+},
+{
+"word": "itself",
+"start": 4.95,
+"end": 5.37
+},
+{
+"word": "apart.",
+"start": 5.37,
+"end": 5.93,
+"eos": true
+},
+{
+"word": "And",
+"start": 6.278,
+"end": 6.418
+},
+{
+"word": "somebody",
+"start": 6.418,
+"end": 6.878
+},
+{
+"word": "filmed",
+"start": 6.878,
+"end": 7.308
+},
+{
+"word": "it.",
+"start": 7.308,
+"end": 7.458,
+"eos": true
+},
+{
+"word": "The",
+"start": 7.809,
+"end": 7.879
+},
+{
+"word": "Tacoma",
+"start": 7.879,
+"end": 8.309
+},
+{
+"word": "Narrows",
+"start": 8.309,
+"end": 8.849
+},
+{
+"word": "Bridge",
+"start": 8.849,
+"end": 9.369
+},
+{
+"word": "opened",
+"start": 9.469,
+"end": 9.859
+},
+{
+"word": "on",
+"start": 9.859,
+"end": 9.979
+},
+{
+"word": "the",
+"start": 9.979,
+"end": 10.039
+},
+{
+"word": "first",
+"start": 10.039,
+"end": 10.439
+},
+{
+"word": "of",
+"start": 10.439,
+"end": 10.509
+},
+{
+"word": "July.",
+"start": 10.509,
+"end": 11.099,
+"eos": true
+},
+{
+"word": "It",
+"start": 11.447,
+"end": 11.527
+},
+{
+"word": "was",
+"start": 11.527,
+"end": 11.677
+},
+{
+"word": "the",
+"start": 11.677,
+"end": 11.767
+},
+{
+"word": "third",
+"start": 11.767,
+"end": 12.207
+},
+{
+"word": "longest",
+"start": 12.207,
+"end": 12.677
+},
+{
+"word": "suspension",
+"start": 12.677,
+"end": 13.307
+},
+{
+"word": "bridge",
+"start": 13.307,
+"end": 13.707
+},
+{
+"word": "on",
+"start": 13.707,
+"end": 13.847
+},
+{
+"word": "Earth.",
+"start": 13.847,
+"end": 14.257,
+"eos": true
+},
+{
+"word": "It",
+"start": 14.604,
+"end": 14.684
+},
+{
+"word": "was",
+"start": 14.684,
+"end": 14.814
+},
+{
+"word": "also",
+"start": 14.814,
+"end": 15.214
+},
+{
+"word": "unusually",
+"start": 15.214,
+"end": 15.824
+},
+{
+"word": "slender.",
+"start": 15.824,
+"end": 16.434,
+"eos": true
+},
+{
+"word": "To",
+"start": 16.781,
+"end": 16.881
+},
+{
+"word": "save",
+"start": 16.881,
+"end": 17.241
+},
+{
+"word": "money,",
+"start": 17.241,
+"end": 17.661
+},
+{
+"word": "the",
+"start": 17.661,
+"end": 17.941
+},
+{
+"word": "deep",
+"start": 17.941,
+"end": 18.231
+},
+{
+"word": "trusses",
+"start": 18.231,
+"end": 18.731
+},
+{
+"word": "in",
+"start": 18.731,
+"end": 18.821
+},
+{
+"word": "the",
+"start": 18.821,
+"end": 18.901
+},
+{
+"word": "plan",
+"start": 18.901,
+"end": 19.341
+},
+{
+"word": "were",
+"start": 19.341,
+"end": 19.481
+},
+{
+"word": "swapped",
+"start": 19.481,
+"end": 19.901
+},
+{
+"word": "for",
+"start": 19.901,
+"end": 20.061
+},
+{
+"word": "girders",
+"start": 20.061,
+"end": 20.601
+},
+{
+"word": "just",
+"start": 20.601,
+"end": 20.961
+},
+{
+"word": "eight",
+"start": 20.961,
+"end": 21.161
+},
+{
+"word": "feet",
+"start": 21.161,
+"end": 21.451
+},
+{
+"word": "tall.",
+"start": 21.451,
+"end": 21.911,
+"eos": true
+},
+{
+"word": "Even",
+"start": 22.265,
+"end": 22.535
+},
+{
+"word": "while",
+"start": 22.535,
+"end": 22.825
+},
+{
+"word": "it",
+"start": 22.825,
+"end": 22.885
+},
+{
+"word": "was",
+"start": 22.885,
+"end": 23.055
+},
+{
+"word": "being",
+"start": 23.055,
+"end": 23.355
+},
+{
+"word": "built,",
+"start": 23.355,
+"end": 23.775
+},
+{
+"word": "the",
+"start": 23.975,
+"end": 24.075
+},
+{
+"word": "deck",
+"start": 24.075,
+"end": 24.455
+},
+{
+"word": "rose",
+"start": 24.455,
+"end": 24.965
+},
+{
+"word": "and",
+"start": 24.965,
+"end": 25.065
+},
+{
+"word": "fell",
+"start": 25.065,
+"end": 25.355
+},
+{
+"word": "in",
+"start": 25.355,
+"end": 25.445
+},
+{
+"word": "the",
+"start": 25.445,
+"end": 25.515
+},
+{
+"word": "wind.",
+"start": 25.515,
+"end": 26.075,
+"eos": true
+},
+{
+"word": "The",
+"start": 26.422,
+"end": 26.482
+},
+{
+"word": "workers",
+"start": 26.482,
+"end": 27.012
+},
+{
+"word": "called",
+"start": 27.012,
+"end": 27.282
+},
+{
+"word": "her",
+"start": 27.282,
+"end": 27.372
+},
+{
+"word": "Galloping",
+"start": 27.372,
+"end": 27.942
+},
+{
+"word": "Gertie.",
+"start": 27.942,
+"end": 28.382,
+"eos": true
+},
+{
+"word": "After",
+"start": 28.737,
+"end": 29.017
+},
+{
+"word": "she",
+"start": 29.017,
+"end": 29.237
+},
+{
+"word": "opened,",
+"start": 29.237,
+"end": 29.727
+},
+{
+"word": "drivers",
+"start": 30.017,
+"end": 30.537
+},
+{
+"word": "could",
+"start": 30.537,
+"end": 30.687
+},
+{
+"word": "feel",
+"start": 30.687,
+"end": 31.027
+},
+{
+"word": "the",
+"start": 31.027,
+"end": 31.117
+},
+{
+"word": "road",
+"start": 31.117,
+"end": 31.547
+},
+{
+"word": "moving",
+"start": 31.547,
+"end": 31.987
+},
+{
+"word": "under",
+"start": 31.987,
+"end": 32.187
+},
+{
+"word": "their",
+"start": 32.187,
+"end": 32.367
+},
+{
+"word": "wheels.",
+"start": 32.367,
+"end": 33.057,
+"eos": true
+},
+{
+"word": "Then",
+"start": 33.406,
+"end": 33.656
+},
+{
+"word": "came",
+"start": 33.656,
+"end": 33.946
+},
+{
+"word": "the",
+"start": 33.946,
+"end": 34.006
+},
+{
+"word": "seventh",
+"start": 34.006,
+"end": 34.456
+},
+{
+"word": "of",
+"start": 34.456,
+"end": 34.536
+},
+{
+"word": "November.",
+"start": 34.536,
+"end": 35.156,
+"eos": true
+},
+{
+"word": "The",
+"start": 35.509,
+"end": 35.569
+},
+{
+"word": "wind",
+"start": 35.569,
+"end": 35.959
+},
+{
+"word": "was",
+"start": 35.959,
+"end": 36.129
+},
+{
+"word": "about",
+"start": 36.129,
+"end": 36.359
+},
+{
+"word": "40",
+"start": 36.359,
+"end": 36.749
+},
+{
+"word": "miles",
+"start": 36.749,
+"end": 37.229
+},
+{
+"word": "an",
+"start": 37.229,
+"end": 37.319
+},
+{
+"word": "hour.",
+"start": 37.319,
+"end": 37.769,
+"eos": true
+},
+{
+"word": "Strong,",
+"start": 38.121,
+"end": 38.541
+},
+{
+"word": "but",
+"start": 38.541,
+"end": 38.651
+},
+{
+"word": "nothing",
+"start": 38.651,
+"end": 38.971
+},
+{
+"word": "special.",
+"start": 38.971,
+"end": 39.591,
+"eos": true
+},
+{
+"word": "The",
+"start": 39.938,
+"end": 40.008
+},
+{
+"word": "bridge",
+"start": 40.008,
+"end": 40.338
+},
+{
+"word": "started",
+"start": 40.338,
+"end": 40.748
+},
+{
+"word": "doing",
+"start": 40.748,
+"end": 41.038
+},
+{
+"word": "something",
+"start": 41.038,
+"end": 41.458
+},
+{
+"word": "new.",
+"start": 41.458,
+"end": 41.828,
+"eos": true
+},
+{
+"word": "Instead",
+"start": 42.18,
+"end": 42.54
+},
+{
+"word": "of",
+"start": 42.54,
+"end": 42.61
+},
+{
+"word": "bouncing,",
+"start": 42.61,
+"end": 43.24
+},
+{
+"word": "it",
+"start": 43.24,
+"end": 43.39
+},
+{
+"word": "began",
+"start": 43.39,
+"end": 43.72
+},
+{
+"word": "to",
+"start": 43.72,
+"end": 43.82
+},
+{
+"word": "twist.",
+"start": 43.82,
+"end": 44.41,
+"eos": true
+},
+{
+"word": "One",
+"start": 44.76,
+"end": 44.98
+},
+{
+"word": "side",
+"start": 44.98,
+"end": 45.27
+},
+{
+"word": "of",
+"start": 45.27,
+"end": 45.35
+},
+{
+"word": "the",
+"start": 45.35,
+"end": 45.42
+},
+{
+"word": "road",
+"start": 45.42,
+"end": 45.87
+},
+{
+"word": "rose",
+"start": 45.87,
+"end": 46.39
+},
+{
+"word": "as",
+"start": 46.39,
+"end": 46.55
+},
+{
+"word": "the",
+"start": 46.55,
+"end": 46.7
+},
+{
+"word": "other",
+"start": 46.7,
+"end": 46.84
+},
+{
+"word": "fell.",
+"start": 46.84,
+"end": 47.27,
+"eos": true
+},
+{
+"word": "A",
+"start": 47.622,
+"end": 47.682
+},
+{
+"word": "newspaper",
+"start": 47.682,
+"end": 48.442
+},
+{
+"word": "editor",
+"start": 48.442,
+"end": 48.802
+},
+{
+"word": "named",
+"start": 48.802,
+"end": 49.142
+},
+{
+"word": "Leonard",
+"start": 49.142,
+"end": 49.552
+},
+{
+"word": "Coatsworth",
+"start": 49.552,
+"end": 50.302
+},
+{
+"word": "abandoned",
+"start": 50.302,
+"end": 50.852
+},
+{
+"word": "his",
+"start": 50.852,
+"end": 51.012
+},
+{
+"word": "car",
+"start": 51.012,
+"end": 51.422
+},
+{
+"word": "on",
+"start": 51.422,
+"end": 51.532
+},
+{
+"word": "the",
+"start": 51.532,
+"end": 51.612
+},
+{
+"word": "deck,",
+"start": 51.612,
+"end": 52.072
+},
+{
+"word": "and",
+"start": 52.352,
+"end": 52.492
+},
+{
+"word": "crawled",
+"start": 52.492,
+"end": 52.842
+},
+{
+"word": "to",
+"start": 52.842,
+"end": 52.932
+},
+{
+"word": "safety.",
+"start": 52.932,
+"end": 53.552,
+"eos": true
+},
+{
+"word": "Left",
+"start": 53.907,
+"end": 54.247
+},
+{
+"word": "behind",
+"start": 54.247,
+"end": 54.667
+},
+{
+"word": "in",
+"start": 54.667,
+"end": 54.757
+},
+{
+"word": "the",
+"start": 54.757,
+"end": 54.817
+},
+{
+"word": "car",
+"start": 54.817,
+"end": 55.317
+},
+{
+"word": "was",
+"start": 55.387,
+"end": 55.547
+},
+{
+"word": "his",
+"start": 55.547,
+"end": 55.687
+},
+{
+"word": "daughter's",
+"start": 55.687,
+"end": 56.147
+},
+{
+"word": "dog.",
+"start": 56.147,
+"end": 56.637,
+"eos": true
+},
+{
+"word": "A",
+"start": 56.992,
+"end": 57.052
+},
+{
+"word": "cocker",
+"start": 57.052,
+"end": 57.442
+},
+{
+"word": "spaniel",
+"start": 57.442,
+"end": 57.912
+},
+{
+"word": "named",
+"start": 57.912,
+"end": 58.142
+},
+{
+"word": "Tubby.",
+"start": 58.142,
+"end": 58.632,
+"eos": true
+},
+{
+"word": "That",
+"start": 58.986,
+"end": 59.166
+},
+{
+"word": "morning,",
+"start": 59.166,
+"end": 59.636
+},
+{
+"word": "the",
+"start": 59.636,
+"end": 59.826
+},
+{
+"word": "centre",
+"start": 59.826,
+"end": 60.196
+},
+{
+"word": "span",
+"start": 60.196,
+"end": 60.666
+},
+{
+"word": "broke",
+"start": 60.666,
+"end": 60.966
+},
+{
+"word": "away",
+"start": 60.966,
+"end": 61.426
+},
+{
+"word": "and",
+"start": 61.426,
+"end": 61.596
+},
+{
+"word": "dropped",
+"start": 61.596,
+"end": 62.016
+},
+{
+"word": "into",
+"start": 62.016,
+"end": 62.186
+},
+{
+"word": "the",
+"start": 62.186,
+"end": 62.266
+},
+{
+"word": "water.",
+"start": 62.266,
+"end": 62.796,
+"eos": true
+},
+{
+"word": "Tubby",
+"start": 63.147,
+"end": 63.467
+},
+{
+"word": "was",
+"start": 63.467,
+"end": 63.637
+},
+{
+"word": "the",
+"start": 63.637,
+"end": 63.767
+},
+{
+"word": "only",
+"start": 63.767,
+"end": 64.097
+},
+{
+"word": "life",
+"start": 64.097,
+"end": 64.427
+},
+{
+"word": "lost.",
+"start": 64.427,
+"end": 64.947,
+"eos": true
+},
+{
+"word": "Two",
+"start": 65.3,
+"end": 65.59
+},
+{
+"word": "owners",
+"start": 65.59,
+"end": 66.1
+},
+{
+"word": "of",
+"start": 66.1,
+"end": 66.2
+},
+{
+"word": "a",
+"start": 66.2,
+"end": 66.23
+},
+{
+"word": "local",
+"start": 66.23,
+"end": 66.67
+},
+{
+"word": "camera",
+"start": 66.67,
+"end": 67.09
+},
+{
+"word": "shop",
+"start": 67.09,
+"end": 67.51
+},
+{
+"word": "caught",
+"start": 67.51,
+"end": 67.8
+},
+{
+"word": "it",
+"start": 67.8,
+"end": 67.91
+},
+{
+"word": "on",
+"start": 67.91,
+"end": 68.06
+},
+{
+"word": "film,",
+"start": 68.06,
+"end": 68.59
+},
+{
+"word": "which",
+"start": 68.89,
+"end": 69.08
+},
+{
+"word": "is",
+"start": 69.08,
+"end": 69.23
+},
+{
+"word": "why",
+"start": 69.23,
+"end": 69.53
+},
+{
+"word": "you",
+"start": 69.53,
+"end": 69.75
+},
+{
+"word": "have",
+"start": 69.75,
+"end": 69.87
+},
+{
+"word": "probably",
+"start": 69.87,
+"end": 70.41
+},
+{
+"word": "seen",
+"start": 70.41,
+"end": 70.77
+},
+{
+"word": "it.",
+"start": 70.77,
+"end": 71.0,
+"eos": true
+},
+{
+"word": "For",
+"start": 71.354,
+"end": 71.484
+},
+{
+"word": "decades,",
+"start": 71.484,
+"end": 72.124
+},
+{
+"word": "textbooks",
+"start": 72.124,
+"end": 72.664
+},
+{
+"word": "blamed",
+"start": 72.664,
+"end": 73.124
+},
+{
+"word": "resonance,",
+"start": 73.124,
+"end": 73.774
+},
+{
+"word": "like",
+"start": 74.034,
+"end": 74.204
+},
+{
+"word": "a",
+"start": 74.204,
+"end": 74.254
+},
+{
+"word": "singer",
+"start": 74.254,
+"end": 74.674
+},
+{
+"word": "shattering",
+"start": 74.674,
+"end": 75.204
+},
+{
+"word": "a",
+"start": 75.204,
+"end": 75.244
+},
+{
+"word": "glass.",
+"start": 75.244,
+"end": 75.854,
+"eos": true
+},
+{
+"word": "That",
+"start": 76.201,
+"end": 76.361
+},
+{
+"word": "explanation",
+"start": 76.361,
+"end": 77.091
+},
+{
+"word": "is",
+"start": 77.091,
+"end": 77.231
+},
+{
+"word": "wrong.",
+"start": 77.231,
+"end": 77.691,
+"eos": true
+},
+{
+"word": "The",
+"start": 78.038,
+"end": 78.108
+},
+{
+"word": "real",
+"start": 78.108,
+"end": 78.418
+},
+{
+"word": "cause",
+"start": 78.418,
+"end": 78.858
+},
+{
+"word": "is",
+"start": 78.858,
+"end": 78.978
+},
+{
+"word": "called",
+"start": 78.978,
+"end": 79.288
+},
+{
+"word": "aeroelastic",
+"start": 79.288,
+"end": 80.118
+},
+{
+"word": "flutter.",
+"start": 80.118,
+"end": 80.628,
+"eos": true
+},
+{
+"word": "The",
+"start": 80.974,
+"end": 81.054
+},
+{
+"word": "wind",
+"start": 81.054,
+"end": 81.624
+},
+{
+"word": "and",
+"start": 81.624,
+"end": 81.734
+},
+{
+"word": "the",
+"start": 81.734,
+"end": 81.804
+},
+{
+"word": "twisting",
+"start": 81.804,
+"end": 82.384
+},
+{
+"word": "deck",
+"start": 82.384,
+"end": 82.674
+},
+{
+"word": "fed",
+"start": 82.674,
+"end": 82.974
+},
+{
+"word": "each",
+"start": 82.974,
+"end": 83.194
+},
+{
+"word": "other,",
+"start": 83.194,
+"end": 83.494
+},
+{
+"word": "every",
+"start": 83.804,
+"end": 84.094
+},
+{
+"word": "twist",
+"start": 84.094,
+"end": 84.564
+},
+{
+"word": "catching",
+"start": 84.564,
+"end": 85.044
+},
+{
+"word": "more",
+"start": 85.044,
+"end": 85.284
+},
+{
+"word": "wind,",
+"start": 85.284,
+"end": 85.834
+},
+{
+"word": "until",
+"start": 85.984,
+"end": 86.194
+},
+{
+"word": "the",
+"start": 86.194,
+"end": 86.264
+},
+{
+"word": "steel",
+"start": 86.264,
+"end": 86.704
+},
+{
+"word": "gave",
+"start": 86.704,
+"end": 86.984
+},
+{
+"word": "up.",
+"start": 86.984,
+"end": 87.304,
+"eos": true
+},
+{
+"word": "A",
+"start": 87.656,
+"end": 87.716
+},
+{
+"word": "new",
+"start": 87.716,
+"end": 87.906
+},
+{
+"word": "bridge",
+"start": 87.906,
+"end": 88.276
+},
+{
+"word": "opened",
+"start": 88.276,
+"end": 88.666
+},
+{
+"word": "ten",
+"start": 88.666,
+"end": 88.966
+},
+{
+"word": "years",
+"start": 88.966,
+"end": 89.236
+},
+{
+"word": "later.",
+"start": 89.236,
+"end": 89.666,
+"eos": true
+},
+{
+"word": "The",
+"start": 90.018,
+"end": 90.138
+},
+{
+"word": "old",
+"start": 90.138,
+"end": 90.358
+},
+{
+"word": "one",
+"start": 90.358,
+"end": 90.498
+},
+{
+"word": "still",
+"start": 90.498,
+"end": 90.888
+},
+{
+"word": "lies",
+"start": 90.888,
+"end": 91.348
+},
+{
+"word": "on",
+"start": 91.348,
+"end": 91.468
+},
+{
+"word": "the",
+"start": 91.468,
+"end": 91.538
+},
+{
+"word": "bottom.",
+"start": 91.538,
+"end": 92.028,
+"eos": true
+},
+{
+"word": "Today,",
+"start": 92.38,
+"end": 92.78
+},
+{
+"word": "it",
+"start": 92.78,
+"end": 92.9
+},
+{
+"word": "is",
+"start": 92.9,
+"end": 93.02
+},
+{
+"word": "a",
+"start": 93.02,
+"end": 93.05
+},
+{
+"word": "reef.",
+"start": 93.05,
+"end": 93.57,
+"eos": true
+}
+]

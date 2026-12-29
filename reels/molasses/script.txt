@@ -1,0 +1,29 @@
+# title: The Great Molasses Flood
+# mood: tension
+# source: https://en.wikipedia.org/wiki/Great_Molasses_Flood
+@hook sfx=rumble
+In {1919|nineteen nineteen}, a wave of molasses {25|twenty five} feet high tore through Boston, at {35|thirty five} miles an hour.
+@hook2 sfx=pop
+Yes. Molasses.
+@tank
+On Commercial Street, in the North End, stood a steel tank {50|fifty} feet tall. It held more than two million gallons of syrup, waiting to be turned into alcohol.
+@leak sfx=bubble
+It had leaked since the day it was first filled, back in {1915|nineteen fifteen}.
+@warm
+Then came January the fifteenth. After days of bitter cold, the temperature jumped above {40|forty} degrees.
+@burst sfx=crash,boom+0.3
+Around half past noon, the tank split open. Witnesses heard a roar, and a sound like a machine gun, as the rivets shot out.
+@wave sfx=rumble,crash+2
+About thirteen thousand tons of molasses rushed out in a brown wall. It crushed buildings, buckled the girders of the elevated railway, and hurled a truck into the harbor.
+@stuck sfx=bubble
+Then it got worse. As the molasses cooled, it thickened. A newspaper wrote that horses died like flies on sticky fly paper.
+@toll
+Twenty one people were killed. About a hundred and fifty were injured.
+@clean sfx=splash
+Rescuers searched for four days. The cleanup took weeks, and the harbor stayed brown until summer.
+@why
+So why did it fail? A later analysis found the steel was only half as thick as it should have been. The tank had never been properly tested.
+@court sfx=ding
+After three years of hearings, the company was found responsible. It paid {$628,000|six hundred and twenty eight thousand dollars} in damages.
+@smell sfx=wind
+And for decades afterwards, people said that on a hot summer day, the North End still smelled sweet.

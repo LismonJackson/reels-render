@@ -1,0 +1,95 @@
+{
+"duration": 99.142,
+"title": "Your phone needs Einstein to find you",
+"mood": "wonder",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"beep",
+0.0
+]
+]
+},
+{
+"name": "how",
+"t": 7.134
+},
+{
+"name": "phone",
+"t": 17.506
+},
+{
+"name": "light",
+"t": 23.481,
+"sfx": [
+[
+"zap",
+0.0
+]
+]
+},
+{
+"name": "fast",
+"t": 31.83,
+"sfx": [
+[
+"whoosh",
+0.0
+]
+]
+},
+{
+"name": "high",
+"t": 43.477
+},
+{
+"name": "net",
+"t": 55.539,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "tiny",
+"t": 61.902
+},
+{
+"name": "drift",
+"t": 63.507,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "fix",
+"t": 72.954,
+"sfx": [
+[
+"tick",
+0.0
+]
+]
+},
+{
+"name": "orbit",
+"t": 79.627
+},
+{
+"name": "proof",
+"t": 84.465
+},
+{
+"name": "end",
+"t": 90.518
+}
+]
+}

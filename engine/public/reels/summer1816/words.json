@@ -1,0 +1,1263 @@
+[
+{
+"word": "In",
+"start": 0.35,
+"end": 0.47
+},
+{
+"word": "1816,",
+"start": 0.47,
+"end": 1.51
+},
+{
+"word": "summer",
+"start": 1.6,
+"end": 1.97
+},
+{
+"word": "never",
+"start": 1.97,
+"end": 2.24
+},
+{
+"word": "came.",
+"start": 2.24,
+"end": 2.69,
+"eos": true
+},
+{
+"word": "In",
+"start": 3.036,
+"end": 3.146
+},
+{
+"word": "New",
+"start": 3.146,
+"end": 3.296
+},
+{
+"word": "York",
+"start": 3.296,
+"end": 3.556
+},
+{
+"word": "State,",
+"start": 3.556,
+"end": 3.946
+},
+{
+"word": "it",
+"start": 3.946,
+"end": 4.096
+},
+{
+"word": "snowed",
+"start": 4.096,
+"end": 4.506
+},
+{
+"word": "in",
+"start": 4.506,
+"end": 4.636
+},
+{
+"word": "June.",
+"start": 4.636,
+"end": 5.126,
+"eos": true
+},
+{
+"word": "The",
+"start": 5.477,
+"end": 5.537
+},
+{
+"word": "cause",
+"start": 5.537,
+"end": 6.087
+},
+{
+"word": "was",
+"start": 6.087,
+"end": 6.307
+},
+{
+"word": "on",
+"start": 6.307,
+"end": 6.427
+},
+{
+"word": "the",
+"start": 6.427,
+"end": 6.577
+},
+{
+"word": "other",
+"start": 6.577,
+"end": 6.817
+},
+{
+"word": "side",
+"start": 6.817,
+"end": 7.117
+},
+{
+"word": "of",
+"start": 7.117,
+"end": 7.187
+},
+{
+"word": "the",
+"start": 7.187,
+"end": 7.257
+},
+{
+"word": "planet.",
+"start": 7.257,
+"end": 7.797,
+"eos": true
+},
+{
+"word": "A",
+"start": 8.144,
+"end": 8.204
+},
+{
+"word": "year",
+"start": 8.204,
+"end": 8.414
+},
+{
+"word": "earlier,",
+"start": 8.414,
+"end": 8.914
+},
+{
+"word": "Mount",
+"start": 8.914,
+"end": 9.234
+},
+{
+"word": "Tambora,",
+"start": 9.234,
+"end": 9.864
+},
+{
+"word": "in",
+"start": 10.084,
+"end": 10.214
+},
+{
+"word": "what",
+"start": 10.214,
+"end": 10.364
+},
+{
+"word": "is",
+"start": 10.364,
+"end": 10.514
+},
+{
+"word": "now",
+"start": 10.514,
+"end": 10.814
+},
+{
+"word": "Indonesia,",
+"start": 10.814,
+"end": 11.724
+},
+{
+"word": "had",
+"start": 11.784,
+"end": 11.904
+},
+{
+"word": "exploded.",
+"start": 11.904,
+"end": 12.654,
+"eos": true
+},
+{
+"word": "It",
+"start": 13.007,
+"end": 13.097
+},
+{
+"word": "was",
+"start": 13.097,
+"end": 13.237
+},
+{
+"word": "the",
+"start": 13.237,
+"end": 13.297
+},
+{
+"word": "most",
+"start": 13.297,
+"end": 13.557
+},
+{
+"word": "powerful",
+"start": 13.557,
+"end": 14.157
+},
+{
+"word": "eruption",
+"start": 14.157,
+"end": 14.667
+},
+{
+"word": "in",
+"start": 14.667,
+"end": 14.827
+},
+{
+"word": "recorded",
+"start": 14.827,
+"end": 15.307
+},
+{
+"word": "history.",
+"start": 15.307,
+"end": 15.867,
+"eos": true
+},
+{
+"word": "A",
+"start": 16.216,
+"end": 16.276
+},
+{
+"word": "seven",
+"start": 16.276,
+"end": 16.706
+},
+{
+"word": "on",
+"start": 16.706,
+"end": 16.826
+},
+{
+"word": "the",
+"start": 16.826,
+"end": 16.896
+},
+{
+"word": "volcanic",
+"start": 16.896,
+"end": 17.496
+},
+{
+"word": "scale.",
+"start": 17.496,
+"end": 18.006,
+"eos": true
+},
+{
+"word": "Ash",
+"start": 18.359,
+"end": 18.679
+},
+{
+"word": "and",
+"start": 18.679,
+"end": 18.809
+},
+{
+"word": "gas",
+"start": 18.809,
+"end": 19.159
+},
+{
+"word": "spread",
+"start": 19.159,
+"end": 19.519
+},
+{
+"word": "through",
+"start": 19.519,
+"end": 19.719
+},
+{
+"word": "the",
+"start": 19.719,
+"end": 19.859
+},
+{
+"word": "upper",
+"start": 19.859,
+"end": 20.119
+},
+{
+"word": "atmosphere,",
+"start": 20.119,
+"end": 20.849
+},
+{
+"word": "and",
+"start": 20.849,
+"end": 21.079
+},
+{
+"word": "dimmed",
+"start": 21.079,
+"end": 21.349
+},
+{
+"word": "the",
+"start": 21.349,
+"end": 21.429
+},
+{
+"word": "Sun.",
+"start": 21.429,
+"end": 21.869,
+"eos": true
+},
+{
+"word": "The",
+"start": 22.22,
+"end": 22.28
+},
+{
+"word": "world",
+"start": 22.28,
+"end": 22.6
+},
+{
+"word": "cooled",
+"start": 22.6,
+"end": 23.01
+},
+{
+"word": "by",
+"start": 23.01,
+"end": 23.19
+},
+{
+"word": "less",
+"start": 23.19,
+"end": 23.5
+},
+{
+"word": "than",
+"start": 23.5,
+"end": 23.67
+},
+{
+"word": "one",
+"start": 23.67,
+"end": 23.95
+},
+{
+"word": "degree.",
+"start": 23.95,
+"end": 24.45,
+"eos": true
+},
+{
+"word": "That",
+"start": 24.797,
+"end": 24.987
+},
+{
+"word": "was",
+"start": 24.987,
+"end": 25.207
+},
+{
+"word": "enough.",
+"start": 25.207,
+"end": 25.707,
+"eos": true
+},
+{
+"word": "In",
+"start": 26.062,
+"end": 26.182
+},
+{
+"word": "New",
+"start": 26.182,
+"end": 26.382
+},
+{
+"word": "England,",
+"start": 26.382,
+"end": 26.782
+},
+{
+"word": "frost",
+"start": 26.782,
+"end": 27.232
+},
+{
+"word": "killed",
+"start": 27.232,
+"end": 27.532
+},
+{
+"word": "crops",
+"start": 27.532,
+"end": 27.962
+},
+{
+"word": "in",
+"start": 27.962,
+"end": 28.092
+},
+{
+"word": "May.",
+"start": 28.092,
+"end": 28.482,
+"eos": true
+},
+{
+"word": "On",
+"start": 28.837,
+"end": 28.947
+},
+{
+"word": "the",
+"start": 28.947,
+"end": 29.017
+},
+{
+"word": "sixth",
+"start": 29.017,
+"end": 29.377
+},
+{
+"word": "of",
+"start": 29.377,
+"end": 29.447
+},
+{
+"word": "June,",
+"start": 29.447,
+"end": 29.887
+},
+{
+"word": "snow",
+"start": 29.887,
+"end": 30.247
+},
+{
+"word": "fell",
+"start": 30.247,
+"end": 30.527
+},
+{
+"word": "in",
+"start": 30.527,
+"end": 30.597
+},
+{
+"word": "Albany,",
+"start": 30.597,
+"end": 31.187
+},
+{
+"word": "and",
+"start": 31.187,
+"end": 31.357
+},
+{
+"word": "in",
+"start": 31.357,
+"end": 31.467
+},
+{
+"word": "Maine.",
+"start": 31.467,
+"end": 31.947,
+"eos": true
+},
+{
+"word": "The",
+"start": 32.302,
+"end": 32.372
+},
+{
+"word": "corn",
+"start": 32.372,
+"end": 32.772
+},
+{
+"word": "barely",
+"start": 32.772,
+"end": 33.122
+},
+{
+"word": "ripened.",
+"start": 33.122,
+"end": 33.742,
+"eos": true
+},
+{
+"word": "Food",
+"start": 34.092,
+"end": 34.392
+},
+{
+"word": "prices",
+"start": 34.392,
+"end": 34.872
+},
+{
+"word": "soared,",
+"start": 34.872,
+"end": 35.362
+},
+{
+"word": "and",
+"start": 35.562,
+"end": 35.762
+},
+{
+"word": "thousands",
+"start": 35.762,
+"end": 36.322
+},
+{
+"word": "of",
+"start": 36.322,
+"end": 36.402
+},
+{
+"word": "families",
+"start": 36.402,
+"end": 36.972
+},
+{
+"word": "gave",
+"start": 36.972,
+"end": 37.232
+},
+{
+"word": "up",
+"start": 37.232,
+"end": 37.452
+},
+{
+"word": "and",
+"start": 37.452,
+"end": 37.572
+},
+{
+"word": "moved",
+"start": 37.572,
+"end": 37.882
+},
+{
+"word": "west.",
+"start": 37.882,
+"end": 38.452,
+"eos": true
+},
+{
+"word": "Europe",
+"start": 38.8,
+"end": 39.18
+},
+{
+"word": "had",
+"start": 39.18,
+"end": 39.39
+},
+{
+"word": "its",
+"start": 39.39,
+"end": 39.53
+},
+{
+"word": "coldest",
+"start": 39.53,
+"end": 40.08
+},
+{
+"word": "summer",
+"start": 40.08,
+"end": 40.53
+},
+{
+"word": "in",
+"start": 40.53,
+"end": 40.64
+},
+{
+"word": "more",
+"start": 40.64,
+"end": 40.85
+},
+{
+"word": "than",
+"start": 40.85,
+"end": 41.03
+},
+{
+"word": "two",
+"start": 41.03,
+"end": 41.28
+},
+{
+"word": "hundred",
+"start": 41.28,
+"end": 41.65
+},
+{
+"word": "years.",
+"start": 41.65,
+"end": 42.17,
+"eos": true
+},
+{
+"word": "Harvests",
+"start": 42.522,
+"end": 43.022
+},
+{
+"word": "failed.",
+"start": 43.022,
+"end": 43.572,
+"eos": true
+},
+{
+"word": "There",
+"start": 43.928,
+"end": 44.038
+},
+{
+"word": "were",
+"start": 44.038,
+"end": 44.158
+},
+{
+"word": "food",
+"start": 44.158,
+"end": 44.518
+},
+{
+"word": "riots",
+"start": 44.518,
+"end": 44.968
+},
+{
+"word": "in",
+"start": 44.968,
+"end": 45.098
+},
+{
+"word": "Britain",
+"start": 45.098,
+"end": 45.568
+},
+{
+"word": "and",
+"start": 45.568,
+"end": 45.798
+},
+{
+"word": "in",
+"start": 45.798,
+"end": 45.908
+},
+{
+"word": "France.",
+"start": 45.908,
+"end": 46.568,
+"eos": true
+},
+{
+"word": "And",
+"start": 46.919,
+"end": 47.059
+},
+{
+"word": "in",
+"start": 47.059,
+"end": 47.159
+},
+{
+"word": "a",
+"start": 47.159,
+"end": 47.219
+},
+{
+"word": "villa",
+"start": 47.219,
+"end": 47.619
+},
+{
+"word": "beside",
+"start": 47.619,
+"end": 48.089
+},
+{
+"word": "Lake",
+"start": 48.089,
+"end": 48.359
+},
+{
+"word": "Geneva,",
+"start": 48.359,
+"end": 49.019
+},
+{
+"word": "a",
+"start": 49.329,
+"end": 49.399
+},
+{
+"word": "group",
+"start": 49.399,
+"end": 49.729
+},
+{
+"word": "of",
+"start": 49.729,
+"end": 49.799
+},
+{
+"word": "friends",
+"start": 49.799,
+"end": 50.249
+},
+{
+"word": "on",
+"start": 50.249,
+"end": 50.369
+},
+{
+"word": "holiday",
+"start": 50.369,
+"end": 50.969
+},
+{
+"word": "were",
+"start": 50.969,
+"end": 51.119
+},
+{
+"word": "trapped",
+"start": 51.119,
+"end": 51.569
+},
+{
+"word": "indoors",
+"start": 51.569,
+"end": 52.179
+},
+{
+"word": "by",
+"start": 52.179,
+"end": 52.399
+},
+{
+"word": "endless",
+"start": 52.499,
+"end": 52.879
+},
+{
+"word": "rain.",
+"start": 52.879,
+"end": 53.409,
+"eos": true
+},
+{
+"word": "To",
+"start": 53.76,
+"end": 53.85
+},
+{
+"word": "pass",
+"start": 53.85,
+"end": 54.19
+},
+{
+"word": "the",
+"start": 54.19,
+"end": 54.28
+},
+{
+"word": "time,",
+"start": 54.28,
+"end": 54.77
+},
+{
+"word": "Lord",
+"start": 54.83,
+"end": 55.11
+},
+{
+"word": "Byron",
+"start": 55.11,
+"end": 55.64
+},
+{
+"word": "proposed",
+"start": 55.64,
+"end": 56.16
+},
+{
+"word": "a",
+"start": 56.16,
+"end": 56.19
+},
+{
+"word": "contest.",
+"start": 56.19,
+"end": 57.03,
+"eos": true
+},
+{
+"word": "Everyone",
+"start": 57.381,
+"end": 57.841
+},
+{
+"word": "would",
+"start": 57.841,
+"end": 57.981
+},
+{
+"word": "write",
+"start": 57.981,
+"end": 58.151
+},
+{
+"word": "a",
+"start": 58.151,
+"end": 58.201
+},
+{
+"word": "ghost",
+"start": 58.201,
+"end": 58.521
+},
+{
+"word": "story.",
+"start": 58.521,
+"end": 59.061,
+"eos": true
+},
+{
+"word": "An",
+"start": 59.411,
+"end": 59.531
+},
+{
+"word": "eighteen",
+"start": 59.531,
+"end": 60.061
+},
+{
+"word": "year",
+"start": 60.061,
+"end": 60.321
+},
+{
+"word": "old",
+"start": 60.321,
+"end": 60.581
+},
+{
+"word": "named",
+"start": 60.581,
+"end": 60.931
+},
+{
+"word": "Mary",
+"start": 60.931,
+"end": 61.251
+},
+{
+"word": "Shelley",
+"start": 61.251,
+"end": 61.701
+},
+{
+"word": "came",
+"start": 61.701,
+"end": 62.041
+},
+{
+"word": "up",
+"start": 62.041,
+"end": 62.201
+},
+{
+"word": "with",
+"start": 62.201,
+"end": 62.321
+},
+{
+"word": "a",
+"start": 62.321,
+"end": 62.361
+},
+{
+"word": "scientist",
+"start": 62.361,
+"end": 63.241
+},
+{
+"word": "who",
+"start": 63.441,
+"end": 63.571
+},
+{
+"word": "builds",
+"start": 63.571,
+"end": 64.001
+},
+{
+"word": "a",
+"start": 64.001,
+"end": 64.041
+},
+{
+"word": "living",
+"start": 64.041,
+"end": 64.441
+},
+{
+"word": "creature.",
+"start": 64.441,
+"end": 65.021,
+"eos": true
+},
+{
+"word": "She",
+"start": 65.373,
+"end": 65.543
+},
+{
+"word": "called",
+"start": 65.543,
+"end": 65.853
+},
+{
+"word": "it",
+"start": 65.853,
+"end": 65.923
+},
+{
+"word": "Frankenstein.",
+"start": 65.923,
+"end": 66.843,
+"eos": true
+},
+{
+"word": "Another",
+"start": 67.194,
+"end": 67.504
+},
+{
+"word": "guest",
+"start": 67.504,
+"end": 67.864
+},
+{
+"word": "wrote",
+"start": 67.864,
+"end": 68.074
+},
+{
+"word": "a",
+"start": 68.074,
+"end": 68.124
+},
+{
+"word": "tale",
+"start": 68.124,
+"end": 68.574
+},
+{
+"word": "called",
+"start": 68.574,
+"end": 68.784
+},
+{
+"word": "The",
+"start": 68.784,
+"end": 68.844
+},
+{
+"word": "Vampyre,",
+"start": 68.844,
+"end": 69.584
+},
+{
+"word": "an",
+"start": 69.894,
+"end": 70.004
+},
+{
+"word": "ancestor",
+"start": 70.004,
+"end": 70.754
+},
+{
+"word": "of",
+"start": 70.754,
+"end": 70.864
+},
+{
+"word": "Dracula.",
+"start": 70.864,
+"end": 71.584,
+"eos": true
+},
+{
+"word": "And",
+"start": 71.933,
+"end": 72.063
+},
+{
+"word": "in",
+"start": 72.063,
+"end": 72.223
+},
+{
+"word": "Germany,",
+"start": 72.223,
+"end": 72.833
+},
+{
+"word": "with",
+"start": 72.933,
+"end": 73.153
+},
+{
+"word": "oats",
+"start": 73.153,
+"end": 73.483
+},
+{
+"word": "too",
+"start": 73.483,
+"end": 73.753
+},
+{
+"word": "scarce",
+"start": 73.753,
+"end": 74.213
+},
+{
+"word": "to",
+"start": 74.213,
+"end": 74.313
+},
+{
+"word": "feed",
+"start": 74.313,
+"end": 74.633
+},
+{
+"word": "the",
+"start": 74.633,
+"end": 74.703
+},
+{
+"word": "horses,",
+"start": 74.703,
+"end": 75.363
+},
+{
+"word": "an",
+"start": 75.553,
+"end": 75.673
+},
+{
+"word": "inventor",
+"start": 75.673,
+"end": 76.213
+},
+{
+"word": "named",
+"start": 76.213,
+"end": 76.543
+},
+{
+"word": "Karl",
+"start": 76.543,
+"end": 76.963
+},
+{
+"word": "Drais",
+"start": 76.963,
+"end": 77.573
+},
+{
+"word": "may",
+"start": 77.573,
+"end": 77.783
+},
+{
+"word": "have",
+"start": 77.783,
+"end": 77.883
+},
+{
+"word": "been",
+"start": 77.883,
+"end": 78.063
+},
+{
+"word": "inspired",
+"start": 78.063,
+"end": 78.793
+},
+{
+"word": "to",
+"start": 78.793,
+"end": 78.883
+},
+{
+"word": "build",
+"start": 78.883,
+"end": 79.213
+},
+{
+"word": "a",
+"start": 79.213,
+"end": 79.253
+},
+{
+"word": "machine",
+"start": 79.253,
+"end": 79.833
+},
+{
+"word": "you",
+"start": 79.833,
+"end": 79.963
+},
+{
+"word": "could",
+"start": 79.963,
+"end": 80.143
+},
+{
+"word": "ride",
+"start": 80.143,
+"end": 80.633
+},
+{
+"word": "without",
+"start": 80.633,
+"end": 81.043
+},
+{
+"word": "one.",
+"start": 81.043,
+"end": 81.343,
+"eos": true
+},
+{
+"word": "An",
+"start": 81.693,
+"end": 81.823
+},
+{
+"word": "early",
+"start": 81.823,
+"end": 82.213
+},
+{
+"word": "ancestor",
+"start": 82.213,
+"end": 82.823
+},
+{
+"word": "of",
+"start": 82.823,
+"end": 82.913
+},
+{
+"word": "the",
+"start": 82.913,
+"end": 82.993
+},
+{
+"word": "bicycle.",
+"start": 82.993,
+"end": 83.633,
+"eos": true
+},
+{
+"word": "One",
+"start": 83.98,
+"end": 84.24
+},
+{
+"word": "volcano.",
+"start": 84.24,
+"end": 84.99,
+"eos": true
+},
+{
+"word": "A",
+"start": 85.343,
+"end": 85.383
+},
+{
+"word": "lost",
+"start": 85.383,
+"end": 85.823
+},
+{
+"word": "summer,",
+"start": 85.823,
+"end": 86.253
+},
+{
+"word": "a",
+"start": 86.313,
+"end": 86.373
+},
+{
+"word": "monster,",
+"start": 86.373,
+"end": 87.023
+},
+{
+"word": "a",
+"start": 87.143,
+"end": 87.233
+},
+{
+"word": "vampire,",
+"start": 87.233,
+"end": 87.923
+},
+{
+"word": "and",
+"start": 87.923,
+"end": 88.053
+},
+{
+"word": "just",
+"start": 88.053,
+"end": 88.243
+},
+{
+"word": "possibly,",
+"start": 88.243,
+"end": 88.883
+},
+{
+"word": "the",
+"start": 88.883,
+"end": 88.963
+},
+{
+"word": "bike.",
+"start": 88.963,
+"end": 89.423,
+"eos": true
+}
+]

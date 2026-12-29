@@ -1,0 +1,137 @@
+name: sheets
+
+# Quick look before a full render, on GitHub's machines:
+#   one contact sheet per reel (a still after every cut)  -> branch "sheets", <id>.jpg
+#   a 16-second test render at final quality of two reels -> branch "sheets", probe/
+# Started by hand (Actions tab, "Run workflow") or by a push that changes .github/run/sheets.json
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "reel ids separated by spaces (empty = all)"
+        default: ""
+      probe:
+        description: "reels for the 16-second test render (empty = none)"
+        default: ""
+      fps:
+        description: "frames per second of the test render"
+        default: "60"
+  push:
+    branches: [main]
+    paths: [".github/run/sheets.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sheets
+  cancel-in-progress: true
+
+env:
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      chunks: ${{ steps.p.outputs.chunks }}
+      probe: ${{ steps.p.outputs.probe }}
+      fps: ${{ steps.p.outputs.fps }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          IN_IDS: ${{ inputs.ids }}
+          IN_PROBE: ${{ inputs.probe }}
+          IN_FPS: ${{ inputs.fps }}
+        run: |
+          python3 - <<'PY'
+          import glob, json, os
+          push = os.environ.get("GITHUB_EVENT_NAME") == "push"
+          req = json.load(open(".github/run/sheets.json")) if push else {}
+          ids = (req.get("ids", "") if push else os.environ.get("IN_IDS", "")).split()
+          probe = req.get("probe", "") if push else os.environ.get("IN_PROBE", "")
+          fps = str(req.get("fps", "60") if push else os.environ.get("IN_FPS") or "60")
+          if not ids:
+              ids = sorted(os.path.basename(p)[:-3] for p in glob.glob("engine/src/reel/reels/*.ts") if not os.path.basename(p).startswith("_"))
+          per = 5
+          chunks = [{"n": i // per + 1, "ids": " ".join(ids[i:i + per])} for i in range(0, len(ids), per)]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"chunks={json.dumps(chunks)}\nprobe={probe}\nfps={fps}\n")
+          print(len(ids), "reels in", len(chunks), "jobs | probe:", probe or "none", "|", fps, "fps")
+          PY
+      - name: Start the sheets branch afresh
+        run: |
+          mkdir -p /tmp/start && cd /tmp/start && git init -q -b sheets
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          printf 'Contact sheets and test renders.\nrun %s, commit %s, started %s\n' "$GITHUB_RUN_NUMBER" "$GITHUB_SHA" "$(date -u +%FT%TZ)" > RUN.txt
+          git add -A && git commit -q -m "Start run $GITHUB_RUN_NUMBER"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" sheets
+
+  sheets:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJson(needs.plan.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: ffmpeg
+        run: sudo apt-get update -y >/dev/null && sudo apt-get install -y ffmpeg >/dev/null
+      - name: Contact sheets
+        env:
+          IDS: ${{ matrix.chunk.ids }}
+        run: bash tools/cloud_render.sh sheets $IDS
+      - name: Publish
+        if: always()
+        env:
+          N: ${{ matrix.chunk.n }}
+        run: |
+          mkdir -p /tmp/res/log
+          cp out/sheets/*.jpg /tmp/res/ 2>/dev/null || true
+          for f in logs/sheet_*.log; do [ -f "$f" ] && tail -c 3000 "$f" > "/tmp/res/log/$(basename "$f" .log).txt"; done
+          cp logs/_smoke.log "/tmp/res/log/smoke_$N.txt" 2>/dev/null || true
+          bash tools/ci_publish.sh sheets /tmp/res "Sheets, job $N of run $GITHUB_RUN_NUMBER"
+
+  probe:
+    needs: plan
+    if: needs.plan.outputs.probe != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PROBE: ${{ needs.plan.outputs.probe }}
+      FPS: ${{ needs.plan.outputs.fps }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: ffmpeg
+        run: sudo apt-get update -y >/dev/null && sudo apt-get install -y ffmpeg >/dev/null
+      - name: Set up and test still
+        run: bash tools/cloud_render.sh setup $PROBE
+      - name: 16 seconds at final quality
+        run: |
+          mkdir -p out/probe logs
+          n=$(echo $PROBE | wc -w); w=$(( $(nproc) / n )); [ "$w" -lt 1 ] && w=1
+          t0=$(date +%s)
+          for id in $PROBE; do
+            ( REEL_NO_BUILD=1 node tools/reel_render.mjs "$id" --q high --fps "$FPS" --workers "$w" --from 0 --to 16 > "logs/probe_$id.log" 2>&1 \
+              && python3 -X utf8 tools/reel_assemble.py "$id" --out "out/probe/$id.mp4" >> "logs/probe_$id.log" 2>&1 \
+              || echo "FAILED $id" >> "logs/probe_$id.log" ) &
+          done
+          wait
+          echo "probe of $PROBE: $(( $(date +%s) - t0 )) s wall, $(nproc) cores, $w worker(s) each, $FPS fps, $(grep -m1 'model name' /proc/cpuinfo | cut -d: -f2)" | tee out/probe/timing.txt
+          for id in $PROBE; do tail -4 "logs/probe_$id.log"; done
+      - name: Publish
+        if: always()
+        run: |
+          mkdir -p /tmp/res/probe
+          cp out/probe/* /tmp/res/probe/ 2>/dev/null || true
+          for f in logs/probe_*.log logs/_smoke.log; do [ -f "$f" ] && tail -c 4000 "$f" > "/tmp/res/probe/$(basename "$f" .log).txt"; done
+          bash tools/ci_publish.sh sheets /tmp/res "Test render, run $GITHUB_RUN_NUMBER"

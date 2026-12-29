@@ -1,0 +1,213 @@
+{
+"duration": 90.226,
+"title": "The night Tesla blacked out a town",
+"mood": "tension",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"zap",
+0.0
+],
+[
+"thunder",
+0.3
+]
+]
+},
+{
+"name": "hook2",
+"t": 5.379,
+"sfx": [
+[
+"boom",
+0.0
+]
+]
+},
+{
+"name": "arrive",
+"t": 7.765
+},
+{
+"name": "arrive2",
+"t": 11.853,
+"sfx": [
+[
+"zap",
+0.8
+]
+]
+},
+{
+"name": "coil",
+"t": 15.283,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "coil2",
+"t": 22.272
+},
+{
+"name": "switch",
+"t": 24.839,
+"sfx": [
+[
+"tick",
+1.3
+]
+]
+},
+{
+"name": "bolts",
+"t": 28.814,
+"sfx": [
+[
+"zap",
+0.0
+],
+[
+"thunder",
+0.2
+],
+[
+"zap",
+1.6
+]
+]
+},
+{
+"name": "bolts2",
+"t": 35.83,
+"sfx": [
+[
+"thunder",
+0.0
+]
+]
+},
+{
+"name": "town",
+"t": 38.497,
+"sfx": [
+[
+"zap",
+2.5
+]
+]
+},
+{
+"name": "bulbs",
+"t": 44.285,
+"sfx": [
+[
+"ding",
+0.4
+]
+]
+},
+{
+"name": "horses",
+"t": 47.448,
+"sfx": [
+[
+"drum",
+0.0
+],
+[
+"drum",
+0.3
+],
+[
+"drum",
+0.6
+]
+]
+},
+{
+"name": "butterfly",
+"t": 51.52,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "dark",
+"t": 57.36,
+"sfx": [
+[
+"boom",
+0.0
+]
+]
+},
+{
+"name": "furious",
+"t": 60.095
+},
+{
+"name": "dynamo",
+"t": 63.041,
+"sfx": [
+[
+"crackle",
+0.0
+],
+[
+"rumble",
+0.0
+]
+]
+},
+{
+"name": "blackout",
+"t": 66.111,
+"sfx": [
+[
+"boom",
+0.0
+]
+]
+},
+{
+"name": "six",
+"t": 68.204,
+"sfx": [
+[
+"crackle",
+0.0
+]
+]
+},
+{
+"name": "end",
+"t": 75.133,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "last",
+"t": 82.906,
+"sfx": [
+[
+"thunder",
+1.0
+]
+]
+}
+]
+}

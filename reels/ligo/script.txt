@@ -1,0 +1,32 @@
+# title: How to hear two black holes collide
+# mood: wonder
+# source: https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves
+# source: https://en.wikipedia.org/wiki/Gravitational_wave
+@hook sfx=chirp+1.2
+Listen. That chirp is two black holes colliding, more than a billion light years away. Here is how we caught it.
+@einstein
+In {1916|nineteen sixteen}, Einstein predicted that violent events send ripples through space itself. Gravitational waves. Even he was not always sure they were real.
+@why
+Because by the time those ripples reach Earth, they are absurdly small.
+@ligo
+So physicists built LIGO. A detector shaped like a giant letter L, with two arms, each four kilometres long.
+@laser sfx=zap
+A laser beam is split in two. Each half races down an arm, bounces off a mirror, and comes back.
+@cancel
+The arms are tuned so the two returning beams cancel each other out. The detector sees darkness.
+@wave sfx=whoosh
+But when a gravitational wave passes through, it stretches one arm and squeezes the other.
+@flicker sfx=ding
+The beams fall out of step, and a flicker of light gets through.
+@tiny
+How big is the stretch? About one thousandth the width of a proton.
+@two
+To be sure, there are two detectors. One in Louisiana, one in Washington state, three thousand kilometres apart. A real wave has to hit both.
+@catch sfx=chirp
+On the fourteenth of September, {2015|twenty fifteen}, it happened. The signal reached Louisiana, and seven thousandths of a second later, Washington.
+@source sfx=boom
+Two black holes, each about thirty times the mass of the Sun, had spiralled together and merged. Three Suns' worth of mass became pure gravitational waves.
+@power
+For an instant, the collision put out fifty times more power than every star in the observable universe combined.
+@end
+The signal lasted a fifth of a second. It took a hundred years to hear it. And in {2017|twenty seventeen}, it won the Nobel Prize.

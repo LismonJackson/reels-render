@@ -1,0 +1,31 @@
+# title: Sharks are older than trees
+# mood: wonder
+# source: https://en.wikipedia.org/wiki/Shark
+# source: https://en.wikipedia.org/wiki/Wattieza
+# source: https://en.wikipedia.org/wiki/Dwarf_lanternshark
+@hook sfx=splash
+Sharks are older than trees. Not older than some trees. Older than trees as a thing that exists.
+@when
+The oldest shark like scales ever found are about four hundred and fifty million years old.
+@trees
+The earliest known trees do not show up until about sixty five million years later. Trees are the newcomers.
+@world
+So for millions of years there were sharks in the sea, and not one forest on Earth.
+@dino sfx=boom
+They were already ancient when the first dinosaurs appeared. And they swam straight through the asteroid that wiped the dinosaurs out.
+@bone
+Part of the secret is the design. A shark has no bones at all. Its skeleton is cartilage, about half as dense as bone. Light, flexible, and built to keep moving.
+@teeth sfx=pop,pop+0.3,pop+0.6
+Its teeth are disposable. They are constantly replaced, and some sharks go through thirty thousand in a lifetime.
+@sense sfx=zap
+And it has a sixth sense. Pores on its snout detect the faint electric fields that every living thing gives off. No animal is more sensitive to electricity.
+@species
+Today there are more than five hundred species. One is small enough to fit in your hand. One is as long as a bus.
+@greenland sfx=wind
+And then there is the Greenland shark, drifting in the dark, freezing water of the Arctic. One was estimated to be nearly four hundred years old.
+@newton
+It could have been swimming before Isaac Newton was born.
+@record
+That makes it the longest lived animal with a backbone ever found.
+@end
+Four hundred and fifty million years. Older than trees. Older than dinosaurs. And still here. Still swimming.

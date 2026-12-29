@@ -1,0 +1,1232 @@
+[
+{
+"word": "In",
+"start": 0.35,
+"end": 0.46
+},
+{
+"word": "1919,",
+"start": 0.46,
+"end": 1.54
+},
+{
+"word": "a",
+"start": 1.8,
+"end": 1.85
+},
+{
+"word": "wave",
+"start": 1.85,
+"end": 2.25
+},
+{
+"word": "of",
+"start": 2.25,
+"end": 2.34
+},
+{
+"word": "molasses",
+"start": 2.34,
+"end": 3.0
+},
+{
+"word": "25",
+"start": 3.0,
+"end": 3.68
+},
+{
+"word": "feet",
+"start": 3.68,
+"end": 3.97
+},
+{
+"word": "high",
+"start": 3.97,
+"end": 4.31
+},
+{
+"word": "tore",
+"start": 4.31,
+"end": 4.72
+},
+{
+"word": "through",
+"start": 4.72,
+"end": 4.98
+},
+{
+"word": "Boston,",
+"start": 4.98,
+"end": 5.6
+},
+{
+"word": "at",
+"start": 5.9,
+"end": 6.07
+},
+{
+"word": "35",
+"start": 6.07,
+"end": 6.86
+},
+{
+"word": "miles",
+"start": 6.86,
+"end": 7.41
+},
+{
+"word": "an",
+"start": 7.41,
+"end": 7.56
+},
+{
+"word": "hour.",
+"start": 7.56,
+"end": 8.04,
+"eos": true
+},
+{
+"word": "Yes.",
+"start": 8.391,
+"end": 8.951,
+"eos": true
+},
+{
+"word": "Molasses.",
+"start": 9.305,
+"end": 10.165,
+"eos": true
+},
+{
+"word": "On",
+"start": 10.511,
+"end": 10.701
+},
+{
+"word": "Commercial",
+"start": 10.701,
+"end": 11.231
+},
+{
+"word": "Street,",
+"start": 11.231,
+"end": 11.621
+},
+{
+"word": "in",
+"start": 11.621,
+"end": 11.721
+},
+{
+"word": "the",
+"start": 11.721,
+"end": 11.791
+},
+{
+"word": "North",
+"start": 11.791,
+"end": 12.161
+},
+{
+"word": "End,",
+"start": 12.161,
+"end": 12.441
+},
+{
+"word": "stood",
+"start": 12.561,
+"end": 12.781
+},
+{
+"word": "a",
+"start": 12.781,
+"end": 12.821
+},
+{
+"word": "steel",
+"start": 12.821,
+"end": 13.241
+},
+{
+"word": "tank",
+"start": 13.241,
+"end": 13.561
+},
+{
+"word": "50",
+"start": 13.561,
+"end": 14.001
+},
+{
+"word": "feet",
+"start": 14.001,
+"end": 14.301
+},
+{
+"word": "tall.",
+"start": 14.301,
+"end": 14.801,
+"eos": true
+},
+{
+"word": "It",
+"start": 15.156,
+"end": 15.256
+},
+{
+"word": "held",
+"start": 15.256,
+"end": 15.526
+},
+{
+"word": "more",
+"start": 15.526,
+"end": 15.816
+},
+{
+"word": "than",
+"start": 15.816,
+"end": 16.006
+},
+{
+"word": "two",
+"start": 16.006,
+"end": 16.316
+},
+{
+"word": "million",
+"start": 16.316,
+"end": 16.796
+},
+{
+"word": "gallons",
+"start": 16.796,
+"end": 17.336
+},
+{
+"word": "of",
+"start": 17.336,
+"end": 17.416
+},
+{
+"word": "syrup,",
+"start": 17.416,
+"end": 18.006
+},
+{
+"word": "waiting",
+"start": 18.246,
+"end": 18.656
+},
+{
+"word": "to",
+"start": 18.656,
+"end": 18.756
+},
+{
+"word": "be",
+"start": 18.756,
+"end": 18.896
+},
+{
+"word": "turned",
+"start": 18.896,
+"end": 19.286
+},
+{
+"word": "into",
+"start": 19.286,
+"end": 19.466
+},
+{
+"word": "alcohol.",
+"start": 19.466,
+"end": 20.236,
+"eos": true
+},
+{
+"word": "It",
+"start": 20.588,
+"end": 20.698
+},
+{
+"word": "had",
+"start": 20.698,
+"end": 20.848
+},
+{
+"word": "leaked",
+"start": 20.848,
+"end": 21.168
+},
+{
+"word": "since",
+"start": 21.168,
+"end": 21.428
+},
+{
+"word": "the",
+"start": 21.428,
+"end": 21.528
+},
+{
+"word": "day",
+"start": 21.528,
+"end": 21.768
+},
+{
+"word": "it",
+"start": 21.768,
+"end": 21.838
+},
+{
+"word": "was",
+"start": 21.838,
+"end": 22.038
+},
+{
+"word": "first",
+"start": 22.038,
+"end": 22.338
+},
+{
+"word": "filled,",
+"start": 22.338,
+"end": 22.878
+},
+{
+"word": "back",
+"start": 23.088,
+"end": 23.478
+},
+{
+"word": "in",
+"start": 23.478,
+"end": 23.578
+},
+{
+"word": "1915.",
+"start": 23.578,
+"end": 24.668,
+"eos": true
+},
+{
+"word": "Then",
+"start": 25.016,
+"end": 25.256
+},
+{
+"word": "came",
+"start": 25.256,
+"end": 25.556
+},
+{
+"word": "January",
+"start": 25.556,
+"end": 26.096
+},
+{
+"word": "the",
+"start": 26.096,
+"end": 26.176
+},
+{
+"word": "fifteenth.",
+"start": 26.176,
+"end": 26.906,
+"eos": true
+},
+{
+"word": "After",
+"start": 27.258,
+"end": 27.578
+},
+{
+"word": "days",
+"start": 27.578,
+"end": 28.018
+},
+{
+"word": "of",
+"start": 28.018,
+"end": 28.138
+},
+{
+"word": "bitter",
+"start": 28.138,
+"end": 28.408
+},
+{
+"word": "cold,",
+"start": 28.408,
+"end": 28.978
+},
+{
+"word": "the",
+"start": 28.978,
+"end": 29.278
+},
+{
+"word": "temperature",
+"start": 29.278,
+"end": 29.868
+},
+{
+"word": "jumped",
+"start": 29.868,
+"end": 30.268
+},
+{
+"word": "above",
+"start": 30.268,
+"end": 30.508
+},
+{
+"word": "40",
+"start": 30.508,
+"end": 30.998
+},
+{
+"word": "degrees.",
+"start": 30.998,
+"end": 31.688,
+"eos": true
+},
+{
+"word": "Around",
+"start": 32.036,
+"end": 32.316
+},
+{
+"word": "half",
+"start": 32.316,
+"end": 32.596
+},
+{
+"word": "past",
+"start": 32.596,
+"end": 32.946
+},
+{
+"word": "noon,",
+"start": 32.946,
+"end": 33.326
+},
+{
+"word": "the",
+"start": 33.326,
+"end": 33.556
+},
+{
+"word": "tank",
+"start": 33.556,
+"end": 33.866
+},
+{
+"word": "split",
+"start": 33.866,
+"end": 34.166
+},
+{
+"word": "open.",
+"start": 34.166,
+"end": 34.596,
+"eos": true
+},
+{
+"word": "Witnesses",
+"start": 34.951,
+"end": 35.561
+},
+{
+"word": "heard",
+"start": 35.561,
+"end": 35.801
+},
+{
+"word": "a",
+"start": 35.801,
+"end": 35.831
+},
+{
+"word": "roar,",
+"start": 35.831,
+"end": 36.441
+},
+{
+"word": "and",
+"start": 36.521,
+"end": 36.651
+},
+{
+"word": "a",
+"start": 36.651,
+"end": 36.691
+},
+{
+"word": "sound",
+"start": 36.691,
+"end": 37.221
+},
+{
+"word": "like",
+"start": 37.221,
+"end": 37.381
+},
+{
+"word": "a",
+"start": 37.381,
+"end": 37.421
+},
+{
+"word": "machine",
+"start": 37.421,
+"end": 37.951
+},
+{
+"word": "gun,",
+"start": 37.951,
+"end": 38.321
+},
+{
+"word": "as",
+"start": 38.551,
+"end": 38.721
+},
+{
+"word": "the",
+"start": 38.721,
+"end": 38.821
+},
+{
+"word": "rivets",
+"start": 38.821,
+"end": 39.211
+},
+{
+"word": "shot",
+"start": 39.211,
+"end": 39.541
+},
+{
+"word": "out.",
+"start": 39.541,
+"end": 39.931,
+"eos": true
+},
+{
+"word": "About",
+"start": 40.285,
+"end": 40.585
+},
+{
+"word": "thirteen",
+"start": 40.585,
+"end": 41.165
+},
+{
+"word": "thousand",
+"start": 41.165,
+"end": 41.695
+},
+{
+"word": "tons",
+"start": 41.695,
+"end": 42.065
+},
+{
+"word": "of",
+"start": 42.065,
+"end": 42.135
+},
+{
+"word": "molasses",
+"start": 42.135,
+"end": 42.825
+},
+{
+"word": "rushed",
+"start": 43.005,
+"end": 43.375
+},
+{
+"word": "out",
+"start": 43.375,
+"end": 43.635
+},
+{
+"word": "in",
+"start": 43.635,
+"end": 43.745
+},
+{
+"word": "a",
+"start": 43.745,
+"end": 43.775
+},
+{
+"word": "brown",
+"start": 43.775,
+"end": 44.215
+},
+{
+"word": "wall.",
+"start": 44.215,
+"end": 44.615,
+"eos": true
+},
+{
+"word": "It",
+"start": 44.961,
+"end": 45.091
+},
+{
+"word": "crushed",
+"start": 45.091,
+"end": 45.501
+},
+{
+"word": "buildings,",
+"start": 45.501,
+"end": 46.171
+},
+{
+"word": "buckled",
+"start": 46.171,
+"end": 46.711
+},
+{
+"word": "the",
+"start": 46.711,
+"end": 46.771
+},
+{
+"word": "girders",
+"start": 46.771,
+"end": 47.351
+},
+{
+"word": "of",
+"start": 47.351,
+"end": 47.441
+},
+{
+"word": "the",
+"start": 47.441,
+"end": 47.601
+},
+{
+"word": "elevated",
+"start": 47.601,
+"end": 48.201
+},
+{
+"word": "railway,",
+"start": 48.201,
+"end": 48.781
+},
+{
+"word": "and",
+"start": 48.991,
+"end": 49.131
+},
+{
+"word": "hurled",
+"start": 49.131,
+"end": 49.461
+},
+{
+"word": "a",
+"start": 49.461,
+"end": 49.501
+},
+{
+"word": "truck",
+"start": 49.501,
+"end": 49.931
+},
+{
+"word": "into",
+"start": 49.931,
+"end": 50.111
+},
+{
+"word": "the",
+"start": 50.111,
+"end": 50.181
+},
+{
+"word": "harbor.",
+"start": 50.181,
+"end": 50.731,
+"eos": true
+},
+{
+"word": "Then",
+"start": 51.08,
+"end": 51.26
+},
+{
+"word": "it",
+"start": 51.26,
+"end": 51.33
+},
+{
+"word": "got",
+"start": 51.33,
+"end": 51.55
+},
+{
+"word": "worse.",
+"start": 51.55,
+"end": 52.12,
+"eos": true
+},
+{
+"word": "As",
+"start": 52.471,
+"end": 52.651
+},
+{
+"word": "the",
+"start": 52.651,
+"end": 52.721
+},
+{
+"word": "molasses",
+"start": 52.721,
+"end": 53.281
+},
+{
+"word": "cooled,",
+"start": 53.281,
+"end": 53.671
+},
+{
+"word": "it",
+"start": 53.671,
+"end": 53.781
+},
+{
+"word": "thickened.",
+"start": 53.781,
+"end": 54.361,
+"eos": true
+},
+{
+"word": "A",
+"start": 54.709,
+"end": 54.769
+},
+{
+"word": "newspaper",
+"start": 54.769,
+"end": 55.389
+},
+{
+"word": "wrote",
+"start": 55.389,
+"end": 55.709
+},
+{
+"word": "that",
+"start": 55.709,
+"end": 55.859
+},
+{
+"word": "horses",
+"start": 55.859,
+"end": 56.349
+},
+{
+"word": "died",
+"start": 56.349,
+"end": 56.779
+},
+{
+"word": "like",
+"start": 56.779,
+"end": 56.989
+},
+{
+"word": "flies",
+"start": 56.989,
+"end": 57.579
+},
+{
+"word": "on",
+"start": 57.579,
+"end": 57.719
+},
+{
+"word": "sticky",
+"start": 57.719,
+"end": 58.069
+},
+{
+"word": "fly",
+"start": 58.069,
+"end": 58.419
+},
+{
+"word": "paper.",
+"start": 58.419,
+"end": 58.939,
+"eos": true
+},
+{
+"word": "Twenty",
+"start": 59.288,
+"end": 59.558
+},
+{
+"word": "one",
+"start": 59.558,
+"end": 59.808
+},
+{
+"word": "people",
+"start": 59.808,
+"end": 60.168
+},
+{
+"word": "were",
+"start": 60.168,
+"end": 60.298
+},
+{
+"word": "killed.",
+"start": 60.298,
+"end": 60.908,
+"eos": true
+},
+{
+"word": "About",
+"start": 61.262,
+"end": 61.512
+},
+{
+"word": "a",
+"start": 61.512,
+"end": 61.542
+},
+{
+"word": "hundred",
+"start": 61.542,
+"end": 62.012
+},
+{
+"word": "and",
+"start": 62.012,
+"end": 62.122
+},
+{
+"word": "fifty",
+"start": 62.122,
+"end": 62.572
+},
+{
+"word": "were",
+"start": 62.572,
+"end": 62.782
+},
+{
+"word": "injured.",
+"start": 62.782,
+"end": 63.332,
+"eos": true
+},
+{
+"word": "Rescuers",
+"start": 63.68,
+"end": 64.27
+},
+{
+"word": "searched",
+"start": 64.27,
+"end": 64.57
+},
+{
+"word": "for",
+"start": 64.57,
+"end": 64.67
+},
+{
+"word": "four",
+"start": 64.67,
+"end": 64.92
+},
+{
+"word": "days.",
+"start": 64.92,
+"end": 65.44,
+"eos": true
+},
+{
+"word": "The",
+"start": 65.786,
+"end": 65.866
+},
+{
+"word": "cleanup",
+"start": 65.866,
+"end": 66.266
+},
+{
+"word": "took",
+"start": 66.266,
+"end": 66.506
+},
+{
+"word": "weeks,",
+"start": 66.506,
+"end": 67.036
+},
+{
+"word": "and",
+"start": 67.036,
+"end": 67.326
+},
+{
+"word": "the",
+"start": 67.326,
+"end": 67.396
+},
+{
+"word": "harbor",
+"start": 67.396,
+"end": 67.766
+},
+{
+"word": "stayed",
+"start": 67.766,
+"end": 68.126
+},
+{
+"word": "brown",
+"start": 68.126,
+"end": 68.586
+},
+{
+"word": "until",
+"start": 68.586,
+"end": 68.886
+},
+{
+"word": "summer.",
+"start": 68.886,
+"end": 69.396,
+"eos": true
+},
+{
+"word": "So",
+"start": 69.751,
+"end": 69.951
+},
+{
+"word": "why",
+"start": 69.951,
+"end": 70.221
+},
+{
+"word": "did",
+"start": 70.221,
+"end": 70.351
+},
+{
+"word": "it",
+"start": 70.351,
+"end": 70.431
+},
+{
+"word": "fail?",
+"start": 70.431,
+"end": 70.961,
+"eos": true
+},
+{
+"word": "A",
+"start": 71.315,
+"end": 71.375
+},
+{
+"word": "later",
+"start": 71.375,
+"end": 71.825
+},
+{
+"word": "analysis",
+"start": 71.825,
+"end": 72.485
+},
+{
+"word": "found",
+"start": 72.485,
+"end": 72.835
+},
+{
+"word": "the",
+"start": 72.835,
+"end": 72.895
+},
+{
+"word": "steel",
+"start": 72.895,
+"end": 73.445
+},
+{
+"word": "was",
+"start": 73.445,
+"end": 73.665
+},
+{
+"word": "only",
+"start": 73.665,
+"end": 74.005
+},
+{
+"word": "half",
+"start": 74.005,
+"end": 74.415
+},
+{
+"word": "as",
+"start": 74.415,
+"end": 74.585
+},
+{
+"word": "thick",
+"start": 74.585,
+"end": 74.925
+},
+{
+"word": "as",
+"start": 74.925,
+"end": 75.125
+},
+{
+"word": "it",
+"start": 75.125,
+"end": 75.235
+},
+{
+"word": "should",
+"start": 75.235,
+"end": 75.395
+},
+{
+"word": "have",
+"start": 75.395,
+"end": 75.525
+},
+{
+"word": "been.",
+"start": 75.525,
+"end": 75.885,
+"eos": true
+},
+{
+"word": "The",
+"start": 76.237,
+"end": 76.317
+},
+{
+"word": "tank",
+"start": 76.317,
+"end": 76.637
+},
+{
+"word": "had",
+"start": 76.637,
+"end": 76.777
+},
+{
+"word": "never",
+"start": 76.777,
+"end": 77.137
+},
+{
+"word": "been",
+"start": 77.137,
+"end": 77.337
+},
+{
+"word": "properly",
+"start": 77.337,
+"end": 77.777
+},
+{
+"word": "tested.",
+"start": 77.777,
+"end": 78.337,
+"eos": true
+},
+{
+"word": "After",
+"start": 78.685,
+"end": 79.015
+},
+{
+"word": "three",
+"start": 79.015,
+"end": 79.415
+},
+{
+"word": "years",
+"start": 79.415,
+"end": 79.765
+},
+{
+"word": "of",
+"start": 79.765,
+"end": 79.855
+},
+{
+"word": "hearings,",
+"start": 79.855,
+"end": 80.415
+},
+{
+"word": "the",
+"start": 80.575,
+"end": 80.665
+},
+{
+"word": "company",
+"start": 80.665,
+"end": 81.155
+},
+{
+"word": "was",
+"start": 81.155,
+"end": 81.355
+},
+{
+"word": "found",
+"start": 81.355,
+"end": 81.655
+},
+{
+"word": "responsible.",
+"start": 81.655,
+"end": 82.495,
+"eos": true
+},
+{
+"word": "It",
+"start": 82.85,
+"end": 82.95
+},
+{
+"word": "paid",
+"start": 82.95,
+"end": 83.27
+},
+{
+"word": "$628,000",
+"start": 83.27,
+"end": 85.72
+},
+{
+"word": "in",
+"start": 85.72,
+"end": 85.86
+},
+{
+"word": "damages.",
+"start": 85.86,
+"end": 86.63,
+"eos": true
+},
+{
+"word": "And",
+"start": 86.979,
+"end": 87.099
+},
+{
+"word": "for",
+"start": 87.099,
+"end": 87.229
+},
+{
+"word": "decades",
+"start": 87.229,
+"end": 87.779
+},
+{
+"word": "afterwards,",
+"start": 87.779,
+"end": 88.479
+},
+{
+"word": "people",
+"start": 88.619,
+"end": 88.959
+},
+{
+"word": "said",
+"start": 88.959,
+"end": 89.299
+},
+{
+"word": "that",
+"start": 89.299,
+"end": 89.449
+},
+{
+"word": "on",
+"start": 89.449,
+"end": 89.569
+},
+{
+"word": "a",
+"start": 89.569,
+"end": 89.599
+},
+{
+"word": "hot",
+"start": 89.599,
+"end": 89.989
+},
+{
+"word": "summer",
+"start": 89.989,
+"end": 90.349
+},
+{
+"word": "day,",
+"start": 90.349,
+"end": 90.699
+},
+{
+"word": "the",
+"start": 90.699,
+"end": 90.799
+},
+{
+"word": "North",
+"start": 90.799,
+"end": 91.139
+},
+{
+"word": "End",
+"start": 91.139,
+"end": 91.389
+},
+{
+"word": "still",
+"start": 91.389,
+"end": 91.659
+},
+{
+"word": "smelled",
+"start": 91.659,
+"end": 92.169
+},
+{
+"word": "sweet.",
+"start": 92.169,
+"end": 92.689,
+"eos": true
+}
+]

@@ -1,0 +1,1290 @@
+[
+{
+"word": "In",
+"start": 0.35,
+"end": 0.46
+},
+{
+"word": "1932,",
+"start": 0.46,
+"end": 1.65
+},
+{
+"word": "the",
+"start": 1.91,
+"end": 2.05
+},
+{
+"word": "Australian",
+"start": 2.05,
+"end": 2.73
+},
+{
+"word": "army",
+"start": 2.73,
+"end": 3.17
+},
+{
+"word": "went",
+"start": 3.17,
+"end": 3.36
+},
+{
+"word": "to",
+"start": 3.36,
+"end": 3.45
+},
+{
+"word": "war",
+"start": 3.45,
+"end": 3.9
+},
+{
+"word": "against",
+"start": 3.9,
+"end": 4.26
+},
+{
+"word": "emus.",
+"start": 4.58,
+"end": 4.98,
+"eos": true
+},
+{
+"word": "The",
+"start": 5.327,
+"end": 5.707
+},
+{
+"word": "emus",
+"start": 5.707,
+"end": 5.867
+},
+{
+"word": "won.",
+"start": 5.867,
+"end": 6.287,
+"eos": true
+},
+{
+"word": "It",
+"start": 6.636,
+"end": 6.766
+},
+{
+"word": "started",
+"start": 6.766,
+"end": 7.166
+},
+{
+"word": "in",
+"start": 7.166,
+"end": 7.286
+},
+{
+"word": "Western",
+"start": 7.286,
+"end": 7.756
+},
+{
+"word": "Australia.",
+"start": 7.756,
+"end": 8.546,
+"eos": true
+},
+{
+"word": "Veterans",
+"start": 8.898,
+"end": 9.478
+},
+{
+"word": "of",
+"start": 9.478,
+"end": 9.578
+},
+{
+"word": "the",
+"start": 9.578,
+"end": 9.648
+},
+{
+"word": "First",
+"start": 9.648,
+"end": 10.108
+},
+{
+"word": "World",
+"start": 10.108,
+"end": 10.398
+},
+{
+"word": "War",
+"start": 10.398,
+"end": 10.818
+},
+{
+"word": "had",
+"start": 11.008,
+"end": 11.168
+},
+{
+"word": "been",
+"start": 11.168,
+"end": 11.358
+},
+{
+"word": "given",
+"start": 11.358,
+"end": 11.638
+},
+{
+"word": "land",
+"start": 11.638,
+"end": 12.088
+},
+{
+"word": "to",
+"start": 12.088,
+"end": 12.228
+},
+{
+"word": "grow",
+"start": 12.228,
+"end": 12.518
+},
+{
+"word": "wheat.",
+"start": 12.518,
+"end": 13.078,
+"eos": true
+},
+{
+"word": "Then,",
+"start": 13.425,
+"end": 13.705
+},
+{
+"word": "about",
+"start": 13.705,
+"end": 13.935
+},
+{
+"word": "20,000",
+"start": 13.935,
+"end": 14.915
+},
+{
+"word": "emus",
+"start": 14.915,
+"end": 15.105
+},
+{
+"word": "arrived.",
+"start": 15.105,
+"end": 15.735,
+"eos": true
+},
+{
+"word": "They",
+"start": 16.087,
+"end": 16.327
+},
+{
+"word": "ate",
+"start": 16.327,
+"end": 16.547
+},
+{
+"word": "the",
+"start": 16.547,
+"end": 16.647
+},
+{
+"word": "crops,",
+"start": 16.647,
+"end": 17.327
+},
+{
+"word": "trampled",
+"start": 17.527,
+"end": 18.057
+},
+{
+"word": "what",
+"start": 18.057,
+"end": 18.197
+},
+{
+"word": "was",
+"start": 18.197,
+"end": 18.347
+},
+{
+"word": "left,",
+"start": 18.347,
+"end": 18.797
+},
+{
+"word": "and",
+"start": 18.877,
+"end": 19.057
+},
+{
+"word": "tore",
+"start": 19.057,
+"end": 19.357
+},
+{
+"word": "holes",
+"start": 19.357,
+"end": 19.847
+},
+{
+"word": "in",
+"start": 19.847,
+"end": 19.947
+},
+{
+"word": "the",
+"start": 19.947,
+"end": 20.017
+},
+{
+"word": "fences",
+"start": 20.017,
+"end": 20.607
+},
+{
+"word": "that",
+"start": 20.607,
+"end": 20.767
+},
+{
+"word": "let",
+"start": 20.767,
+"end": 20.977
+},
+{
+"word": "the",
+"start": 20.977,
+"end": 21.067
+},
+{
+"word": "rabbits",
+"start": 21.067,
+"end": 21.527
+},
+{
+"word": "in.",
+"start": 21.527,
+"end": 21.847,
+"eos": true
+},
+{
+"word": "The",
+"start": 22.198,
+"end": 22.268
+},
+{
+"word": "farmers",
+"start": 22.268,
+"end": 22.818
+},
+{
+"word": "were",
+"start": 22.818,
+"end": 22.998
+},
+{
+"word": "old",
+"start": 22.998,
+"end": 23.248
+},
+{
+"word": "soldiers,",
+"start": 23.248,
+"end": 23.958
+},
+{
+"word": "so",
+"start": 24.148,
+"end": 24.308
+},
+{
+"word": "they",
+"start": 24.308,
+"end": 24.438
+},
+{
+"word": "asked",
+"start": 24.438,
+"end": 24.878
+},
+{
+"word": "for",
+"start": 24.878,
+"end": 25.008
+},
+{
+"word": "what",
+"start": 25.008,
+"end": 25.238
+},
+{
+"word": "they",
+"start": 25.238,
+"end": 25.418
+},
+{
+"word": "knew.",
+"start": 25.418,
+"end": 25.838,
+"eos": true
+},
+{
+"word": "Machine",
+"start": 26.19,
+"end": 26.65
+},
+{
+"word": "guns.",
+"start": 26.65,
+"end": 27.17,
+"eos": true
+},
+{
+"word": "The",
+"start": 27.524,
+"end": 27.654
+},
+{
+"word": "army",
+"start": 27.654,
+"end": 28.034
+},
+{
+"word": "sent",
+"start": 28.034,
+"end": 28.354
+},
+{
+"word": "Major",
+"start": 28.354,
+"end": 28.794
+},
+{
+"word": "Meredith,",
+"start": 28.794,
+"end": 29.484
+},
+{
+"word": "two",
+"start": 29.614,
+"end": 29.854
+},
+{
+"word": "men,",
+"start": 29.854,
+"end": 30.284
+},
+{
+"word": "two",
+"start": 30.584,
+"end": 30.774
+},
+{
+"word": "Lewis",
+"start": 30.774,
+"end": 31.264
+},
+{
+"word": "guns,",
+"start": 31.264,
+"end": 31.824
+},
+{
+"word": "and",
+"start": 31.824,
+"end": 31.944
+},
+{
+"word": "10,000",
+"start": 31.944,
+"end": 32.604
+},
+{
+"word": "rounds",
+"start": 32.604,
+"end": 33.034
+},
+{
+"word": "of",
+"start": 33.034,
+"end": 33.124
+},
+{
+"word": "ammunition.",
+"start": 33.124,
+"end": 33.814,
+"eos": true
+},
+{
+"word": "It",
+"start": 34.169,
+"end": 34.309
+},
+{
+"word": "did",
+"start": 34.309,
+"end": 34.459
+},
+{
+"word": "not",
+"start": 34.459,
+"end": 34.689
+},
+{
+"word": "go",
+"start": 34.689,
+"end": 34.849
+},
+{
+"word": "well.",
+"start": 34.849,
+"end": 35.279,
+"eos": true
+},
+{
+"word": "The",
+"start": 35.625,
+"end": 35.715
+},
+{
+"word": "first",
+"start": 35.715,
+"end": 36.085
+},
+{
+"word": "shots",
+"start": 36.085,
+"end": 36.465
+},
+{
+"word": "were",
+"start": 36.465,
+"end": 36.565
+},
+{
+"word": "fired",
+"start": 36.565,
+"end": 37.015
+},
+{
+"word": "from",
+"start": 37.015,
+"end": 37.215
+},
+{
+"word": "too",
+"start": 37.215,
+"end": 37.445
+},
+{
+"word": "far",
+"start": 37.445,
+"end": 37.805
+},
+{
+"word": "away,",
+"start": 37.805,
+"end": 38.275
+},
+{
+"word": "and",
+"start": 38.515,
+"end": 38.665
+},
+{
+"word": "the",
+"start": 38.665,
+"end": 38.725
+},
+{
+"word": "birds",
+"start": 38.725,
+"end": 39.195
+},
+{
+"word": "simply",
+"start": 39.195,
+"end": 39.555
+},
+{
+"word": "scattered.",
+"start": 39.555,
+"end": 40.195,
+"eos": true
+},
+{
+"word": "Two",
+"start": 40.543,
+"end": 40.733
+},
+{
+"word": "days",
+"start": 40.733,
+"end": 40.973
+},
+{
+"word": "later,",
+"start": 40.973,
+"end": 41.383
+},
+{
+"word": "they",
+"start": 41.483,
+"end": 41.593
+},
+{
+"word": "set",
+"start": 41.593,
+"end": 41.823
+},
+{
+"word": "an",
+"start": 41.823,
+"end": 41.923
+},
+{
+"word": "ambush",
+"start": 41.923,
+"end": 42.383
+},
+{
+"word": "at",
+"start": 42.383,
+"end": 42.483
+},
+{
+"word": "a",
+"start": 42.483,
+"end": 42.533
+},
+{
+"word": "dam.",
+"start": 42.533,
+"end": 42.963,
+"eos": true
+},
+{
+"word": "More",
+"start": 43.313,
+"end": 43.543
+},
+{
+"word": "than",
+"start": 43.543,
+"end": 43.673
+},
+{
+"word": "a",
+"start": 43.673,
+"end": 43.723
+},
+{
+"word": "thousand",
+"start": 43.723,
+"end": 44.513
+},
+{
+"word": "emus",
+"start": 44.513,
+"end": 44.863
+},
+{
+"word": "walked",
+"start": 44.863,
+"end": 45.213
+},
+{
+"word": "toward",
+"start": 45.213,
+"end": 45.553
+},
+{
+"word": "the",
+"start": 45.553,
+"end": 45.613
+},
+{
+"word": "gun.",
+"start": 45.613,
+"end": 45.983,
+"eos": true
+},
+{
+"word": "It",
+"start": 46.329,
+"end": 46.439
+},
+{
+"word": "killed",
+"start": 46.439,
+"end": 46.729
+},
+{
+"word": "twelve,",
+"start": 46.729,
+"end": 47.089
+},
+{
+"word": "and",
+"start": 47.089,
+"end": 47.219
+},
+{
+"word": "jammed.",
+"start": 47.219,
+"end": 47.819,
+"eos": true
+},
+{
+"word": "So",
+"start": 48.167,
+"end": 48.347
+},
+{
+"word": "they",
+"start": 48.347,
+"end": 48.457
+},
+{
+"word": "mounted",
+"start": 48.457,
+"end": 48.847
+},
+{
+"word": "a",
+"start": 48.847,
+"end": 48.887
+},
+{
+"word": "gun",
+"start": 48.887,
+"end": 49.247
+},
+{
+"word": "on",
+"start": 49.247,
+"end": 49.407
+},
+{
+"word": "a",
+"start": 49.407,
+"end": 49.447
+},
+{
+"word": "truck.",
+"start": 49.447,
+"end": 49.947,
+"eos": true
+},
+{
+"word": "The",
+"start": 50.299,
+"end": 50.729
+},
+{
+"word": "emus",
+"start": 50.729,
+"end": 50.929
+},
+{
+"word": "outran",
+"start": 50.929,
+"end": 51.469
+},
+{
+"word": "it,",
+"start": 51.469,
+"end": 51.659
+},
+{
+"word": "and",
+"start": 51.919,
+"end": 52.059
+},
+{
+"word": "the",
+"start": 52.059,
+"end": 52.119
+},
+{
+"word": "ride",
+"start": 52.119,
+"end": 52.559
+},
+{
+"word": "was",
+"start": 52.559,
+"end": 52.709
+},
+{
+"word": "so",
+"start": 52.709,
+"end": 53.059
+},
+{
+"word": "rough",
+"start": 53.059,
+"end": 53.439
+},
+{
+"word": "the",
+"start": 53.439,
+"end": 53.559
+},
+{
+"word": "gunner",
+"start": 53.559,
+"end": 53.919
+},
+{
+"word": "could",
+"start": 53.919,
+"end": 54.129
+},
+{
+"word": "not",
+"start": 54.129,
+"end": 54.379
+},
+{
+"word": "fire",
+"start": 54.379,
+"end": 54.909
+},
+{
+"word": "a",
+"start": 54.909,
+"end": 54.939
+},
+{
+"word": "single",
+"start": 54.939,
+"end": 55.359
+},
+{
+"word": "shot.",
+"start": 55.359,
+"end": 55.869,
+"eos": true
+},
+{
+"word": "The",
+"start": 56.22,
+"end": 56.29
+},
+{
+"word": "birds",
+"start": 56.29,
+"end": 56.62
+},
+{
+"word": "split",
+"start": 56.62,
+"end": 56.94
+},
+{
+"word": "into",
+"start": 56.94,
+"end": 57.12
+},
+{
+"word": "small",
+"start": 57.12,
+"end": 57.58
+},
+{
+"word": "groups",
+"start": 57.58,
+"end": 58.05
+},
+{
+"word": "and",
+"start": 58.05,
+"end": 58.24
+},
+{
+"word": "ran",
+"start": 58.24,
+"end": 58.55
+},
+{
+"word": "in",
+"start": 58.55,
+"end": 58.68
+},
+{
+"word": "every",
+"start": 58.68,
+"end": 59.03
+},
+{
+"word": "direction.",
+"start": 59.03,
+"end": 59.62,
+"eos": true
+},
+{
+"word": "One",
+"start": 59.97,
+"end": 60.2
+},
+{
+"word": "naturalist",
+"start": 60.2,
+"end": 60.88
+},
+{
+"word": "said",
+"start": 60.88,
+"end": 61.15
+},
+{
+"word": "they",
+"start": 61.15,
+"end": 61.32
+},
+{
+"word": "had",
+"start": 61.32,
+"end": 61.46
+},
+{
+"word": "adopted",
+"start": 61.46,
+"end": 61.97
+},
+{
+"word": "guerrilla",
+"start": 61.97,
+"end": 62.36
+},
+{
+"word": "tactics.",
+"start": 62.36,
+"end": 63.05,
+"eos": true
+},
+{
+"word": "Meredith",
+"start": 63.396,
+"end": 63.906
+},
+{
+"word": "was",
+"start": 63.906,
+"end": 64.046
+},
+{
+"word": "impressed.",
+"start": 64.046,
+"end": 64.706,
+"eos": true
+},
+{
+"word": "He",
+"start": 65.055,
+"end": 65.195
+},
+{
+"word": "said",
+"start": 65.195,
+"end": 65.505
+},
+{
+"word": "they",
+"start": 65.505,
+"end": 65.605
+},
+{
+"word": "could",
+"start": 65.605,
+"end": 65.775
+},
+{
+"word": "face",
+"start": 65.775,
+"end": 66.175
+},
+{
+"word": "machine",
+"start": 66.175,
+"end": 66.665
+},
+{
+"word": "guns",
+"start": 66.665,
+"end": 67.135
+},
+{
+"word": "with",
+"start": 67.285,
+"end": 67.515
+},
+{
+"word": "the",
+"start": 67.515,
+"end": 67.695
+},
+{
+"word": "invulnerability",
+"start": 67.695,
+"end": 68.745
+},
+{
+"word": "of",
+"start": 68.745,
+"end": 68.865
+},
+{
+"word": "tanks.",
+"start": 68.865,
+"end": 69.505,
+"eos": true
+},
+{
+"word": "After",
+"start": 69.853,
+"end": 70.223
+},
+{
+"word": "a",
+"start": 70.223,
+"end": 70.253
+},
+{
+"word": "week,",
+"start": 70.253,
+"end": 70.653
+},
+{
+"word": "and",
+"start": 70.653,
+"end": 70.793
+},
+{
+"word": "about",
+"start": 70.793,
+"end": 71.083
+},
+{
+"word": "two",
+"start": 71.083,
+"end": 71.353
+},
+{
+"word": "and",
+"start": 71.353,
+"end": 71.443
+},
+{
+"word": "a",
+"start": 71.443,
+"end": 71.473
+},
+{
+"word": "half",
+"start": 71.473,
+"end": 71.793
+},
+{
+"word": "thousand",
+"start": 71.793,
+"end": 72.213
+},
+{
+"word": "rounds,",
+"start": 72.213,
+"end": 72.693
+},
+{
+"word": "the",
+"start": 72.693,
+"end": 72.833
+},
+{
+"word": "army",
+"start": 72.833,
+"end": 73.213
+},
+{
+"word": "pulled",
+"start": 73.213,
+"end": 73.553
+},
+{
+"word": "out.",
+"start": 73.553,
+"end": 73.963,
+"eos": true
+},
+{
+"word": "They",
+"start": 74.311,
+"end": 74.471
+},
+{
+"word": "came",
+"start": 74.471,
+"end": 74.801
+},
+{
+"word": "back",
+"start": 74.801,
+"end": 75.091
+},
+{
+"word": "for",
+"start": 75.091,
+"end": 75.261
+},
+{
+"word": "a",
+"start": 75.261,
+"end": 75.291
+},
+{
+"word": "second",
+"start": 75.291,
+"end": 75.691
+},
+{
+"word": "try,",
+"start": 75.691,
+"end": 76.211
+},
+{
+"word": "and",
+"start": 76.471,
+"end": 76.601
+},
+{
+"word": "claimed",
+"start": 76.601,
+"end": 76.961
+},
+{
+"word": "986",
+"start": 76.961,
+"end": 78.451
+},
+{
+"word": "kills.",
+"start": 78.451,
+"end": 79.071,
+"eos": true
+},
+{
+"word": "That",
+"start": 79.426,
+"end": 79.616
+},
+{
+"word": "is",
+"start": 79.616,
+"end": 79.766
+},
+{
+"word": "ten",
+"start": 79.766,
+"end": 80.076
+},
+{
+"word": "bullets",
+"start": 80.076,
+"end": 80.406
+},
+{
+"word": "for",
+"start": 80.406,
+"end": 80.566
+},
+{
+"word": "every",
+"start": 80.566,
+"end": 80.836
+},
+{
+"word": "bird.",
+"start": 80.836,
+"end": 81.326,
+"eos": true
+},
+{
+"word": "It",
+"start": 81.673,
+"end": 81.793
+},
+{
+"word": "barely",
+"start": 81.793,
+"end": 82.183
+},
+{
+"word": "dented",
+"start": 82.183,
+"end": 82.563
+},
+{
+"word": "the",
+"start": 82.563,
+"end": 82.743
+},
+{
+"word": "emu",
+"start": 82.743,
+"end": 83.073
+},
+{
+"word": "population.",
+"start": 83.073,
+"end": 83.943,
+"eos": true
+},
+{
+"word": "Farmers",
+"start": 84.289,
+"end": 84.739
+},
+{
+"word": "asked",
+"start": 84.739,
+"end": 85.059
+},
+{
+"word": "for",
+"start": 85.059,
+"end": 85.199
+},
+{
+"word": "soldiers",
+"start": 85.199,
+"end": 85.779
+},
+{
+"word": "again,",
+"start": 85.779,
+"end": 86.149
+},
+{
+"word": "three",
+"start": 86.269,
+"end": 86.549
+},
+{
+"word": "more",
+"start": 86.549,
+"end": 86.779
+},
+{
+"word": "times.",
+"start": 86.779,
+"end": 87.459,
+"eos": true
+},
+{
+"word": "The",
+"start": 87.812,
+"end": 87.882
+},
+{
+"word": "government",
+"start": 87.882,
+"end": 88.392
+},
+{
+"word": "said",
+"start": 88.392,
+"end": 88.632
+},
+{
+"word": "no.",
+"start": 88.632,
+"end": 89.062,
+"eos": true
+},
+{
+"word": "What",
+"start": 89.41,
+"end": 89.58
+},
+{
+"word": "finally",
+"start": 89.58,
+"end": 90.04
+},
+{
+"word": "worked",
+"start": 90.04,
+"end": 90.43
+},
+{
+"word": "was",
+"start": 90.43,
+"end": 90.62
+},
+{
+"word": "not",
+"start": 90.62,
+"end": 90.88
+},
+{
+"word": "an",
+"start": 90.88,
+"end": 90.98
+},
+{
+"word": "army.",
+"start": 90.98,
+"end": 91.52,
+"eos": true
+},
+{
+"word": "It",
+"start": 91.868,
+"end": 91.938
+},
+{
+"word": "was",
+"start": 91.938,
+"end": 92.088
+},
+{
+"word": "a",
+"start": 92.088,
+"end": 92.128
+},
+{
+"word": "bounty,",
+"start": 92.128,
+"end": 92.768
+},
+{
+"word": "and",
+"start": 92.768,
+"end": 92.948
+},
+{
+"word": "better",
+"start": 92.948,
+"end": 93.228
+},
+{
+"word": "fences.",
+"start": 93.228,
+"end": 93.948,
+"eos": true
+}
+]

@@ -1,0 +1,101 @@
+{
+"duration": 106.955,
+"title": "The 72 second signal nobody can explain",
+"mood": "mystery",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"beep",
+0.0
+]
+]
+},
+{
+"name": "ear",
+"t": 10.279
+},
+{
+"name": "print",
+"t": 18.419,
+"sfx": [
+[
+"tick",
+0.0
+]
+]
+},
+{
+"name": "ehman",
+"t": 25.595
+},
+{
+"name": "code",
+"t": 31.752,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "scale",
+"t": 36.547,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "wow",
+"t": 44.957,
+"sfx": [
+[
+"pop",
+0.0
+]
+]
+},
+{
+"name": "freq",
+"t": 49.171
+},
+{
+"name": "seventy",
+"t": 64.924
+},
+{
+"name": "again",
+"t": 71.243,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "comet",
+"t": 79.635
+},
+{
+"name": "cloud",
+"t": 87.959,
+"sfx": [
+[
+"zap",
+0.0
+]
+]
+},
+{
+"name": "end",
+"t": 95.362
+}
+]
+}

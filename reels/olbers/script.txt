@@ -1,0 +1,29 @@
+# title: Why is the night sky dark?
+# mood: mystery
+# source: https://en.wikipedia.org/wiki/Olbers%27s_paradox
+@hook sfx=riser
+Why is the night sky dark? It sounds like a child's question. The answer took centuries, and it proves the universe had a beginning.
+@obvious
+The obvious answer is, because the Sun went down. But think about it.
+@forest
+If the universe were infinite, and had always been there, filled with stars, then every direction you looked would end on a star. Like standing in an endless forest. Whichever way you turn, you see a tree trunk.
+@blaze sfx=whoosh
+The whole sky, day and night, should blaze as bright as the surface of the Sun.
+@kepler
+Kepler worried about this in {1610|sixteen ten}. Two centuries later, a German astronomer named Heinrich Olbers made it famous.
+@dust
+Maybe something blocks the light? No. Any gas in the way would soak up the starlight, heat up, and glow just as brightly.
+@poe sfx=ding
+One of the first people to guess the answer was not a scientist. It was Edgar Allan Poe.
+@poe2
+In {1848|eighteen forty eight}, he wrote that the dark gaps could only mean one thing. The light from the most distant stars has not reached us yet.
+@age
+He was on to something. The universe is not infinitely old. It began about fourteen billion years ago.
+@horizon
+Light takes time to travel. So we only see the stars whose light has had time to arrive.
+@expand sfx=whoosh
+And there is a second reason. Space is expanding, and it stretches light as it travels.
+@cmb
+The glow of the early universe is still all around us. But it has been stretched into microwaves, invisible to our eyes.
+@end
+So tonight, look at the dark between the stars. You are looking at proof that the universe had a beginning.

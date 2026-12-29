@@ -1,0 +1,121 @@
+{
+"duration": 95.66,
+"title": "The Dancing Plague of 1518",
+"mood": "mystery",
+"cues": [
+{
+"name": "hook",
+"t": 0.0
+},
+{
+"name": "hook2",
+"t": 6.023,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "troffea",
+"t": 7.458
+},
+{
+"name": "spread",
+"t": 14.42,
+"sfx": [
+[
+"drum",
+0.0
+],
+[
+"drum",
+0.5
+]
+]
+},
+{
+"name": "doctors",
+"t": 25.372
+},
+{
+"name": "stage",
+"t": 31.713,
+"sfx": [
+[
+"drum",
+0.0
+],
+[
+"drum",
+0.4
+],
+[
+"drum",
+0.8
+]
+]
+},
+{
+"name": "backfire",
+"t": 39.595,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "ban",
+"t": 43.203,
+"sfx": [
+[
+"boom",
+0.0
+]
+]
+},
+{
+"name": "vitus",
+"t": 46.827
+},
+{
+"name": "deaths",
+"t": 53.895
+},
+{
+"name": "shoes",
+"t": 62.096,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "stop",
+"t": 69.682,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "why",
+"t": 73.919
+},
+{
+"name": "stress",
+"t": 82.684
+},
+{
+"name": "end",
+"t": 90.908
+}
+]
+}

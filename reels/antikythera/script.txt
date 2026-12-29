@@ -1,0 +1,31 @@
+# title: The 2,000 year old computer
+# mood: mystery
+# source: https://en.wikipedia.org/wiki/Antikythera_mechanism
+@hook sfx=splash
+In {1901|nineteen oh one}, divers pulled a lump of corroded bronze out of an ancient shipwreck. It turned out to be a computer, built about two thousand years ago.
+@divers
+The year before, Greek sponge divers had found the wreck off the tiny island of Antikythera, forty five metres down.
+@lump
+They brought up statues and treasure. Nobody paid much attention to the lump.
+@gear sfx=tick
+Then in {1902|nineteen oh two}, an archaeologist noticed something that should not have been there. A gear wheel, embedded in the rock.
+@box
+The device was the size of a shoebox. A wooden case, packed with at least thirty bronze gears. The largest had two hundred and twenty three teeth.
+@crank sfx=tick,tick+0.4,tick+0.8
+You turned a crank on the side to wind time forward. And the gears did the rest.
+@sky
+Pointers on the front showed where the Sun and the Moon would be in the sky.
+@moon
+A small rotating ball showed the phase of the Moon.
+@eclipse sfx=riser
+Dials on the back predicted eclipses, years ahead.
+@games sfx=ding
+One dial even kept track of the four year cycle of the Olympic Games.
+@xray sfx=zap
+In {2005|two thousand and five}, X ray scans revealed faint writing hidden inside the fragments. Part of it reads like a user's manual.
+@lost
+Then the knowledge vanished. Nothing this complex would be built again for more than a thousand years, until the great astronomical clocks of medieval Europe.
+@who
+We still do not know who made it, or how many others there were.
+@end
+Today it sits in a museum in Athens, in pieces. A machine that seems like it should not exist. And yet, there it is.

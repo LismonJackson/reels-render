@@ -1,0 +1,97 @@
+{
+"duration": 95.164,
+"title": "Sharks are older than trees",
+"mood": "wonder",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"splash",
+0.0
+]
+]
+},
+{
+"name": "when",
+"t": 6.702
+},
+{
+"name": "trees",
+"t": 12.666
+},
+{
+"name": "world",
+"t": 20.041
+},
+{
+"name": "dino",
+"t": 25.481,
+"sfx": [
+[
+"boom",
+0.0
+]
+]
+},
+{
+"name": "bone",
+"t": 33.215
+},
+{
+"name": "teeth",
+"t": 43.926,
+"sfx": [
+[
+"pop",
+0.0
+],
+[
+"pop",
+0.3
+],
+[
+"pop",
+0.6
+]
+]
+},
+{
+"name": "sense",
+"t": 51.27,
+"sfx": [
+[
+"zap",
+0.0
+]
+]
+},
+{
+"name": "species",
+"t": 61.719
+},
+{
+"name": "greenland",
+"t": 68.739,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "newton",
+"t": 78.118
+},
+{
+"name": "record",
+"t": 81.333
+},
+{
+"name": "end",
+"t": 85.431
+}
+]
+}

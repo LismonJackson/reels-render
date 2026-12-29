@@ -1,0 +1,137 @@
+name: render
+
+# Renders the finished reels on GitHub's machines, one job per reel (1080x1920, H.264 + AAC).
+#   each MP4 is added to a release as soon as it is finished
+#   a small strip of frames and the measured facts of each file go to the branch "checks"
+# Started by hand (Actions tab, "Run workflow") or by a push that changes .github/run/render.json
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "reel ids separated by spaces (empty = all)"
+        default: ""
+      fps:
+        description: "frames per second"
+        default: "60"
+      tag:
+        description: "release to add the videos to"
+        default: "reels-60fps"
+      fresh:
+        description: "delete that release first and render everything again"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: [".github/run/render.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: true
+
+env:
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+      fps: ${{ steps.p.outputs.fps }}
+      tag: ${{ steps.p.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          IN_IDS: ${{ inputs.ids }}
+          IN_FPS: ${{ inputs.fps }}
+          IN_TAG: ${{ inputs.tag }}
+          IN_FRESH: ${{ inputs.fresh }}
+        run: |
+          python3 - <<'PY'
+          import glob, json, os
+          push = os.environ.get("GITHUB_EVENT_NAME") == "push"
+          req = json.load(open(".github/run/render.json")) if push else {}
+          ids = (req.get("ids", "") if push else os.environ.get("IN_IDS", "")).split()
+          fps = str(req.get("fps", "60") if push else os.environ.get("IN_FPS") or "60")
+          tag = (req.get("tag") if push else os.environ.get("IN_TAG")) or f"reels-{fps}fps"
+          fresh = bool(req.get("fresh")) if push else os.environ.get("IN_FRESH") == "true"
+          if not ids:
+              ids = sorted(os.path.basename(p)[:-3] for p in glob.glob("engine/src/reel/reels/*.ts") if not os.path.basename(p).startswith("_"))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"matrix={json.dumps(ids)}\nfps={fps}\ntag={tag}\nfresh={'1' if fresh else '0'}\n")
+          print(len(ids), "reels |", fps, "fps | release", tag, "| fresh" if fresh else "")
+          PY
+      - name: Release
+        env:
+          TAG: ${{ steps.p.outputs.tag }}
+          FPS: ${{ steps.p.outputs.fps }}
+          FRESH: ${{ steps.p.outputs.fresh }}
+        run: |
+          if [ "$FRESH" = 1 ]; then
+            gh release delete "$TAG" --cleanup-tag -y 2>/dev/null || true
+            git push -q "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" --delete checks 2>/dev/null || true
+            sleep 3
+          fi
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --target "$GITHUB_SHA" --title "Reels, $FPS fps" --notes "Finished reels: 1080x1920, $FPS frames per second, H.264 + AAC. One MP4 is added as each render finishes."
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        id: ${{ fromJson(needs.plan.outputs.matrix) }}
+    env:
+      TAG: ${{ needs.plan.outputs.tag }}
+      FPS: ${{ needs.plan.outputs.fps }}
+      ID: ${{ matrix.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Already in the release?
+        id: have
+        run: |
+          if gh release view "$TAG" --json assets --jq '.assets[].name' | grep -qx "$ID.mp4"; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "$ID.mp4 is already in $TAG"; fi
+      - uses: actions/setup-node@v4
+        if: steps.have.outputs.skip != '1'
+        with:
+          node-version: 22
+      - name: ffmpeg
+        if: steps.have.outputs.skip != '1'
+        run: sudo apt-get update -y >/dev/null && sudo apt-get install -y ffmpeg >/dev/null
+      - name: Render
+        if: steps.have.outputs.skip != '1'
+        run: |
+          t0=$(date +%s)
+          bash tools/cloud_render.sh render "$ID"
+          echo "SECS=$(( $(date +%s) - t0 ))" >> "$GITHUB_ENV"
+      - name: Add the MP4 to the release
+        if: steps.have.outputs.skip != '1'
+        run: |
+          test -f "out/final/$ID.mp4" || { tail -40 "logs/$ID.log"; exit 1; }
+          gh release upload "$TAG" "out/final/$ID.mp4" --clobber
+      - name: Frames and facts for checking
+        if: always() && steps.have.outputs.skip != '1'
+        run: |
+          set +e
+          mkdir -p /tmp/res
+          f="out/final/$ID.mp4"
+          {
+            echo "reel $ID | commit $GITHUB_SHA | run $GITHUB_RUN_NUMBER | ${SECS:-?} s on $(nproc) cores"
+            if [ -f "$f" ]; then
+              grep RESULT "logs/$ID.log" | tail -1
+              total=$(ffprobe -v error -count_packets -select_streams v:0 -show_entries stream=nb_read_packets -of csv=p=0 "$f")
+              kept=$(ffmpeg -nostdin -hide_banner -i "$f" -an -vf mpdecimate -f null - 2>&1 | grep -o 'frame= *[0-9]*' | tail -1 | grep -o '[0-9]*')
+              echo "frames: $total in the file, $kept differ from the frame before"
+              d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+              ffmpeg -nostdin -v error -y -i "$f" -vf "fps=12/$d,scale=360:640,tile=6x2" -frames:v 1 -q:v 4 "/tmp/res/$ID.jpg" || true
+            else
+              echo "NO VIDEO"; tail -c 3000 "logs/$ID.log" 2>/dev/null || true; tail -c 1500 logs/_smoke.log 2>/dev/null || true
+            fi
+          } > "/tmp/res/$ID.txt" 2>&1
+          cat "/tmp/res/$ID.txt"
+          bash tools/ci_publish.sh checks /tmp/res "Check of $ID, run $GITHUB_RUN_NUMBER"

@@ -1,0 +1,1320 @@
+[
+{
+"word": "On",
+"start": 0.35,
+"end": 0.47
+},
+{
+"word": "a",
+"start": 0.47,
+"end": 0.5
+},
+{
+"word": "summer",
+"start": 0.5,
+"end": 0.84
+},
+{
+"word": "morning",
+"start": 0.84,
+"end": 1.27
+},
+{
+"word": "in",
+"start": 1.27,
+"end": 1.37
+},
+{
+"word": "1908,",
+"start": 1.37,
+"end": 2.31
+},
+{
+"word": "the",
+"start": 2.54,
+"end": 2.64
+},
+{
+"word": "sky",
+"start": 2.64,
+"end": 3.15
+},
+{
+"word": "above",
+"start": 3.15,
+"end": 3.41
+},
+{
+"word": "Siberia",
+"start": 3.41,
+"end": 4.12
+},
+{
+"word": "exploded.",
+"start": 4.12,
+"end": 4.94,
+"eos": true
+},
+{
+"word": "And",
+"start": 5.289,
+"end": 5.409
+},
+{
+"word": "it",
+"start": 5.409,
+"end": 5.479
+},
+{
+"word": "left",
+"start": 5.479,
+"end": 5.789
+},
+{
+"word": "no",
+"start": 5.789,
+"end": 5.989
+},
+{
+"word": "crater.",
+"start": 5.989,
+"end": 6.559,
+"eos": true
+},
+{
+"word": "It",
+"start": 6.906,
+"end": 7.006
+},
+{
+"word": "happened",
+"start": 7.006,
+"end": 7.476
+},
+{
+"word": "over",
+"start": 7.476,
+"end": 7.676
+},
+{
+"word": "the",
+"start": 7.676,
+"end": 7.786
+},
+{
+"word": "Tunguska",
+"start": 7.786,
+"end": 8.406
+},
+{
+"word": "river,",
+"start": 8.406,
+"end": 8.956
+},
+{
+"word": "in",
+"start": 9.226,
+"end": 9.376
+},
+{
+"word": "one",
+"start": 9.376,
+"end": 9.516
+},
+{
+"word": "of",
+"start": 9.516,
+"end": 9.596
+},
+{
+"word": "the",
+"start": 9.596,
+"end": 9.776
+},
+{
+"word": "emptiest",
+"start": 9.776,
+"end": 10.356
+},
+{
+"word": "places",
+"start": 10.356,
+"end": 10.906
+},
+{
+"word": "on",
+"start": 10.906,
+"end": 11.076
+},
+{
+"word": "Earth.",
+"start": 11.076,
+"end": 11.566,
+"eos": true
+},
+{
+"word": "A",
+"start": 11.92,
+"end": 11.97
+},
+{
+"word": "little",
+"start": 11.97,
+"end": 12.29
+},
+{
+"word": "after",
+"start": 12.29,
+"end": 12.57
+},
+{
+"word": "seven",
+"start": 12.57,
+"end": 12.95
+},
+{
+"word": "in",
+"start": 12.95,
+"end": 13.04
+},
+{
+"word": "the",
+"start": 13.04,
+"end": 13.11
+},
+{
+"word": "morning,",
+"start": 13.11,
+"end": 13.64
+},
+{
+"word": "a",
+"start": 13.88,
+"end": 13.94
+},
+{
+"word": "fireball",
+"start": 13.94,
+"end": 14.62
+},
+{
+"word": "crossed",
+"start": 14.62,
+"end": 14.99
+},
+{
+"word": "the",
+"start": 14.99,
+"end": 15.07
+},
+{
+"word": "sky.",
+"start": 15.07,
+"end": 15.66,
+"eos": true
+},
+{
+"word": "Then",
+"start": 16.013,
+"end": 16.263
+},
+{
+"word": "came",
+"start": 16.263,
+"end": 16.543
+},
+{
+"word": "a",
+"start": 16.543,
+"end": 16.573
+},
+{
+"word": "flash,",
+"start": 16.573,
+"end": 17.263
+},
+{
+"word": "and",
+"start": 17.463,
+"end": 17.613
+},
+{
+"word": "a",
+"start": 17.613,
+"end": 17.653
+},
+{
+"word": "blast",
+"start": 17.653,
+"end": 18.233
+},
+{
+"word": "estimated",
+"start": 18.233,
+"end": 18.913
+},
+{
+"word": "at",
+"start": 18.913,
+"end": 19.043
+},
+{
+"word": "ten",
+"start": 19.043,
+"end": 19.393
+},
+{
+"word": "to",
+"start": 19.393,
+"end": 19.473
+},
+{
+"word": "fifteen",
+"start": 19.473,
+"end": 19.913
+},
+{
+"word": "megatons.",
+"start": 19.913,
+"end": 20.573,
+"eos": true
+},
+{
+"word": "That",
+"start": 20.924,
+"end": 21.104
+},
+{
+"word": "is",
+"start": 21.104,
+"end": 21.244
+},
+{
+"word": "hundreds",
+"start": 21.244,
+"end": 21.704
+},
+{
+"word": "of",
+"start": 21.704,
+"end": 21.774
+},
+{
+"word": "times",
+"start": 21.774,
+"end": 22.314
+},
+{
+"word": "the",
+"start": 22.314,
+"end": 22.394
+},
+{
+"word": "bomb",
+"start": 22.394,
+"end": 22.834
+},
+{
+"word": "dropped",
+"start": 22.834,
+"end": 23.254
+},
+{
+"word": "on",
+"start": 23.254,
+"end": 23.344
+},
+{
+"word": "Hiroshima.",
+"start": 23.344,
+"end": 24.084,
+"eos": true
+},
+{
+"word": "Across",
+"start": 24.437,
+"end": 24.867
+},
+{
+"word": "more",
+"start": 24.867,
+"end": 25.137
+},
+{
+"word": "than",
+"start": 25.137,
+"end": 25.337
+},
+{
+"word": "two",
+"start": 25.337,
+"end": 25.617
+},
+{
+"word": "thousand",
+"start": 25.617,
+"end": 26.177
+},
+{
+"word": "square",
+"start": 26.177,
+"end": 26.527
+},
+{
+"word": "kilometres",
+"start": 26.527,
+"end": 27.227
+},
+{
+"word": "of",
+"start": 27.227,
+"end": 27.307
+},
+{
+"word": "forest,",
+"start": 27.307,
+"end": 27.957
+},
+{
+"word": "millions",
+"start": 28.277,
+"end": 28.827
+},
+{
+"word": "of",
+"start": 28.827,
+"end": 28.917
+},
+{
+"word": "trees",
+"start": 28.917,
+"end": 29.487
+},
+{
+"word": "were",
+"start": 29.487,
+"end": 29.607
+},
+{
+"word": "knocked",
+"start": 29.607,
+"end": 30.007
+},
+{
+"word": "flat,",
+"start": 30.007,
+"end": 30.517
+},
+{
+"word": "all",
+"start": 30.777,
+"end": 31.087
+},
+{
+"word": "pointing",
+"start": 31.087,
+"end": 31.577
+},
+{
+"word": "away",
+"start": 31.577,
+"end": 31.937
+},
+{
+"word": "from",
+"start": 31.937,
+"end": 32.137
+},
+{
+"word": "the",
+"start": 32.137,
+"end": 32.207
+},
+{
+"word": "centre.",
+"start": 32.207,
+"end": 32.787,
+"eos": true
+},
+{
+"word": "Windows",
+"start": 33.136,
+"end": 33.546
+},
+{
+"word": "shattered",
+"start": 33.546,
+"end": 34.036
+},
+{
+"word": "almost",
+"start": 34.036,
+"end": 34.516
+},
+{
+"word": "two",
+"start": 34.516,
+"end": 34.756
+},
+{
+"word": "hundred",
+"start": 34.756,
+"end": 35.096
+},
+{
+"word": "kilometres",
+"start": 35.096,
+"end": 35.686
+},
+{
+"word": "away.",
+"start": 35.686,
+"end": 36.146,
+"eos": true
+},
+{
+"word": "The",
+"start": 36.492,
+"end": 36.572
+},
+{
+"word": "heat",
+"start": 36.572,
+"end": 36.762
+},
+{
+"word": "was",
+"start": 36.762,
+"end": 36.962
+},
+{
+"word": "felt",
+"start": 36.962,
+"end": 37.242
+},
+{
+"word": "at",
+"start": 37.242,
+"end": 37.412
+},
+{
+"word": "eighty.",
+"start": 37.412,
+"end": 37.872,
+"eos": true
+},
+{
+"word": "The",
+"start": 38.219,
+"end": 38.289
+},
+{
+"word": "region",
+"start": 38.289,
+"end": 38.779
+},
+{
+"word": "was",
+"start": 38.779,
+"end": 38.909
+},
+{
+"word": "so",
+"start": 38.909,
+"end": 39.249
+},
+{
+"word": "remote",
+"start": 39.249,
+"end": 39.839
+},
+{
+"word": "that",
+"start": 39.839,
+"end": 40.069
+},
+{
+"word": "only",
+"start": 40.069,
+"end": 40.459
+},
+{
+"word": "a",
+"start": 40.459,
+"end": 40.499
+},
+{
+"word": "few",
+"start": 40.499,
+"end": 40.749
+},
+{
+"word": "people",
+"start": 40.749,
+"end": 41.139
+},
+{
+"word": "are",
+"start": 41.139,
+"end": 41.259
+},
+{
+"word": "known",
+"start": 41.259,
+"end": 41.579
+},
+{
+"word": "to",
+"start": 41.579,
+"end": 41.679
+},
+{
+"word": "have",
+"start": 41.679,
+"end": 41.919
+},
+{
+"word": "died.",
+"start": 41.919,
+"end": 42.439,
+"eos": true
+},
+{
+"word": "At",
+"start": 42.792,
+"end": 42.912
+},
+{
+"word": "least",
+"start": 42.912,
+"end": 43.172
+},
+{
+"word": "three,",
+"start": 43.172,
+"end": 43.572
+},
+{
+"word": "all",
+"start": 43.572,
+"end": 43.892
+},
+{
+"word": "of",
+"start": 43.892,
+"end": 43.972
+},
+{
+"word": "them",
+"start": 43.972,
+"end": 44.132
+},
+{
+"word": "local",
+"start": 44.132,
+"end": 44.562
+},
+{
+"word": "Evenk",
+"start": 44.562,
+"end": 45.002
+},
+{
+"word": "people.",
+"start": 45.002,
+"end": 45.442,
+"eos": true
+},
+{
+"word": "For",
+"start": 45.793,
+"end": 45.913
+},
+{
+"word": "several",
+"start": 45.913,
+"end": 46.343
+},
+{
+"word": "nights",
+"start": 46.343,
+"end": 46.643
+},
+{
+"word": "afterwards,",
+"start": 46.643,
+"end": 47.393
+},
+{
+"word": "skies",
+"start": 47.623,
+"end": 48.233
+},
+{
+"word": "across",
+"start": 48.233,
+"end": 48.613
+},
+{
+"word": "Europe",
+"start": 48.613,
+"end": 49.063
+},
+{
+"word": "and",
+"start": 49.063,
+"end": 49.173
+},
+{
+"word": "western",
+"start": 49.173,
+"end": 49.603
+},
+{
+"word": "Asia",
+"start": 49.603,
+"end": 49.983
+},
+{
+"word": "stayed",
+"start": 49.983,
+"end": 50.363
+},
+{
+"word": "strangely",
+"start": 50.363,
+"end": 51.063
+},
+{
+"word": "bright.",
+"start": 51.063,
+"end": 51.573,
+"eos": true
+},
+{
+"word": "And",
+"start": 51.926,
+"end": 52.046
+},
+{
+"word": "then,",
+"start": 52.046,
+"end": 52.246
+},
+{
+"word": "almost",
+"start": 52.246,
+"end": 52.786
+},
+{
+"word": "nothing",
+"start": 52.786,
+"end": 53.106
+},
+{
+"word": "happened.",
+"start": 53.106,
+"end": 53.696,
+"eos": true
+},
+{
+"word": "No",
+"start": 54.045,
+"end": 54.295
+},
+{
+"word": "scientist",
+"start": 54.295,
+"end": 54.925
+},
+{
+"word": "reached",
+"start": 54.925,
+"end": 55.205
+},
+{
+"word": "the",
+"start": 55.205,
+"end": 55.275
+},
+{
+"word": "site",
+"start": 55.275,
+"end": 55.595
+},
+{
+"word": "for",
+"start": 55.595,
+"end": 55.745
+},
+{
+"word": "nineteen",
+"start": 55.745,
+"end": 56.305
+},
+{
+"word": "years.",
+"start": 56.305,
+"end": 56.845,
+"eos": true
+},
+{
+"word": "In",
+"start": 57.196,
+"end": 57.316
+},
+{
+"word": "1927,",
+"start": 57.316,
+"end": 58.636
+},
+{
+"word": "Leonid",
+"start": 58.926,
+"end": 59.416
+},
+{
+"word": "Kulik",
+"start": 59.416,
+"end": 59.886
+},
+{
+"word": "finally",
+"start": 59.886,
+"end": 60.536
+},
+{
+"word": "led",
+"start": 60.536,
+"end": 60.756
+},
+{
+"word": "an",
+"start": 60.756,
+"end": 60.856
+},
+{
+"word": "expedition",
+"start": 60.856,
+"end": 61.646
+},
+{
+"word": "into",
+"start": 61.646,
+"end": 61.826
+},
+{
+"word": "the",
+"start": 61.826,
+"end": 61.926
+},
+{
+"word": "forest,",
+"start": 61.926,
+"end": 62.636
+},
+{
+"word": "expecting",
+"start": 62.936,
+"end": 63.566
+},
+{
+"word": "to",
+"start": 63.566,
+"end": 63.666
+},
+{
+"word": "find",
+"start": 63.666,
+"end": 64.046
+},
+{
+"word": "a",
+"start": 64.046,
+"end": 64.096
+},
+{
+"word": "giant",
+"start": 64.096,
+"end": 64.676
+},
+{
+"word": "crater.",
+"start": 64.676,
+"end": 65.236,
+"eos": true
+},
+{
+"word": "Instead,",
+"start": 65.59,
+"end": 66.13
+},
+{
+"word": "at",
+"start": 66.13,
+"end": 66.23
+},
+{
+"word": "the",
+"start": 66.23,
+"end": 66.31
+},
+{
+"word": "very",
+"start": 66.31,
+"end": 66.59
+},
+{
+"word": "centre,",
+"start": 66.59,
+"end": 67.13
+},
+{
+"word": "he",
+"start": 67.3,
+"end": 67.4
+},
+{
+"word": "found",
+"start": 67.4,
+"end": 67.73
+},
+{
+"word": "trees",
+"start": 67.73,
+"end": 68.08
+},
+{
+"word": "still",
+"start": 68.08,
+"end": 68.34
+},
+{
+"word": "standing.",
+"start": 68.34,
+"end": 68.95,
+"eos": true
+},
+{
+"word": "Scorched,",
+"start": 69.296,
+"end": 69.856
+},
+{
+"word": "stripped",
+"start": 69.856,
+"end": 70.246
+},
+{
+"word": "of",
+"start": 70.246,
+"end": 70.316
+},
+{
+"word": "their",
+"start": 70.316,
+"end": 70.436
+},
+{
+"word": "branches,",
+"start": 70.436,
+"end": 71.056
+},
+{
+"word": "but",
+"start": 71.056,
+"end": 71.226
+},
+{
+"word": "upright.",
+"start": 71.226,
+"end": 71.726,
+"eos": true
+},
+{
+"word": "The",
+"start": 72.074,
+"end": 72.194
+},
+{
+"word": "explanation",
+"start": 72.194,
+"end": 72.964
+},
+{
+"word": "is",
+"start": 72.964,
+"end": 73.264
+},
+{
+"word": "that",
+"start": 73.264,
+"end": 73.474
+},
+{
+"word": "nothing",
+"start": 73.474,
+"end": 73.924
+},
+{
+"word": "hit",
+"start": 73.924,
+"end": 74.134
+},
+{
+"word": "the",
+"start": 74.134,
+"end": 74.224
+},
+{
+"word": "ground.",
+"start": 74.224,
+"end": 74.784,
+"eos": true
+},
+{
+"word": "A",
+"start": 75.134,
+"end": 75.194
+},
+{
+"word": "space",
+"start": 75.194,
+"end": 75.644
+},
+{
+"word": "rock,",
+"start": 75.644,
+"end": 76.104
+},
+{
+"word": "perhaps",
+"start": 76.104,
+"end": 76.564
+},
+{
+"word": "fifty",
+"start": 76.564,
+"end": 77.004
+},
+{
+"word": "or",
+"start": 77.004,
+"end": 77.124
+},
+{
+"word": "sixty",
+"start": 77.124,
+"end": 77.564
+},
+{
+"word": "metres",
+"start": 77.564,
+"end": 77.944
+},
+{
+"word": "wide,",
+"start": 77.944,
+"end": 78.474
+},
+{
+"word": "blew",
+"start": 78.754,
+"end": 79.034
+},
+{
+"word": "apart",
+"start": 79.034,
+"end": 79.454
+},
+{
+"word": "several",
+"start": 79.454,
+"end": 79.884
+},
+{
+"word": "kilometres",
+"start": 79.884,
+"end": 80.514
+},
+{
+"word": "up.",
+"start": 80.514,
+"end": 80.834,
+"eos": true
+},
+{
+"word": "Directly",
+"start": 81.189,
+"end": 81.649
+},
+{
+"word": "below,",
+"start": 81.649,
+"end": 82.189
+},
+{
+"word": "the",
+"start": 82.189,
+"end": 82.299
+},
+{
+"word": "blast",
+"start": 82.299,
+"end": 82.719
+},
+{
+"word": "came",
+"start": 82.719,
+"end": 82.929
+},
+{
+"word": "straight",
+"start": 82.929,
+"end": 83.369
+},
+{
+"word": "down,",
+"start": 83.369,
+"end": 83.839
+},
+{
+"word": "and",
+"start": 83.839,
+"end": 84.029
+},
+{
+"word": "snapped",
+"start": 84.029,
+"end": 84.449
+},
+{
+"word": "the",
+"start": 84.449,
+"end": 84.519
+},
+{
+"word": "branches",
+"start": 84.519,
+"end": 85.029
+},
+{
+"word": "off.",
+"start": 85.029,
+"end": 85.419,
+"eos": true
+},
+{
+"word": "Further",
+"start": 85.772,
+"end": 86.162
+},
+{
+"word": "out,",
+"start": 86.162,
+"end": 86.412
+},
+{
+"word": "it",
+"start": 86.412,
+"end": 86.572
+},
+{
+"word": "struck",
+"start": 86.572,
+"end": 86.922
+},
+{
+"word": "at",
+"start": 86.922,
+"end": 87.032
+},
+{
+"word": "an",
+"start": 87.032,
+"end": 87.142
+},
+{
+"word": "angle,",
+"start": 87.142,
+"end": 87.612
+},
+{
+"word": "and",
+"start": 87.612,
+"end": 87.762
+},
+{
+"word": "flattened",
+"start": 87.762,
+"end": 88.192
+},
+{
+"word": "the",
+"start": 88.192,
+"end": 88.252
+},
+{
+"word": "forest.",
+"start": 88.252,
+"end": 88.912,
+"eos": true
+},
+{
+"word": "No",
+"start": 89.262,
+"end": 89.512
+},
+{
+"word": "piece",
+"start": 89.512,
+"end": 89.822
+},
+{
+"word": "of",
+"start": 89.822,
+"end": 89.902
+},
+{
+"word": "the",
+"start": 89.902,
+"end": 90.032
+},
+{
+"word": "object",
+"start": 90.032,
+"end": 90.652
+},
+{
+"word": "has",
+"start": 90.652,
+"end": 90.972
+},
+{
+"word": "ever",
+"start": 90.972,
+"end": 91.222
+},
+{
+"word": "been",
+"start": 91.222,
+"end": 91.422
+},
+{
+"word": "formally",
+"start": 91.422,
+"end": 92.082
+},
+{
+"word": "identified.",
+"start": 92.082,
+"end": 93.022,
+"eos": true
+},
+{
+"word": "It",
+"start": 93.374,
+"end": 93.474
+},
+{
+"word": "remains",
+"start": 93.474,
+"end": 94.034
+},
+{
+"word": "the",
+"start": 94.034,
+"end": 94.114
+},
+{
+"word": "largest",
+"start": 94.114,
+"end": 94.864
+},
+{
+"word": "impact",
+"start": 94.864,
+"end": 95.544
+},
+{
+"word": "event",
+"start": 95.544,
+"end": 95.964
+},
+{
+"word": "in",
+"start": 95.964,
+"end": 96.094
+},
+{
+"word": "recorded",
+"start": 96.094,
+"end": 96.594
+},
+{
+"word": "history,",
+"start": 96.594,
+"end": 97.214
+},
+{
+"word": "and",
+"start": 97.564,
+"end": 97.704
+},
+{
+"word": "it",
+"start": 97.704,
+"end": 97.774
+},
+{
+"word": "happened",
+"start": 97.774,
+"end": 98.284
+},
+{
+"word": "where",
+"start": 98.284,
+"end": 98.504
+},
+{
+"word": "almost",
+"start": 98.504,
+"end": 99.024
+},
+{
+"word": "no",
+"start": 99.024,
+"end": 99.284
+},
+{
+"word": "one",
+"start": 99.284,
+"end": 99.584
+},
+{
+"word": "was",
+"start": 99.584,
+"end": 99.834
+},
+{
+"word": "there",
+"start": 99.834,
+"end": 100.014
+},
+{
+"word": "to",
+"start": 100.014,
+"end": 100.124
+},
+{
+"word": "see",
+"start": 100.124,
+"end": 100.434
+},
+{
+"word": "it.",
+"start": 100.434,
+"end": 100.644,
+"eos": true
+}
+]

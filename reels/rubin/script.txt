@@ -1,0 +1,33 @@
+# title: The camera that films the whole sky
+# mood: wonder
+# source: https://en.wikipedia.org/wiki/Vera_C._Rubin_Observatory
+# source: https://rubinobservatory.org/explore/how-rubin-works/technology/camera
+# source: https://www6.slac.stanford.edu/news/2020-09-08-sensors-worlds-largest-digital-camera-snap-first-3200-megapixel-images-slac
+@hook sfx=riser
+On a mountain in Chile, there is a camera with three thousand two hundred megapixels. And it is making a movie of the entire sky.
+@where
+The Vera Rubin Observatory sits on a peak nearly twenty seven hundred metres up, under some of the darkest skies on Earth.
+@camera sfx=ding
+Its camera is the largest ever built. It is about the size of a small car.
+@mirror
+It looks through a mirror more than eight metres wide.
+@moons
+Each picture covers a patch of sky as big as forty full Moons.
+@screens
+To show a single image at full size, you would need almost four hundred ultra high definition TV screens.
+@scan sfx=whoosh
+Night after night, it takes a picture, then swings to the next patch of sky. Every few nights, it has photographed the entire southern sky. Then it starts again.
+@movie
+It will do that for ten years. The result is not a photograph. It is a time lapse of the universe.
+@alerts sfx=pop,pop+0.25,pop+0.5
+Anything that moves, flashes or explodes gets flagged. Up to ten million alerts, every night.
+@first
+When its first images were released in June {2025|twenty twenty five}, they revealed more than two thousand asteroids nobody had ever seen.
+@start
+In the middle of {2026|twenty twenty six}, the full ten year survey began.
+@totals
+By the end, it should catalogue about twenty billion galaxies. More than two for every person on Earth.
+@vera
+It is named for Vera Rubin, the astronomer whose studies of spinning galaxies helped reveal that most of the universe is invisible dark matter.
+@end
+She showed us that most of the universe is missing. Now this camera is going to look for it. Every night, for a decade.

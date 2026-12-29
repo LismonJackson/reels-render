@@ -1,0 +1,1250 @@
+[
+{
+"word": "On",
+"start": 0.35,
+"end": 0.53
+},
+{
+"word": "Christmas",
+"start": 0.53,
+"end": 1.03
+},
+{
+"word": "Eve,",
+"start": 1.03,
+"end": 1.5
+},
+{
+"word": "1914,",
+"start": 1.61,
+"end": 2.8
+},
+{
+"word": "soldiers",
+"start": 3.11,
+"end": 3.8
+},
+{
+"word": "on",
+"start": 3.8,
+"end": 3.94
+},
+{
+"word": "the",
+"start": 3.94,
+"end": 4.0
+},
+{
+"word": "Western",
+"start": 4.0,
+"end": 4.47
+},
+{
+"word": "Front",
+"start": 4.47,
+"end": 4.83
+},
+{
+"word": "heard",
+"start": 4.83,
+"end": 5.2
+},
+{
+"word": "something",
+"start": 5.2,
+"end": 5.61
+},
+{
+"word": "strange",
+"start": 5.61,
+"end": 6.3
+},
+{
+"word": "coming",
+"start": 6.3,
+"end": 6.71
+},
+{
+"word": "from",
+"start": 6.71,
+"end": 6.89
+},
+{
+"word": "the",
+"start": 6.89,
+"end": 7.02
+},
+{
+"word": "enemy",
+"start": 7.02,
+"end": 7.38
+},
+{
+"word": "trenches.",
+"start": 7.38,
+"end": 8.1,
+"eos": true
+},
+{
+"word": "Singing.",
+"start": 8.446,
+"end": 9.076,
+"eos": true
+},
+{
+"word": "The",
+"start": 9.431,
+"end": 9.511
+},
+{
+"word": "war",
+"start": 9.511,
+"end": 9.791
+},
+{
+"word": "was",
+"start": 9.791,
+"end": 10.011
+},
+{
+"word": "five",
+"start": 10.011,
+"end": 10.311
+},
+{
+"word": "months",
+"start": 10.311,
+"end": 10.621
+},
+{
+"word": "old.",
+"start": 10.621,
+"end": 11.011,
+"eos": true
+},
+{
+"word": "Two",
+"start": 11.357,
+"end": 11.598
+},
+{
+"word": "armies",
+"start": 11.598,
+"end": 12.107
+},
+{
+"word": "faced",
+"start": 12.107,
+"end": 12.477
+},
+{
+"word": "each",
+"start": 12.477,
+"end": 12.668
+},
+{
+"word": "other",
+"start": 12.668,
+"end": 12.938
+},
+{
+"word": "across",
+"start": 12.938,
+"end": 13.307
+},
+{
+"word": "a",
+"start": 13.307,
+"end": 13.357
+},
+{
+"word": "strip",
+"start": 13.357,
+"end": 13.758
+},
+{
+"word": "of",
+"start": 13.758,
+"end": 13.848
+},
+{
+"word": "frozen",
+"start": 13.848,
+"end": 14.377
+},
+{
+"word": "mud",
+"start": 14.377,
+"end": 14.797
+},
+{
+"word": "they",
+"start": 14.797,
+"end": 15.088
+},
+{
+"word": "called",
+"start": 15.088,
+"end": 15.418
+},
+{
+"word": "no",
+"start": 15.418,
+"end": 15.707
+},
+{
+"word": "man's",
+"start": 15.707,
+"end": 16.148
+},
+{
+"word": "land.",
+"start": 16.148,
+"end": 16.648,
+"eos": true
+},
+{
+"word": "Then,",
+"start": 16.999,
+"end": 17.229
+},
+{
+"word": "along",
+"start": 17.229,
+"end": 17.549
+},
+{
+"word": "the",
+"start": 17.549,
+"end": 17.619
+},
+{
+"word": "German",
+"start": 17.619,
+"end": 18.019
+},
+{
+"word": "lines,",
+"start": 18.019,
+"end": 18.559
+},
+{
+"word": "lights",
+"start": 18.679,
+"end": 19.079
+},
+{
+"word": "appeared.",
+"start": 19.079,
+"end": 19.599,
+"eos": true
+},
+{
+"word": "Candles,",
+"start": 19.951,
+"end": 20.541
+},
+{
+"word": "and",
+"start": 20.541,
+"end": 20.671
+},
+{
+"word": "small",
+"start": 20.671,
+"end": 21.091
+},
+{
+"word": "Christmas",
+"start": 21.091,
+"end": 21.561
+},
+{
+"word": "trees,",
+"start": 21.561,
+"end": 22.131
+},
+{
+"word": "set",
+"start": 22.351,
+"end": 22.591
+},
+{
+"word": "on",
+"start": 22.591,
+"end": 22.761
+},
+{
+"word": "top",
+"start": 22.761,
+"end": 23.061
+},
+{
+"word": "of",
+"start": 23.061,
+"end": 23.131
+},
+{
+"word": "the",
+"start": 23.131,
+"end": 23.211
+},
+{
+"word": "trenches.",
+"start": 23.211,
+"end": 23.861,
+"eos": true
+},
+{
+"word": "The",
+"start": 24.21,
+"end": 24.3
+},
+{
+"word": "Germans",
+"start": 24.3,
+"end": 24.74
+},
+{
+"word": "sang",
+"start": 24.74,
+"end": 25.02
+},
+{
+"word": "carols.",
+"start": 25.02,
+"end": 25.64,
+"eos": true
+},
+{
+"word": "The",
+"start": 25.994,
+"end": 26.064
+},
+{
+"word": "British",
+"start": 26.064,
+"end": 26.394
+},
+{
+"word": "answered",
+"start": 26.394,
+"end": 26.834
+},
+{
+"word": "with",
+"start": 26.834,
+"end": 27.004
+},
+{
+"word": "carols",
+"start": 27.004,
+"end": 27.494
+},
+{
+"word": "of",
+"start": 27.494,
+"end": 27.574
+},
+{
+"word": "their",
+"start": 27.574,
+"end": 27.774
+},
+{
+"word": "own.",
+"start": 27.774,
+"end": 28.074,
+"eos": true
+},
+{
+"word": "Then",
+"start": 28.425,
+"end": 28.635
+},
+{
+"word": "came",
+"start": 28.635,
+"end": 28.935
+},
+{
+"word": "voices,",
+"start": 28.935,
+"end": 29.585
+},
+{
+"word": "calling",
+"start": 29.585,
+"end": 30.025
+},
+{
+"word": "across",
+"start": 30.025,
+"end": 30.365
+},
+{
+"word": "the",
+"start": 30.365,
+"end": 30.455
+},
+{
+"word": "dark.",
+"start": 30.455,
+"end": 30.905,
+"eos": true
+},
+{
+"word": "Merry",
+"start": 31.252,
+"end": 31.542
+},
+{
+"word": "Christmas,",
+"start": 31.542,
+"end": 32.042
+},
+{
+"word": "Englishmen.",
+"start": 32.042,
+"end": 32.832,
+"eos": true
+},
+{
+"word": "In",
+"start": 33.182,
+"end": 33.282
+},
+{
+"word": "the",
+"start": 33.282,
+"end": 33.352
+},
+{
+"word": "morning,",
+"start": 33.352,
+"end": 33.902
+},
+{
+"word": "men",
+"start": 33.902,
+"end": 34.162
+},
+{
+"word": "on",
+"start": 34.162,
+"end": 34.342
+},
+{
+"word": "both",
+"start": 34.342,
+"end": 34.612
+},
+{
+"word": "sides",
+"start": 34.612,
+"end": 35.152
+},
+{
+"word": "did",
+"start": 35.152,
+"end": 35.322
+},
+{
+"word": "the",
+"start": 35.322,
+"end": 35.472
+},
+{
+"word": "unthinkable.",
+"start": 35.472,
+"end": 36.242,
+"eos": true
+},
+{
+"word": "They",
+"start": 36.593,
+"end": 36.723
+},
+{
+"word": "climbed",
+"start": 36.723,
+"end": 37.233
+},
+{
+"word": "out",
+"start": 37.233,
+"end": 37.333
+},
+{
+"word": "of",
+"start": 37.333,
+"end": 37.413
+},
+{
+"word": "their",
+"start": 37.413,
+"end": 37.573
+},
+{
+"word": "trenches,",
+"start": 37.573,
+"end": 38.323
+},
+{
+"word": "unarmed,",
+"start": 38.493,
+"end": 39.183
+},
+{
+"word": "and",
+"start": 39.183,
+"end": 39.333
+},
+{
+"word": "walked",
+"start": 39.333,
+"end": 39.653
+},
+{
+"word": "toward",
+"start": 39.653,
+"end": 39.993
+},
+{
+"word": "each",
+"start": 39.993,
+"end": 40.183
+},
+{
+"word": "other.",
+"start": 40.183,
+"end": 40.513,
+"eos": true
+},
+{
+"word": "They",
+"start": 40.865,
+"end": 41.025
+},
+{
+"word": "shook",
+"start": 41.025,
+"end": 41.325
+},
+{
+"word": "hands.",
+"start": 41.325,
+"end": 41.865,
+"eos": true
+},
+{
+"word": "They",
+"start": 42.216,
+"end": 42.316
+},
+{
+"word": "swapped",
+"start": 42.316,
+"end": 42.666
+},
+{
+"word": "food,",
+"start": 42.666,
+"end": 43.096
+},
+{
+"word": "tobacco,",
+"start": 43.096,
+"end": 43.616
+},
+{
+"word": "buttons,",
+"start": 43.616,
+"end": 44.046
+},
+{
+"word": "and",
+"start": 44.046,
+"end": 44.136
+},
+{
+"word": "hats.",
+"start": 44.136,
+"end": 44.666,
+"eos": true
+},
+{
+"word": "They",
+"start": 45.015,
+"end": 45.145
+},
+{
+"word": "also",
+"start": 45.145,
+"end": 45.555
+},
+{
+"word": "used",
+"start": 45.555,
+"end": 45.815
+},
+{
+"word": "the",
+"start": 45.815,
+"end": 45.885
+},
+{
+"word": "quiet",
+"start": 45.885,
+"end": 46.295
+},
+{
+"word": "to",
+"start": 46.295,
+"end": 46.385
+},
+{
+"word": "bury",
+"start": 46.385,
+"end": 46.755
+},
+{
+"word": "their",
+"start": 46.755,
+"end": 46.915
+},
+{
+"word": "dead.",
+"start": 46.915,
+"end": 47.375,
+"eos": true
+},
+{
+"word": "In",
+"start": 47.723,
+"end": 47.853
+},
+{
+"word": "some",
+"start": 47.853,
+"end": 48.143
+},
+{
+"word": "places,",
+"start": 48.143,
+"end": 48.783
+},
+{
+"word": "the",
+"start": 48.893,
+"end": 48.993
+},
+{
+"word": "two",
+"start": 48.993,
+"end": 49.253
+},
+{
+"word": "sides",
+"start": 49.253,
+"end": 49.713
+},
+{
+"word": "held",
+"start": 49.713,
+"end": 49.973
+},
+{
+"word": "services",
+"start": 49.973,
+"end": 50.553
+},
+{
+"word": "together.",
+"start": 50.553,
+"end": 51.063,
+"eos": true
+},
+{
+"word": "It",
+"start": 51.415,
+"end": 51.485
+},
+{
+"word": "was",
+"start": 51.485,
+"end": 51.615
+},
+{
+"word": "not",
+"start": 51.615,
+"end": 51.855
+},
+{
+"word": "one",
+"start": 51.855,
+"end": 52.045
+},
+{
+"word": "truce,",
+"start": 52.045,
+"end": 52.475
+},
+{
+"word": "but",
+"start": 52.475,
+"end": 52.615
+},
+{
+"word": "many.",
+"start": 52.615,
+"end": 53.075,
+"eos": true
+},
+{
+"word": "Around",
+"start": 53.421,
+"end": 53.731
+},
+{
+"word": "100,000",
+"start": 53.731,
+"end": 54.831
+},
+{
+"word": "British",
+"start": 54.831,
+"end": 55.291
+},
+{
+"word": "and",
+"start": 55.291,
+"end": 55.481
+},
+{
+"word": "German",
+"start": 55.481,
+"end": 55.891
+},
+{
+"word": "soldiers",
+"start": 55.891,
+"end": 56.511
+},
+{
+"word": "took",
+"start": 56.511,
+"end": 56.721
+},
+{
+"word": "part.",
+"start": 56.721,
+"end": 57.211,
+"eos": true
+},
+{
+"word": "And",
+"start": 57.562,
+"end": 57.702
+},
+{
+"word": "the",
+"start": 57.702,
+"end": 57.762
+},
+{
+"word": "football?",
+"start": 57.762,
+"end": 58.452,
+"eos": true
+},
+{
+"word": "Many",
+"start": 58.806,
+"end": 59.116
+},
+{
+"word": "accounts",
+"start": 59.116,
+"end": 59.566
+},
+{
+"word": "mention",
+"start": 59.566,
+"end": 60.006
+},
+{
+"word": "it.",
+"start": 60.006,
+"end": 60.156,
+"eos": true
+},
+{
+"word": "Historians",
+"start": 60.509,
+"end": 61.289
+},
+{
+"word": "argue",
+"start": 61.289,
+"end": 61.849
+},
+{
+"word": "about",
+"start": 61.849,
+"end": 62.109
+},
+{
+"word": "how",
+"start": 62.109,
+"end": 62.379
+},
+{
+"word": "much",
+"start": 62.379,
+"end": 62.739
+},
+{
+"word": "was",
+"start": 62.739,
+"end": 62.949
+},
+{
+"word": "really",
+"start": 62.949,
+"end": 63.319
+},
+{
+"word": "played,",
+"start": 63.319,
+"end": 63.889
+},
+{
+"word": "but",
+"start": 64.129,
+"end": 64.279
+},
+{
+"word": "there",
+"start": 64.279,
+"end": 64.479
+},
+{
+"word": "is",
+"start": 64.479,
+"end": 64.609
+},
+{
+"word": "good",
+"start": 64.609,
+"end": 64.919
+},
+{
+"word": "evidence",
+"start": 64.919,
+"end": 65.429
+},
+{
+"word": "of",
+"start": 65.429,
+"end": 65.559
+},
+{
+"word": "kickabouts",
+"start": 65.559,
+"end": 66.309
+},
+{
+"word": "in",
+"start": 66.309,
+"end": 66.419
+},
+{
+"word": "at",
+"start": 66.419,
+"end": 66.519
+},
+{
+"word": "least",
+"start": 66.519,
+"end": 66.809
+},
+{
+"word": "a",
+"start": 66.809,
+"end": 66.849
+},
+{
+"word": "few",
+"start": 66.849,
+"end": 67.089
+},
+{
+"word": "places,",
+"start": 67.089,
+"end": 67.749
+},
+{
+"word": "sometimes",
+"start": 68.079,
+"end": 68.879
+},
+{
+"word": "with",
+"start": 68.879,
+"end": 69.029
+},
+{
+"word": "a",
+"start": 69.029,
+"end": 69.069
+},
+{
+"word": "ration",
+"start": 69.069,
+"end": 69.669
+},
+{
+"word": "tin",
+"start": 69.669,
+"end": 70.069
+},
+{
+"word": "for",
+"start": 70.069,
+"end": 70.299
+},
+{
+"word": "a",
+"start": 70.299,
+"end": 70.329
+},
+{
+"word": "ball.",
+"start": 70.329,
+"end": 70.859,
+"eos": true
+},
+{
+"word": "The",
+"start": 71.205,
+"end": 71.285
+},
+{
+"word": "generals",
+"start": 71.285,
+"end": 71.835
+},
+{
+"word": "were",
+"start": 71.835,
+"end": 71.935
+},
+{
+"word": "not",
+"start": 71.935,
+"end": 72.165
+},
+{
+"word": "pleased.",
+"start": 72.165,
+"end": 72.815,
+"eos": true
+},
+{
+"word": "Orders",
+"start": 73.17,
+"end": 73.61
+},
+{
+"word": "went",
+"start": 73.61,
+"end": 73.78
+},
+{
+"word": "out",
+"start": 73.78,
+"end": 74.01
+},
+{
+"word": "on",
+"start": 74.01,
+"end": 74.18
+},
+{
+"word": "both",
+"start": 74.18,
+"end": 74.45
+},
+{
+"word": "sides,",
+"start": 74.45,
+"end": 75.05
+},
+{
+"word": "forbidding",
+"start": 75.26,
+"end": 75.79
+},
+{
+"word": "any",
+"start": 75.79,
+"end": 75.96
+},
+{
+"word": "friendly",
+"start": 75.96,
+"end": 76.38
+},
+{
+"word": "contact",
+"start": 76.38,
+"end": 77.13
+},
+{
+"word": "with",
+"start": 77.13,
+"end": 77.28
+},
+{
+"word": "the",
+"start": 77.28,
+"end": 77.43
+},
+{
+"word": "enemy.",
+"start": 77.43,
+"end": 77.9,
+"eos": true
+},
+{
+"word": "In",
+"start": 78.25,
+"end": 78.38
+},
+{
+"word": "some",
+"start": 78.38,
+"end": 78.65
+},
+{
+"word": "sectors,",
+"start": 78.65,
+"end": 79.26
+},
+{
+"word": "the",
+"start": 79.37,
+"end": 79.46
+},
+{
+"word": "peace",
+"start": 79.46,
+"end": 79.75
+},
+{
+"word": "held",
+"start": 79.75,
+"end": 80.04
+},
+{
+"word": "until",
+"start": 80.04,
+"end": 80.34
+},
+{
+"word": "New",
+"start": 80.34,
+"end": 80.6
+},
+{
+"word": "Year's",
+"start": 80.6,
+"end": 80.94
+},
+{
+"word": "Day.",
+"start": 80.94,
+"end": 81.32,
+"eos": true
+},
+{
+"word": "Then",
+"start": 81.666,
+"end": 81.846
+},
+{
+"word": "the",
+"start": 81.846,
+"end": 81.926
+},
+{
+"word": "shooting",
+"start": 81.926,
+"end": 82.366
+},
+{
+"word": "began",
+"start": 82.366,
+"end": 82.706
+},
+{
+"word": "again.",
+"start": 82.706,
+"end": 83.136,
+"eos": true
+},
+{
+"word": "There",
+"start": 83.488,
+"end": 83.588
+},
+{
+"word": "were",
+"start": 83.588,
+"end": 83.728
+},
+{
+"word": "a",
+"start": 83.728,
+"end": 83.758
+},
+{
+"word": "few",
+"start": 83.758,
+"end": 84.028
+},
+{
+"word": "small",
+"start": 84.028,
+"end": 84.408
+},
+{
+"word": "truces",
+"start": 84.408,
+"end": 84.818
+},
+{
+"word": "the",
+"start": 84.818,
+"end": 85.068
+},
+{
+"word": "following",
+"start": 85.068,
+"end": 85.628
+},
+{
+"word": "year.",
+"start": 85.628,
+"end": 85.998,
+"eos": true
+},
+{
+"word": "After",
+"start": 86.349,
+"end": 86.629
+},
+{
+"word": "that,",
+"start": 86.629,
+"end": 86.879
+},
+{
+"word": "almost",
+"start": 86.879,
+"end": 87.279
+},
+{
+"word": "none.",
+"start": 87.279,
+"end": 87.659,
+"eos": true
+},
+{
+"word": "But",
+"start": 88.014,
+"end": 88.114
+},
+{
+"word": "for",
+"start": 88.114,
+"end": 88.254
+},
+{
+"word": "one",
+"start": 88.254,
+"end": 88.574
+},
+{
+"word": "night,",
+"start": 88.574,
+"end": 88.984
+},
+{
+"word": "in",
+"start": 88.984,
+"end": 89.114
+},
+{
+"word": "the",
+"start": 89.114,
+"end": 89.184
+},
+{
+"word": "middle",
+"start": 89.184,
+"end": 89.604
+},
+{
+"word": "of",
+"start": 89.604,
+"end": 89.684
+},
+{
+"word": "a",
+"start": 89.684,
+"end": 89.714
+},
+{
+"word": "world",
+"start": 89.714,
+"end": 90.074
+},
+{
+"word": "war,",
+"start": 90.074,
+"end": 90.574
+},
+{
+"word": "the",
+"start": 90.864,
+"end": 90.944
+},
+{
+"word": "soldiers",
+"start": 90.944,
+"end": 91.604
+},
+{
+"word": "themselves",
+"start": 91.604,
+"end": 92.284
+},
+{
+"word": "decided",
+"start": 92.284,
+"end": 92.824
+},
+{
+"word": "to",
+"start": 92.824,
+"end": 92.914
+},
+{
+"word": "stop.",
+"start": 92.914,
+"end": 93.484,
+"eos": true
+}
+]

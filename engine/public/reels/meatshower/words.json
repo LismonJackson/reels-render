@@ -1,0 +1,1283 @@
+[
+{
+"word": "On",
+"start": 0.35,
+"end": 0.48
+},
+{
+"word": "the",
+"start": 0.48,
+"end": 0.55
+},
+{
+"word": "third",
+"start": 0.55,
+"end": 0.89
+},
+{
+"word": "of",
+"start": 0.89,
+"end": 0.97
+},
+{
+"word": "March,",
+"start": 0.97,
+"end": 1.45
+},
+{
+"word": "1876,",
+"start": 1.45,
+"end": 2.62
+},
+{
+"word": "in",
+"start": 2.62,
+"end": 2.78
+},
+{
+"word": "Kentucky,",
+"start": 2.78,
+"end": 3.52
+},
+{
+"word": "it",
+"start": 3.83,
+"end": 3.94
+},
+{
+"word": "rained",
+"start": 3.94,
+"end": 4.46
+},
+{
+"word": "meat.",
+"start": 4.46,
+"end": 4.91,
+"eos": true
+},
+{
+"word": "Real,",
+"start": 5.257,
+"end": 5.667
+},
+{
+"word": "raw",
+"start": 5.667,
+"end": 5.867
+},
+{
+"word": "meat.",
+"start": 5.867,
+"end": 6.337,
+"eos": true
+},
+{
+"word": "It",
+"start": 6.688,
+"end": 6.768
+},
+{
+"word": "was",
+"start": 6.768,
+"end": 6.938
+},
+{
+"word": "late",
+"start": 6.938,
+"end": 7.178
+},
+{
+"word": "morning,",
+"start": 7.178,
+"end": 7.678
+},
+{
+"word": "near",
+"start": 7.738,
+"end": 7.968
+},
+{
+"word": "Olympia",
+"start": 7.968,
+"end": 8.388
+},
+{
+"word": "Springs.",
+"start": 8.388,
+"end": 9.068,
+"eos": true
+},
+{
+"word": "Mrs.",
+"start": 9.415,
+"end": 10.095,
+"eos": true
+},
+{
+"word": "Crouch",
+"start": 10.443,
+"end": 10.853
+},
+{
+"word": "was",
+"start": 10.853,
+"end": 11.033
+},
+{
+"word": "making",
+"start": 11.033,
+"end": 11.433
+},
+{
+"word": "soap",
+"start": 11.433,
+"end": 11.813
+},
+{
+"word": "on",
+"start": 11.813,
+"end": 11.953
+},
+{
+"word": "her",
+"start": 11.953,
+"end": 12.043
+},
+{
+"word": "porch,",
+"start": 12.043,
+"end": 12.653
+},
+{
+"word": "when",
+"start": 12.853,
+"end": 13.123
+},
+{
+"word": "chunks",
+"start": 13.123,
+"end": 13.553
+},
+{
+"word": "of",
+"start": 13.553,
+"end": 13.653
+},
+{
+"word": "flesh",
+"start": 13.653,
+"end": 14.093
+},
+{
+"word": "began",
+"start": 14.093,
+"end": 14.453
+},
+{
+"word": "slapping",
+"start": 14.453,
+"end": 15.003
+},
+{
+"word": "down",
+"start": 15.003,
+"end": 15.263
+},
+{
+"word": "around",
+"start": 15.263,
+"end": 15.643
+},
+{
+"word": "her.",
+"start": 15.643,
+"end": 15.873,
+"eos": true
+},
+{
+"word": "She",
+"start": 16.22,
+"end": 16.39
+},
+{
+"word": "said",
+"start": 16.39,
+"end": 16.58
+},
+{
+"word": "it",
+"start": 16.58,
+"end": 16.64
+},
+{
+"word": "was",
+"start": 16.64,
+"end": 16.76
+},
+{
+"word": "snowing",
+"start": 16.76,
+"end": 17.22
+},
+{
+"word": "meat.",
+"start": 17.22,
+"end": 17.62,
+"eos": true
+},
+{
+"word": "It",
+"start": 17.97,
+"end": 18.06
+},
+{
+"word": "went",
+"start": 18.06,
+"end": 18.26
+},
+{
+"word": "on",
+"start": 18.26,
+"end": 18.54
+},
+{
+"word": "for",
+"start": 18.54,
+"end": 18.71
+},
+{
+"word": "several",
+"start": 18.71,
+"end": 19.15
+},
+{
+"word": "minutes,",
+"start": 19.15,
+"end": 19.67
+},
+{
+"word": "and",
+"start": 19.9,
+"end": 20.06
+},
+{
+"word": "covered",
+"start": 20.06,
+"end": 20.4
+},
+{
+"word": "a",
+"start": 20.4,
+"end": 20.44
+},
+{
+"word": "patch",
+"start": 20.44,
+"end": 20.94
+},
+{
+"word": "about",
+"start": 20.94,
+"end": 21.18
+},
+{
+"word": "a",
+"start": 21.18,
+"end": 21.21
+},
+{
+"word": "hundred",
+"start": 21.21,
+"end": 21.69
+},
+{
+"word": "yards",
+"start": 21.69,
+"end": 22.12
+},
+{
+"word": "long",
+"start": 22.12,
+"end": 22.57
+},
+{
+"word": "and",
+"start": 22.57,
+"end": 22.68
+},
+{
+"word": "fifty",
+"start": 22.68,
+"end": 23.08
+},
+{
+"word": "wide.",
+"start": 23.08,
+"end": 23.66,
+"eos": true
+},
+{
+"word": "Most",
+"start": 24.009,
+"end": 24.319
+},
+{
+"word": "pieces",
+"start": 24.319,
+"end": 24.809
+},
+{
+"word": "were",
+"start": 24.809,
+"end": 24.939
+},
+{
+"word": "about",
+"start": 24.939,
+"end": 25.239
+},
+{
+"word": "two",
+"start": 25.239,
+"end": 25.469
+},
+{
+"word": "inches",
+"start": 25.469,
+"end": 25.739
+},
+{
+"word": "square.",
+"start": 25.739,
+"end": 26.289,
+"eos": true
+},
+{
+"word": "It",
+"start": 26.637,
+"end": 26.747
+},
+{
+"word": "looked",
+"start": 26.747,
+"end": 26.977
+},
+{
+"word": "like",
+"start": 26.977,
+"end": 27.167
+},
+{
+"word": "beef.",
+"start": 27.167,
+"end": 27.707,
+"eos": true
+},
+{
+"word": "Naturally,",
+"start": 28.056,
+"end": 28.636
+},
+{
+"word": "two",
+"start": 28.636,
+"end": 28.886
+},
+{
+"word": "local",
+"start": 28.886,
+"end": 29.227
+},
+{
+"word": "men",
+"start": 29.227,
+"end": 29.506
+},
+{
+"word": "tasted",
+"start": 29.506,
+"end": 29.977
+},
+{
+"word": "it.",
+"start": 29.977,
+"end": 30.127,
+"eos": true
+},
+{
+"word": "Their",
+"start": 30.477,
+"end": 30.648
+},
+{
+"word": "verdict?",
+"start": 30.648,
+"end": 31.317,
+"eos": true
+},
+{
+"word": "Possibly",
+"start": 31.672,
+"end": 32.182
+},
+{
+"word": "lamb.",
+"start": 32.182,
+"end": 32.662,
+"eos": true
+},
+{
+"word": "Or",
+"start": 33.012,
+"end": 33.132
+},
+{
+"word": "maybe",
+"start": 33.132,
+"end": 33.492
+},
+{
+"word": "deer.",
+"start": 33.492,
+"end": 33.942,
+"eos": true
+},
+{
+"word": "A",
+"start": 34.293,
+"end": 34.353
+},
+{
+"word": "grocer",
+"start": 34.353,
+"end": 34.903
+},
+{
+"word": "who",
+"start": 34.903,
+"end": 35.023
+},
+{
+"word": "handled",
+"start": 35.023,
+"end": 35.483
+},
+{
+"word": "it",
+"start": 35.483,
+"end": 35.583
+},
+{
+"word": "was",
+"start": 35.583,
+"end": 35.823
+},
+{
+"word": "less",
+"start": 35.823,
+"end": 36.113
+},
+{
+"word": "impressed.",
+"start": 36.113,
+"end": 36.773,
+"eos": true
+},
+{
+"word": "He",
+"start": 37.12,
+"end": 37.22
+},
+{
+"word": "said",
+"start": 37.22,
+"end": 37.42
+},
+{
+"word": "it",
+"start": 37.42,
+"end": 37.53
+},
+{
+"word": "smelled",
+"start": 37.53,
+"end": 38.04
+},
+{
+"word": "like",
+"start": 38.04,
+"end": 38.23
+},
+{
+"word": "a",
+"start": 38.23,
+"end": 38.28
+},
+{
+"word": "dead",
+"start": 38.28,
+"end": 38.56
+},
+{
+"word": "body.",
+"start": 38.56,
+"end": 39.07,
+"eos": true
+},
+{
+"word": "The",
+"start": 39.426,
+"end": 39.516
+},
+{
+"word": "story",
+"start": 39.516,
+"end": 40.026
+},
+{
+"word": "reached",
+"start": 40.026,
+"end": 40.386
+},
+{
+"word": "the",
+"start": 40.386,
+"end": 40.456
+},
+{
+"word": "newspapers,",
+"start": 40.456,
+"end": 41.306
+},
+{
+"word": "and",
+"start": 41.496,
+"end": 41.646
+},
+{
+"word": "scientists",
+"start": 41.646,
+"end": 42.286
+},
+{
+"word": "started",
+"start": 42.286,
+"end": 42.596
+},
+{
+"word": "asking",
+"start": 42.596,
+"end": 43.086
+},
+{
+"word": "for",
+"start": 43.086,
+"end": 43.226
+},
+{
+"word": "samples.",
+"start": 43.226,
+"end": 43.936,
+"eos": true
+},
+{
+"word": "One",
+"start": 44.282,
+"end": 44.472
+},
+{
+"word": "of",
+"start": 44.472,
+"end": 44.562
+},
+{
+"word": "them",
+"start": 44.562,
+"end": 44.752
+},
+{
+"word": "said",
+"start": 44.752,
+"end": 45.012
+},
+{
+"word": "it",
+"start": 45.012,
+"end": 45.072
+},
+{
+"word": "was",
+"start": 45.072,
+"end": 45.252
+},
+{
+"word": "not",
+"start": 45.252,
+"end": 45.512
+},
+{
+"word": "meat",
+"start": 45.512,
+"end": 45.872
+},
+{
+"word": "at",
+"start": 45.872,
+"end": 46.012
+},
+{
+"word": "all.",
+"start": 46.012,
+"end": 46.342,
+"eos": true
+},
+{
+"word": "It",
+"start": 46.695,
+"end": 46.785
+},
+{
+"word": "was",
+"start": 46.785,
+"end": 46.975
+},
+{
+"word": "nostoc,",
+"start": 46.975,
+"end": 47.795
+},
+{
+"word": "a",
+"start": 47.865,
+"end": 47.935
+},
+{
+"word": "jelly",
+"start": 47.935,
+"end": 48.355
+},
+{
+"word": "like",
+"start": 48.355,
+"end": 48.615
+},
+{
+"word": "microbe",
+"start": 48.615,
+"end": 49.265
+},
+{
+"word": "that",
+"start": 49.265,
+"end": 49.405
+},
+{
+"word": "swells",
+"start": 49.405,
+"end": 49.915
+},
+{
+"word": "up",
+"start": 49.915,
+"end": 50.095
+},
+{
+"word": "after",
+"start": 50.095,
+"end": 50.385
+},
+{
+"word": "rain.",
+"start": 50.385,
+"end": 50.825,
+"eos": true
+},
+{
+"word": "Then",
+"start": 51.178,
+"end": 51.428
+},
+{
+"word": "came",
+"start": 51.428,
+"end": 51.678
+},
+{
+"word": "the",
+"start": 51.678,
+"end": 51.738
+},
+{
+"word": "microscopes.",
+"start": 51.738,
+"end": 52.648,
+"eos": true
+},
+{
+"word": "The",
+"start": 53.001,
+"end": 53.071
+},
+{
+"word": "samples",
+"start": 53.071,
+"end": 53.571
+},
+{
+"word": "contained",
+"start": 53.571,
+"end": 54.071
+},
+{
+"word": "lung",
+"start": 54.071,
+"end": 54.451
+},
+{
+"word": "tissue,",
+"start": 54.451,
+"end": 54.961
+},
+{
+"word": "muscle,",
+"start": 55.151,
+"end": 55.641
+},
+{
+"word": "and",
+"start": 55.641,
+"end": 55.771
+},
+{
+"word": "cartilage.",
+"start": 55.771,
+"end": 56.571,
+"eos": true
+},
+{
+"word": "It",
+"start": 56.918,
+"end": 57.038
+},
+{
+"word": "really",
+"start": 57.038,
+"end": 57.368
+},
+{
+"word": "was",
+"start": 57.368,
+"end": 57.598
+},
+{
+"word": "meat.",
+"start": 57.598,
+"end": 58.038,
+"eos": true
+},
+{
+"word": "So",
+"start": 58.388,
+"end": 58.558
+},
+{
+"word": "how",
+"start": 58.558,
+"end": 58.778
+},
+{
+"word": "does",
+"start": 58.778,
+"end": 59.018
+},
+{
+"word": "meat",
+"start": 59.018,
+"end": 59.298
+},
+{
+"word": "fall",
+"start": 59.298,
+"end": 59.678
+},
+{
+"word": "out",
+"start": 59.678,
+"end": 59.738
+},
+{
+"word": "of",
+"start": 59.738,
+"end": 59.828
+},
+{
+"word": "the",
+"start": 59.828,
+"end": 59.898
+},
+{
+"word": "sky?",
+"start": 59.898,
+"end": 60.478,
+"eos": true
+},
+{
+"word": "A",
+"start": 60.828,
+"end": 60.898
+},
+{
+"word": "doctor",
+"start": 60.898,
+"end": 61.348
+},
+{
+"word": "named",
+"start": 61.348,
+"end": 61.668
+},
+{
+"word": "Kastenbine",
+"start": 61.668,
+"end": 62.488
+},
+{
+"word": "proposed",
+"start": 62.648,
+"end": 63.188
+},
+{
+"word": "the",
+"start": 63.188,
+"end": 63.358
+},
+{
+"word": "answer",
+"start": 63.358,
+"end": 63.708
+},
+{
+"word": "most",
+"start": 63.708,
+"end": 64.048
+},
+{
+"word": "people",
+"start": 64.048,
+"end": 64.418
+},
+{
+"word": "still",
+"start": 64.418,
+"end": 64.738
+},
+{
+"word": "accept.",
+"start": 64.738,
+"end": 65.348,
+"eos": true
+},
+{
+"word": "Vultures.",
+"start": 65.697,
+"end": 66.507,
+"eos": true
+},
+{
+"word": "Vultures",
+"start": 66.858,
+"end": 67.458
+},
+{
+"word": "throw",
+"start": 67.458,
+"end": 67.758
+},
+{
+"word": "up",
+"start": 67.758,
+"end": 67.878
+},
+{
+"word": "to",
+"start": 67.878,
+"end": 67.998
+},
+{
+"word": "lighten",
+"start": 67.998,
+"end": 68.318
+},
+{
+"word": "the",
+"start": 68.318,
+"end": 68.378
+},
+{
+"word": "load.",
+"start": 68.378,
+"end": 68.878,
+"eos": true
+},
+{
+"word": "And",
+"start": 69.228,
+"end": 69.348
+},
+{
+"word": "he",
+"start": 69.348,
+"end": 69.428
+},
+{
+"word": "pointed",
+"start": 69.428,
+"end": 69.808
+},
+{
+"word": "out",
+"start": 69.808,
+"end": 70.008
+},
+{
+"word": "that",
+"start": 70.008,
+"end": 70.208
+},
+{
+"word": "when",
+"start": 70.208,
+"end": 70.428
+},
+{
+"word": "one",
+"start": 70.428,
+"end": 70.708
+},
+{
+"word": "bird",
+"start": 70.708,
+"end": 71.058
+},
+{
+"word": "does",
+"start": 71.058,
+"end": 71.318
+},
+{
+"word": "it,",
+"start": 71.318,
+"end": 71.518
+},
+{
+"word": "the",
+"start": 71.748,
+"end": 71.918
+},
+{
+"word": "others",
+"start": 71.918,
+"end": 72.268
+},
+{
+"word": "tend",
+"start": 72.268,
+"end": 72.538
+},
+{
+"word": "to",
+"start": 72.538,
+"end": 72.598
+},
+{
+"word": "follow.",
+"start": 72.598,
+"end": 73.178,
+"eos": true
+},
+{
+"word": "So",
+"start": 73.533,
+"end": 73.713
+},
+{
+"word": "picture",
+"start": 73.713,
+"end": 74.233
+},
+{
+"word": "a",
+"start": 74.233,
+"end": 74.263
+},
+{
+"word": "flock",
+"start": 74.263,
+"end": 74.793
+},
+{
+"word": "of",
+"start": 74.793,
+"end": 74.953
+},
+{
+"word": "well",
+"start": 74.953,
+"end": 75.303
+},
+{
+"word": "fed",
+"start": 75.303,
+"end": 75.633
+},
+{
+"word": "vultures,",
+"start": 75.633,
+"end": 76.333
+},
+{
+"word": "high",
+"start": 76.653,
+"end": 77.053
+},
+{
+"word": "above",
+"start": 77.053,
+"end": 77.313
+},
+{
+"word": "the",
+"start": 77.313,
+"end": 77.393
+},
+{
+"word": "Crouch",
+"start": 77.393,
+"end": 77.763
+},
+{
+"word": "farm,",
+"start": 77.763,
+"end": 78.223
+},
+{
+"word": "all",
+"start": 78.223,
+"end": 78.653
+},
+{
+"word": "losing",
+"start": 78.653,
+"end": 79.093
+},
+{
+"word": "their",
+"start": 79.093,
+"end": 79.253
+},
+{
+"word": "lunch",
+"start": 79.253,
+"end": 79.593
+},
+{
+"word": "at",
+"start": 79.593,
+"end": 79.673
+},
+{
+"word": "once.",
+"start": 79.673,
+"end": 80.223,
+"eos": true
+},
+{
+"word": "To",
+"start": 80.576,
+"end": 80.666
+},
+{
+"word": "be",
+"start": 80.666,
+"end": 80.776
+},
+{
+"word": "fair,",
+"start": 80.776,
+"end": 81.206
+},
+{
+"word": "the",
+"start": 81.206,
+"end": 81.386
+},
+{
+"word": "exact",
+"start": 81.386,
+"end": 81.886
+},
+{
+"word": "cause",
+"start": 81.886,
+"end": 82.306
+},
+{
+"word": "has",
+"start": 82.306,
+"end": 82.466
+},
+{
+"word": "never",
+"start": 82.466,
+"end": 82.756
+},
+{
+"word": "been",
+"start": 82.756,
+"end": 82.956
+},
+{
+"word": "proven.",
+"start": 82.956,
+"end": 83.416,
+"eos": true
+},
+{
+"word": "One",
+"start": 83.768,
+"end": 84.008
+},
+{
+"word": "sample",
+"start": 84.008,
+"end": 84.388
+},
+{
+"word": "still",
+"start": 84.388,
+"end": 84.668
+},
+{
+"word": "survives.",
+"start": 84.668,
+"end": 85.398,
+"eos": true
+},
+{
+"word": "It",
+"start": 85.751,
+"end": 85.871
+},
+{
+"word": "sits",
+"start": 85.871,
+"end": 86.211
+},
+{
+"word": "in",
+"start": 86.211,
+"end": 86.291
+},
+{
+"word": "a",
+"start": 86.291,
+"end": 86.341
+},
+{
+"word": "glass",
+"start": 86.341,
+"end": 86.831
+},
+{
+"word": "vial",
+"start": 86.831,
+"end": 87.341
+},
+{
+"word": "at",
+"start": 87.341,
+"end": 87.461
+},
+{
+"word": "Transylvania",
+"start": 87.461,
+"end": 88.311
+},
+{
+"word": "University,",
+"start": 88.311,
+"end": 89.181
+},
+{
+"word": "which,",
+"start": 89.441,
+"end": 89.881
+},
+{
+"word": "yes,",
+"start": 89.881,
+"end": 90.401
+},
+{
+"word": "is",
+"start": 90.401,
+"end": 90.611
+},
+{
+"word": "a",
+"start": 90.611,
+"end": 90.651
+},
+{
+"word": "real",
+"start": 90.651,
+"end": 91.121
+},
+{
+"word": "place,",
+"start": 91.121,
+"end": 91.631
+},
+{
+"word": "in",
+"start": 91.631,
+"end": 91.821
+},
+{
+"word": "Lexington,",
+"start": 91.821,
+"end": 92.501
+},
+{
+"word": "Kentucky.",
+"start": 92.501,
+"end": 93.221,
+"eos": true
+},
+{
+"word": "The",
+"start": 93.57,
+"end": 93.64
+},
+{
+"word": "label",
+"start": 93.64,
+"end": 94.01
+},
+{
+"word": "reads,",
+"start": 94.01,
+"end": 94.48
+},
+{
+"word": "Olympia",
+"start": 94.48,
+"end": 94.87
+},
+{
+"word": "Springs.",
+"start": 94.87,
+"end": 95.52,
+"eos": true
+}
+]

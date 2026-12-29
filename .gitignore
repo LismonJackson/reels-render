@@ -1,0 +1,9 @@
+node_modules/
+out/
+logs/
+models/
+dist/
+engine/out/
+engine/fast/dist/
+__pycache__/
+*.log

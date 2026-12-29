@@ -1,0 +1,125 @@
+{
+"duration": 95.222,
+"title": "Galloping Gertie",
+"mood": "tension",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"rumble",
+0.0
+]
+]
+},
+{
+"name": "open",
+"t": 7.559,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "slim",
+"t": 14.354
+},
+{
+"name": "gertie",
+"t": 22.015,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "drive",
+"t": 28.487
+},
+{
+"name": "day",
+"t": 33.156,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "twist",
+"t": 39.688,
+"sfx": [
+[
+"rumble",
+0.0
+]
+]
+},
+{
+"name": "car",
+"t": 47.372
+},
+{
+"name": "tubby",
+"t": 53.657
+},
+{
+"name": "fall",
+"t": 58.736,
+"sfx": [
+[
+"crash",
+0.0
+],
+[
+"splash",
+1.2
+]
+]
+},
+{
+"name": "only",
+"t": 62.897
+},
+{
+"name": "film",
+"t": 65.05,
+"sfx": [
+[
+"tick",
+0.0
+]
+]
+},
+{
+"name": "myth",
+"t": 71.104
+},
+{
+"name": "flutter",
+"t": 77.788,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "end",
+"t": 87.406,
+"sfx": [
+[
+"bubble",
+0.0
+]
+]
+}
+]
+}

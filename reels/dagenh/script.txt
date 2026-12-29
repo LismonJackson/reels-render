@@ -1,0 +1,33 @@
+# title: The day Sweden switched sides
+# mood: playful
+# source: https://en.wikipedia.org/wiki/Dagen_H
+@hook sfx=ding
+On the third of September, {1967|nineteen sixty seven}, at exactly five in the morning, an entire country switched to the other side of the road.
+@why
+Sweden drove on the left. Every one of its neighbours drove on the right.
+@cars sfx=crash+3
+Stranger still, more than ninety percent of Swedish cars had the steering wheel on the left. Overtaking on a narrow road was a gamble.
+@vote
+The public hated the idea. In a referendum in {1955|nineteen fifty five}, {83%|eighty three percent} voted to stay on the left.
+@anyway sfx=pop
+Parliament went ahead anyway.
+@prep
+The preparation took four years. About {350,000|three hundred and fifty thousand} road signs had to be removed or replaced.
+@bus
+Thousands of buses got new doors on the other side. Every car needed new headlights.
+@song sfx=drum,drum+0.4
+There was a logo, printed on milk cartons, and even on underwear. And there was a pop song, called, Keep to the right, Svensson.
+@night
+Then came the night itself. They called it Day H. Most traffic was banned from one in the morning.
+@stop sfx=tick,tick+1,tick+2
+At ten to five, every vehicle still on the road had to stop. Then, slowly and carefully, cross to the other side, and stop again.
+@go sfx=ding
+At five o'clock precisely, everyone set off again. On the right.
+@result
+So how many crashes? On the day, {157|a hundred and fifty seven} minor accidents. The following Monday, fewer than on a normal Monday.
+@why2
+Everyone was driving so nervously that the roads actually got safer.
+@fade
+It did not last. Within six weeks, insurance claims were back to normal.
+@end sfx=pop
+One thing never changed, though. Sweden's trains, and the Stockholm metro, still run on the left.

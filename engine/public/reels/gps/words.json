@@ -1,0 +1,1281 @@
+[
+{
+"word": "Without",
+"start": 0.35,
+"end": 0.76
+},
+{
+"word": "Einstein,",
+"start": 0.76,
+"end": 1.53
+},
+{
+"word": "the",
+"start": 1.74,
+"end": 1.82
+},
+{
+"word": "blue",
+"start": 1.82,
+"end": 2.14
+},
+{
+"word": "dot",
+"start": 2.14,
+"end": 2.49
+},
+{
+"word": "on",
+"start": 2.49,
+"end": 2.59
+},
+{
+"word": "your",
+"start": 2.59,
+"end": 2.7
+},
+{
+"word": "phone's",
+"start": 2.7,
+"end": 3.22
+},
+{
+"word": "map",
+"start": 3.22,
+"end": 3.66
+},
+{
+"word": "would",
+"start": 3.66,
+"end": 3.81
+},
+{
+"word": "drift",
+"start": 3.81,
+"end": 4.18
+},
+{
+"word": "by",
+"start": 4.18,
+"end": 4.32
+},
+{
+"word": "more",
+"start": 4.32,
+"end": 4.6
+},
+{
+"word": "than",
+"start": 4.6,
+"end": 4.81
+},
+{
+"word": "ten",
+"start": 4.81,
+"end": 5.12
+},
+{
+"word": "kilometres",
+"start": 5.12,
+"end": 5.9
+},
+{
+"word": "every",
+"start": 5.9,
+"end": 6.18
+},
+{
+"word": "single",
+"start": 6.18,
+"end": 6.63
+},
+{
+"word": "day.",
+"start": 6.63,
+"end": 7.03,
+"eos": true
+},
+{
+"word": "GPS",
+"start": 7.384,
+"end": 8.084
+},
+{
+"word": "works",
+"start": 8.084,
+"end": 8.354
+},
+{
+"word": "by",
+"start": 8.354,
+"end": 8.534
+},
+{
+"word": "timing.",
+"start": 8.534,
+"end": 9.104,
+"eos": true
+},
+{
+"word": "Around",
+"start": 9.454,
+"end": 9.824
+},
+{
+"word": "thirty",
+"start": 9.824,
+"end": 10.334
+},
+{
+"word": "satellites",
+"start": 10.334,
+"end": 11.084
+},
+{
+"word": "circle",
+"start": 11.084,
+"end": 11.484
+},
+{
+"word": "the",
+"start": 11.484,
+"end": 11.674
+},
+{
+"word": "Earth,",
+"start": 11.674,
+"end": 12.104
+},
+{
+"word": "each",
+"start": 12.434,
+"end": 12.684
+},
+{
+"word": "one",
+"start": 12.684,
+"end": 12.934
+},
+{
+"word": "carrying",
+"start": 12.934,
+"end": 13.444
+},
+{
+"word": "an",
+"start": 13.444,
+"end": 13.534
+},
+{
+"word": "atomic",
+"start": 13.534,
+"end": 14.034
+},
+{
+"word": "clock",
+"start": 14.034,
+"end": 14.534
+},
+{
+"word": "and",
+"start": 14.534,
+"end": 14.714
+},
+{
+"word": "constantly",
+"start": 14.714,
+"end": 15.374
+},
+{
+"word": "broadcasting",
+"start": 15.374,
+"end": 16.294
+},
+{
+"word": "the",
+"start": 16.294,
+"end": 16.434
+},
+{
+"word": "exact",
+"start": 16.434,
+"end": 16.854
+},
+{
+"word": "time.",
+"start": 16.854,
+"end": 17.404,
+"eos": true
+},
+{
+"word": "Your",
+"start": 17.756,
+"end": 17.896
+},
+{
+"word": "phone",
+"start": 17.896,
+"end": 18.366
+},
+{
+"word": "listens",
+"start": 18.366,
+"end": 18.886
+},
+{
+"word": "to",
+"start": 18.886,
+"end": 19.066
+},
+{
+"word": "at",
+"start": 19.066,
+"end": 19.146
+},
+{
+"word": "least",
+"start": 19.146,
+"end": 19.446
+},
+{
+"word": "four",
+"start": 19.446,
+"end": 19.816
+},
+{
+"word": "of",
+"start": 19.816,
+"end": 19.916
+},
+{
+"word": "them,",
+"start": 19.916,
+"end": 20.186
+},
+{
+"word": "and",
+"start": 20.406,
+"end": 20.536
+},
+{
+"word": "compares",
+"start": 20.536,
+"end": 21.066
+},
+{
+"word": "how",
+"start": 21.066,
+"end": 21.266
+},
+{
+"word": "long",
+"start": 21.266,
+"end": 21.706
+},
+{
+"word": "each",
+"start": 21.706,
+"end": 21.976
+},
+{
+"word": "signal",
+"start": 21.976,
+"end": 22.446
+},
+{
+"word": "took",
+"start": 22.446,
+"end": 22.686
+},
+{
+"word": "to",
+"start": 22.686,
+"end": 22.856
+},
+{
+"word": "arrive.",
+"start": 22.856,
+"end": 23.386,
+"eos": true
+},
+{
+"word": "Radio",
+"start": 23.731,
+"end": 24.221
+},
+{
+"word": "travels",
+"start": 24.221,
+"end": 24.751
+},
+{
+"word": "at",
+"start": 24.751,
+"end": 24.831
+},
+{
+"word": "the",
+"start": 24.831,
+"end": 24.911
+},
+{
+"word": "speed",
+"start": 24.911,
+"end": 25.251
+},
+{
+"word": "of",
+"start": 25.251,
+"end": 25.371
+},
+{
+"word": "light.",
+"start": 25.371,
+"end": 25.801,
+"eos": true
+},
+{
+"word": "So",
+"start": 26.148,
+"end": 26.368
+},
+{
+"word": "a",
+"start": 26.368,
+"end": 26.408
+},
+{
+"word": "timing",
+"start": 26.408,
+"end": 26.948
+},
+{
+"word": "error",
+"start": 26.948,
+"end": 27.428
+},
+{
+"word": "of",
+"start": 27.428,
+"end": 27.528
+},
+{
+"word": "just",
+"start": 27.528,
+"end": 27.848
+},
+{
+"word": "one",
+"start": 27.848,
+"end": 28.178
+},
+{
+"word": "millionth",
+"start": 28.178,
+"end": 28.688
+},
+{
+"word": "of",
+"start": 28.688,
+"end": 28.778
+},
+{
+"word": "a",
+"start": 28.778,
+"end": 28.818
+},
+{
+"word": "second",
+"start": 28.818,
+"end": 29.398
+},
+{
+"word": "puts",
+"start": 29.718,
+"end": 29.928
+},
+{
+"word": "you",
+"start": 29.928,
+"end": 30.048
+},
+{
+"word": "three",
+"start": 30.048,
+"end": 30.438
+},
+{
+"word": "hundred",
+"start": 30.438,
+"end": 30.848
+},
+{
+"word": "metres",
+"start": 30.848,
+"end": 31.278
+},
+{
+"word": "off.",
+"start": 31.278,
+"end": 31.728,
+"eos": true
+},
+{
+"word": "Here",
+"start": 32.08,
+"end": 32.36
+},
+{
+"word": "is",
+"start": 32.36,
+"end": 32.48
+},
+{
+"word": "the",
+"start": 32.48,
+"end": 32.55
+},
+{
+"word": "problem.",
+"start": 32.55,
+"end": 33.23,
+"eos": true
+},
+{
+"word": "The",
+"start": 33.584,
+"end": 33.654
+},
+{
+"word": "satellites",
+"start": 33.654,
+"end": 34.314
+},
+{
+"word": "move",
+"start": 34.314,
+"end": 34.624
+},
+{
+"word": "at",
+"start": 34.624,
+"end": 35.014
+},
+{
+"word": "about",
+"start": 35.014,
+"end": 35.314
+},
+{
+"word": "fourteen",
+"start": 35.314,
+"end": 35.964
+},
+{
+"word": "thousand",
+"start": 35.964,
+"end": 36.474
+},
+{
+"word": "kilometres",
+"start": 36.474,
+"end": 37.154
+},
+{
+"word": "an",
+"start": 37.154,
+"end": 37.284
+},
+{
+"word": "hour.",
+"start": 37.284,
+"end": 37.724,
+"eos": true
+},
+{
+"word": "And",
+"start": 38.075,
+"end": 38.205
+},
+{
+"word": "Einstein",
+"start": 38.205,
+"end": 38.795
+},
+{
+"word": "showed",
+"start": 38.795,
+"end": 39.065
+},
+{
+"word": "that",
+"start": 39.065,
+"end": 39.205
+},
+{
+"word": "moving",
+"start": 39.205,
+"end": 39.605
+},
+{
+"word": "clocks",
+"start": 39.605,
+"end": 40.045
+},
+{
+"word": "tick",
+"start": 40.045,
+"end": 40.285
+},
+{
+"word": "slower.",
+"start": 40.285,
+"end": 40.865,
+"eos": true
+},
+{
+"word": "That",
+"start": 41.219,
+"end": 41.389
+},
+{
+"word": "costs",
+"start": 41.389,
+"end": 41.829
+},
+{
+"word": "seven",
+"start": 41.829,
+"end": 42.099
+},
+{
+"word": "microseconds",
+"start": 42.099,
+"end": 42.919
+},
+{
+"word": "a",
+"start": 42.919,
+"end": 42.969
+},
+{
+"word": "day.",
+"start": 42.969,
+"end": 43.379,
+"eos": true
+},
+{
+"word": "But",
+"start": 43.727,
+"end": 43.847
+},
+{
+"word": "they",
+"start": 43.847,
+"end": 44.047
+},
+{
+"word": "are",
+"start": 44.047,
+"end": 44.207
+},
+{
+"word": "also",
+"start": 44.207,
+"end": 44.647
+},
+{
+"word": "twenty",
+"start": 44.647,
+"end": 45.007
+},
+{
+"word": "thousand",
+"start": 45.007,
+"end": 45.537
+},
+{
+"word": "kilometres",
+"start": 45.537,
+"end": 46.207
+},
+{
+"word": "up,",
+"start": 46.207,
+"end": 46.487
+},
+{
+"word": "where",
+"start": 46.767,
+"end": 46.907
+},
+{
+"word": "gravity",
+"start": 46.907,
+"end": 47.557
+},
+{
+"word": "is",
+"start": 47.557,
+"end": 47.687
+},
+{
+"word": "weaker.",
+"start": 47.687,
+"end": 48.197,
+"eos": true
+},
+{
+"word": "And",
+"start": 48.543,
+"end": 48.663
+},
+{
+"word": "Einstein",
+"start": 48.663,
+"end": 49.253
+},
+{
+"word": "also",
+"start": 49.253,
+"end": 49.723
+},
+{
+"word": "showed",
+"start": 49.723,
+"end": 50.133
+},
+{
+"word": "that",
+"start": 50.133,
+"end": 50.303
+},
+{
+"word": "clocks",
+"start": 50.303,
+"end": 50.813
+},
+{
+"word": "in",
+"start": 50.813,
+"end": 50.943
+},
+{
+"word": "weaker",
+"start": 50.943,
+"end": 51.253
+},
+{
+"word": "gravity",
+"start": 51.253,
+"end": 51.783
+},
+{
+"word": "tick",
+"start": 51.783,
+"end": 52.053
+},
+{
+"word": "faster.",
+"start": 52.053,
+"end": 52.693,
+"eos": true
+},
+{
+"word": "That",
+"start": 53.046,
+"end": 53.246
+},
+{
+"word": "adds",
+"start": 53.246,
+"end": 53.596
+},
+{
+"word": "forty",
+"start": 53.596,
+"end": 53.886
+},
+{
+"word": "five",
+"start": 53.886,
+"end": 54.226
+},
+{
+"word": "microseconds",
+"start": 54.226,
+"end": 55.016
+},
+{
+"word": "a",
+"start": 55.016,
+"end": 55.056
+},
+{
+"word": "day.",
+"start": 55.056,
+"end": 55.436,
+"eos": true
+},
+{
+"word": "Put",
+"start": 55.789,
+"end": 55.989
+},
+{
+"word": "the",
+"start": 55.989,
+"end": 56.099
+},
+{
+"word": "two",
+"start": 56.099,
+"end": 56.389
+},
+{
+"word": "together,",
+"start": 56.389,
+"end": 56.919
+},
+{
+"word": "and",
+"start": 57.139,
+"end": 57.379
+},
+{
+"word": "every",
+"start": 57.379,
+"end": 57.679
+},
+{
+"word": "satellite",
+"start": 57.679,
+"end": 58.319
+},
+{
+"word": "clock",
+"start": 58.319,
+"end": 58.779
+},
+{
+"word": "runs",
+"start": 58.779,
+"end": 59.209
+},
+{
+"word": "fast",
+"start": 59.209,
+"end": 59.669
+},
+{
+"word": "by",
+"start": 59.669,
+"end": 59.829
+},
+{
+"word": "thirty",
+"start": 59.829,
+"end": 60.329
+},
+{
+"word": "eight",
+"start": 60.329,
+"end": 60.489
+},
+{
+"word": "microseconds",
+"start": 60.489,
+"end": 61.329
+},
+{
+"word": "a",
+"start": 61.329,
+"end": 61.389
+},
+{
+"word": "day.",
+"start": 61.389,
+"end": 61.799,
+"eos": true
+},
+{
+"word": "That",
+"start": 62.152,
+"end": 62.362
+},
+{
+"word": "sounds",
+"start": 62.362,
+"end": 62.702
+},
+{
+"word": "like",
+"start": 62.702,
+"end": 62.862
+},
+{
+"word": "nothing.",
+"start": 62.862,
+"end": 63.402,
+"eos": true
+},
+{
+"word": "But",
+"start": 63.757,
+"end": 63.887
+},
+{
+"word": "multiply",
+"start": 63.887,
+"end": 64.667
+},
+{
+"word": "it",
+"start": 64.667,
+"end": 64.837
+},
+{
+"word": "by",
+"start": 64.837,
+"end": 65.017
+},
+{
+"word": "the",
+"start": 65.017,
+"end": 65.087
+},
+{
+"word": "speed",
+"start": 65.087,
+"end": 65.467
+},
+{
+"word": "of",
+"start": 65.467,
+"end": 65.607
+},
+{
+"word": "light,",
+"start": 65.607,
+"end": 66.087
+},
+{
+"word": "and",
+"start": 66.347,
+"end": 66.477
+},
+{
+"word": "the",
+"start": 66.477,
+"end": 66.617
+},
+{
+"word": "error",
+"start": 66.617,
+"end": 66.927
+},
+{
+"word": "grows",
+"start": 66.927,
+"end": 67.457
+},
+{
+"word": "by",
+"start": 67.457,
+"end": 67.677
+},
+{
+"word": "about",
+"start": 67.677,
+"end": 67.987
+},
+{
+"word": "eleven",
+"start": 67.987,
+"end": 68.427
+},
+{
+"word": "kilometres",
+"start": 68.427,
+"end": 69.137
+},
+{
+"word": "a",
+"start": 69.137,
+"end": 69.187
+},
+{
+"word": "day.",
+"start": 69.187,
+"end": 69.587,
+"eos": true
+},
+{
+"word": "Within",
+"start": 69.935,
+"end": 70.155
+},
+{
+"word": "a",
+"start": 70.155,
+"end": 70.185
+},
+{
+"word": "week,",
+"start": 70.185,
+"end": 70.655
+},
+{
+"word": "your",
+"start": 70.705,
+"end": 70.865
+},
+{
+"word": "map",
+"start": 70.865,
+"end": 71.125
+},
+{
+"word": "thinks",
+"start": 71.125,
+"end": 71.525
+},
+{
+"word": "you",
+"start": 71.525,
+"end": 71.715
+},
+{
+"word": "are",
+"start": 71.715,
+"end": 71.965
+},
+{
+"word": "in",
+"start": 71.965,
+"end": 72.065
+},
+{
+"word": "another",
+"start": 72.065,
+"end": 72.385
+},
+{
+"word": "city.",
+"start": 72.385,
+"end": 72.855,
+"eos": true
+},
+{
+"word": "So",
+"start": 73.204,
+"end": 73.454
+},
+{
+"word": "engineers",
+"start": 73.454,
+"end": 73.964
+},
+{
+"word": "cheat.",
+"start": 73.964,
+"end": 74.444,
+"eos": true
+},
+{
+"word": "Before",
+"start": 74.798,
+"end": 75.128
+},
+{
+"word": "launch,",
+"start": 75.128,
+"end": 75.698
+},
+{
+"word": "every",
+"start": 75.818,
+"end": 76.088
+},
+{
+"word": "clock",
+"start": 76.088,
+"end": 76.508
+},
+{
+"word": "is",
+"start": 76.508,
+"end": 76.668
+},
+{
+"word": "deliberately",
+"start": 76.668,
+"end": 77.328
+},
+{
+"word": "built",
+"start": 77.328,
+"end": 77.628
+},
+{
+"word": "to",
+"start": 77.628,
+"end": 77.758
+},
+{
+"word": "tick",
+"start": 77.758,
+"end": 77.978
+},
+{
+"word": "a",
+"start": 77.978,
+"end": 78.028
+},
+{
+"word": "tiny",
+"start": 78.028,
+"end": 78.498
+},
+{
+"word": "bit",
+"start": 78.498,
+"end": 78.718
+},
+{
+"word": "too",
+"start": 78.718,
+"end": 78.968
+},
+{
+"word": "slow.",
+"start": 78.968,
+"end": 79.528,
+"eos": true
+},
+{
+"word": "Once",
+"start": 79.877,
+"end": 80.147
+},
+{
+"word": "it",
+"start": 80.147,
+"end": 80.217
+},
+{
+"word": "reaches",
+"start": 80.217,
+"end": 80.627
+},
+{
+"word": "orbit,",
+"start": 80.627,
+"end": 81.347
+},
+{
+"word": "relativity",
+"start": 81.347,
+"end": 81.997
+},
+{
+"word": "speeds",
+"start": 81.997,
+"end": 82.437
+},
+{
+"word": "it",
+"start": 82.437,
+"end": 82.527
+},
+{
+"word": "up,",
+"start": 82.527,
+"end": 82.797
+},
+{
+"word": "and",
+"start": 82.797,
+"end": 82.977
+},
+{
+"word": "it",
+"start": 82.977,
+"end": 83.047
+},
+{
+"word": "keeps",
+"start": 83.047,
+"end": 83.367
+},
+{
+"word": "perfect",
+"start": 83.367,
+"end": 83.827
+},
+{
+"word": "time.",
+"start": 83.827,
+"end": 84.367,
+"eos": true
+},
+{
+"word": "Nobody",
+"start": 84.715,
+"end": 85.155
+},
+{
+"word": "designed",
+"start": 85.155,
+"end": 85.645
+},
+{
+"word": "GPS",
+"start": 85.645,
+"end": 86.295
+},
+{
+"word": "to",
+"start": 86.295,
+"end": 86.415
+},
+{
+"word": "test",
+"start": 86.415,
+"end": 86.795
+},
+{
+"word": "Einstein.",
+"start": 86.795,
+"end": 87.485,
+"eos": true
+},
+{
+"word": "It",
+"start": 87.835,
+"end": 87.965
+},
+{
+"word": "simply",
+"start": 87.965,
+"end": 88.355
+},
+{
+"word": "does",
+"start": 88.355,
+"end": 88.575
+},
+{
+"word": "not",
+"start": 88.575,
+"end": 88.835
+},
+{
+"word": "work",
+"start": 88.835,
+"end": 89.235
+},
+{
+"word": "unless",
+"start": 89.345,
+"end": 89.705
+},
+{
+"word": "he",
+"start": 89.705,
+"end": 89.785
+},
+{
+"word": "was",
+"start": 89.785,
+"end": 89.955
+},
+{
+"word": "right.",
+"start": 89.955,
+"end": 90.415,
+"eos": true
+},
+{
+"word": "So",
+"start": 90.768,
+"end": 91.008
+},
+{
+"word": "every",
+"start": 91.008,
+"end": 91.308
+},
+{
+"word": "time",
+"start": 91.308,
+"end": 91.698
+},
+{
+"word": "you",
+"start": 91.698,
+"end": 91.838
+},
+{
+"word": "ask",
+"start": 91.838,
+"end": 92.168
+},
+{
+"word": "for",
+"start": 92.168,
+"end": 92.308
+},
+{
+"word": "directions,",
+"start": 92.308,
+"end": 93.068
+},
+{
+"word": "you",
+"start": 93.368,
+"end": 93.628
+},
+{
+"word": "are",
+"start": 93.628,
+"end": 93.768
+},
+{
+"word": "running",
+"start": 93.768,
+"end": 94.208
+},
+{
+"word": "an",
+"start": 94.208,
+"end": 94.288
+},
+{
+"word": "experiment",
+"start": 94.288,
+"end": 95.018
+},
+{
+"word": "that",
+"start": 95.018,
+"end": 95.198
+},
+{
+"word": "proves",
+"start": 95.198,
+"end": 95.718
+},
+{
+"word": "relativity.",
+"start": 95.718,
+"end": 96.538,
+"eos": true
+},
+{
+"word": "Twice.",
+"start": 96.891,
+"end": 97.491,
+"eos": true
+}
+]

@@ -1,0 +1,31 @@
+# title: The year without a summer
+# mood: mystery
+# source: https://en.wikipedia.org/wiki/Year_Without_a_Summer
+@hook sfx=wind
+In {1816|eighteen sixteen}, summer never came. In New York State, it snowed in June.
+@why sfx=boom
+The cause was on the other side of the planet. A year earlier, Mount Tambora, in what is now Indonesia, had exploded.
+@big sfx=rumble
+It was the most powerful eruption in recorded history. A seven on the volcanic scale.
+@veil
+Ash and gas spread through the upper atmosphere, and dimmed the Sun.
+@temp
+The world cooled by less than one degree. That was enough.
+@frost sfx=wind
+In New England, frost killed crops in May. On the sixth of June, snow fell in Albany, and in Maine.
+@corn
+The corn barely ripened. Food prices soared, and thousands of families gave up and moved west.
+@europe sfx=crash
+Europe had its coldest summer in more than two hundred years. Harvests failed. There were food riots in Britain and in France.
+@geneva sfx=thunder
+And in a villa beside Lake Geneva, a group of friends on holiday were trapped indoors by endless rain.
+@contest
+To pass the time, Lord Byron proposed a contest. Everyone would write a ghost story.
+@frank sfx=zap,thunder+0.3
+An eighteen year old named Mary Shelley came up with a scientist who builds a living creature. She called it Frankenstein.
+@vamp
+Another guest wrote a tale called The Vampyre, an ancestor of Dracula.
+@bike sfx=ding
+And in Germany, with oats too scarce to feed the horses, an inventor named Karl Drais may have been inspired to build a machine you could ride without one. An early ancestor of the bicycle.
+@end
+One volcano. A lost summer, a monster, a vampire, and just possibly, the bike.

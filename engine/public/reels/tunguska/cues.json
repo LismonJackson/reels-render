@@ -1,0 +1,119 @@
+{
+"duration": 102.299,
+"title": "The explosion that left no crater",
+"mood": "mystery",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"boom",
+0.0
+]
+]
+},
+{
+"name": "hook2",
+"t": 5.039
+},
+{
+"name": "where",
+"t": 6.656,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "blast",
+"t": 15.763,
+"sfx": [
+[
+"boom",
+0.0
+],
+[
+"rumble",
+0.4
+]
+]
+},
+{
+"name": "trees",
+"t": 24.187,
+"sfx": [
+[
+"crash",
+0.0
+],
+[
+"wind",
+1.0
+]
+]
+},
+{
+"name": "far",
+"t": 32.886,
+"sfx": [
+[
+"crash",
+0.0
+]
+]
+},
+{
+"name": "people",
+"t": 37.969
+},
+{
+"name": "glow",
+"t": 45.543
+},
+{
+"name": "wait",
+"t": 51.676,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "kulik",
+"t": 56.946
+},
+{
+"name": "centre",
+"t": 65.34,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "why",
+"t": 71.824
+},
+{
+"name": "air",
+"t": 80.939,
+"sfx": [
+[
+"boom",
+0.0
+]
+]
+},
+{
+"name": "end",
+"t": 89.012
+}
+]
+}

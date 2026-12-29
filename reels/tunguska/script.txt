@@ -1,0 +1,31 @@
+# title: The explosion that left no crater
+# mood: mystery
+# source: https://en.wikipedia.org/wiki/Tunguska_event
+@hook sfx=boom
+On a summer morning in {1908|nineteen oh eight}, the sky above Siberia exploded.
+@hook2
+And it left no crater.
+@where sfx=riser
+It happened over the Tunguska river, in one of the emptiest places on Earth. A little after seven in the morning, a fireball crossed the sky.
+@blast sfx=boom,rumble+0.4
+Then came a flash, and a blast estimated at ten to fifteen megatons. That is hundreds of times the bomb dropped on Hiroshima.
+@trees sfx=crash,wind+1
+Across more than two thousand square kilometres of forest, millions of trees were knocked flat, all pointing away from the centre.
+@far sfx=crash
+Windows shattered almost two hundred kilometres away. The heat was felt at eighty.
+@people
+The region was so remote that only a few people are known to have died. At least three, all of them local Evenk people.
+@glow
+For several nights afterwards, skies across Europe and western Asia stayed strangely bright.
+@wait sfx=wind
+And then, almost nothing happened. No scientist reached the site for nineteen years.
+@kulik
+In {1927|nineteen twenty seven}, Leonid Kulik finally led an expedition into the forest, expecting to find a giant crater.
+@centre sfx=ding
+Instead, at the very centre, he found trees still standing. Scorched, stripped of their branches, but upright.
+@why
+The explanation is that nothing hit the ground. A space rock, perhaps fifty or sixty metres wide, blew apart several kilometres up.
+@air sfx=boom
+Directly below, the blast came straight down, and snapped the branches off. Further out, it struck at an angle, and flattened the forest.
+@end
+No piece of the object has ever been formally identified. It remains the largest impact event in recorded history, and it happened where almost no one was there to see it.

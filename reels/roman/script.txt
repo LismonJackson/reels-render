@@ -1,0 +1,29 @@
+# title: The spy telescope that will map the dark universe
+# mood: wonder
+# source: https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope
+@hook sfx=riser
+NASA's newest space telescope was built around a spy satellite mirror that nobody needed.
+@gift
+In {2011|twenty eleven}, America's spy satellite agency made NASA an unusual offer. It had a spare telescope, built for looking down at Earth, and it no longer needed it.
+@mirror sfx=ding
+The mirror was two point four metres across. The same size as Hubble's.
+@turn sfx=whoosh
+So NASA pointed it the other way. At the universe.
+@name
+They named it after Nancy Grace Roman, NASA's first chief of astronomy. She is known as the mother of Hubble.
+@launch sfx=rumble
+It launched on a Falcon Heavy rocket in August {2026|twenty twenty six}, and flew for three months to a point one and a half million kilometres from Earth.
+@wide
+Here is what makes it special. Hubble sees the universe through a keyhole. Roman sees a patch of sky a hundred times larger.
+@camera sfx=tick
+Its camera has three hundred megapixels. One Roman picture covers as much sky as a hundred Hubble pictures.
+@dark
+Its main job is to investigate dark energy, the mysterious something that is making the universe expand faster and faster.
+@planets sfx=pop,pop+0.3,pop+0.6
+It will also hunt for planets. Including lonely ones, drifting through the galaxy with no star at all.
+@corona
+And it carries an experimental device that blocks the glare of a star, to reveal the faint planets hiding beside it.
+@first
+In December {2026|twenty twenty six}, it sent home its first test images. Its science mission begins in January.
+@end
+A hand me down spy telescope, named for the woman behind Hubble, about to show us the universe in wide screen.

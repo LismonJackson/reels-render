@@ -1,0 +1,99 @@
+{
+"duration": 101.487,
+"title": "The golden record is now one light day away",
+"mood": "wonder",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "far",
+"t": 11.297
+},
+{
+"name": "launch",
+"t": 17.302,
+"sfx": [
+[
+"rumble",
+0.0
+]
+]
+},
+{
+"name": "sagan",
+"t": 27.981
+},
+{
+"name": "disc",
+"t": 34.931,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "hello",
+"t": 40.721
+},
+{
+"name": "sounds",
+"t": 43.745,
+"sfx": [
+[
+"thunder",
+0.0
+]
+]
+},
+{
+"name": "music",
+"t": 50.072,
+"sfx": [
+[
+"drum",
+0.0
+]
+]
+},
+{
+"name": "images",
+"t": 57.39
+},
+{
+"name": "brain",
+"t": 60.97
+},
+{
+"name": "cover",
+"t": 67.652
+},
+{
+"name": "clock",
+"t": 76.325,
+"sfx": [
+[
+"tick",
+0.0
+]
+]
+},
+{
+"name": "star",
+"t": 84.95
+},
+{
+"name": "end",
+"t": 91.179
+}
+]
+}

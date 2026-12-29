@@ -1,0 +1,135 @@
+{
+"duration": 97.169,
+"title": "The day it rained meat in Kentucky",
+"mood": "playful",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"pop",
+0.0
+],
+[
+"pop",
+0.4
+],
+[
+"pop",
+0.7
+]
+]
+},
+{
+"name": "hook2",
+"t": 5.007
+},
+{
+"name": "crouch",
+"t": 6.438,
+"sfx": [
+[
+"pop",
+3.0
+]
+]
+},
+{
+"name": "area",
+"t": 17.72
+},
+{
+"name": "taste",
+"t": 27.806,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "smell",
+"t": 34.043
+},
+{
+"name": "news",
+"t": 39.176
+},
+{
+"name": "nostoc",
+"t": 44.032
+},
+{
+"name": "micro",
+"t": 50.928,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "how",
+"t": 58.138
+},
+{
+"name": "vulture",
+"t": 60.578,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "vomit",
+"t": 66.608,
+"sfx": [
+[
+"bubble",
+0.0
+]
+]
+},
+{
+"name": "flock",
+"t": 73.283,
+"sfx": [
+[
+"pop",
+0.0
+],
+[
+"pop",
+0.3
+],
+[
+"pop",
+0.6
+],
+[
+"pop",
+0.9
+]
+]
+},
+{
+"name": "sure",
+"t": 80.326
+},
+{
+"name": "end",
+"t": 83.518,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+}
+]
+}

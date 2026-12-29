@@ -1,0 +1,4 @@
+@hook
+In {1899|eighteen ninety nine}, Nikola Tesla built a machine so powerful, it set the sky on fire.
+@dark 0.2
+Then the whole town of Colorado Springs went dark. And Tunguska wasn't even involved!

@@ -1,0 +1,99 @@
+{
+"duration": 93.588,
+"title": "A visitor older than the Sun",
+"mood": "mystery",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "name",
+"t": 8.947
+},
+{
+"name": "how",
+"t": 15.735,
+"sfx": [
+[
+"tick",
+0.0
+]
+]
+},
+{
+"name": "speed",
+"t": 19.215,
+"sfx": [
+[
+"whoosh",
+0.0
+]
+]
+},
+{
+"name": "comet",
+"t": 30.064
+},
+{
+"name": "old",
+"t": 38.501,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "older",
+"t": 46.719
+},
+{
+"name": "look",
+"t": 52.444
+},
+{
+"name": "mars",
+"t": 60.284
+},
+{
+"name": "made",
+"t": 66.608
+},
+{
+"name": "water",
+"t": 70.044,
+"sfx": [
+[
+"splash",
+0.0
+]
+]
+},
+{
+"name": "safe",
+"t": 75.579
+},
+{
+"name": "leave",
+"t": 80.793,
+"sfx": [
+[
+"whoosh",
+0.0
+]
+]
+},
+{
+"name": "end",
+"t": 86.06
+}
+]
+}

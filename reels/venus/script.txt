@@ -1,0 +1,30 @@
+# title: The planet where a day is longer than a year
+# mood: wonder
+# source: https://en.wikipedia.org/wiki/Venus
+# source: https://en.wikipedia.org/wiki/Venera_13
+@hook sfx=riser
+On Venus, a day lasts longer than a year.
+@year
+Venus circles the Sun in two hundred and twenty five Earth days. That is its year.
+@spin
+But it turns so slowly that a single rotation takes two hundred and forty three Earth days.
+@walk sfx=tick
+At the equator, the ground moves at six and a half kilometres an hour. You could outpace the planet's spin at a brisk walk.
+@back sfx=whoosh
+And it spins backwards. On Venus, the Sun rises in the west and sets in the east.
+@solar
+Because of that backwards spin, sunrise to sunrise takes one hundred and seventeen Earth days. So in a whole Venus year, you get barely two sunrises.
+@why
+Nobody is sure why. Maybe a giant collision, long ago. Maybe its thick atmosphere slowly dragged the planet to a stop, and then beyond.
+@sun
+Not that you would ever see the Sun. The sky is a permanent ceiling of sulphuric acid clouds.
+@press sfx=rumble
+The air is almost pure carbon dioxide, and it presses down ninety three times harder than on Earth. Like standing under a kilometre of ocean.
+@hot sfx=crackle
+The surface is four hundred and sixty four degrees Celsius. Hot enough to melt lead. Hotter than Mercury, which is far closer to the Sun.
+@probe sfx=crash
+The Soviet Union landed probes there. The toughest one lasted about two hours before it was cooked and crushed.
+@twin
+And yet Venus is almost exactly the size of Earth. Our twin, gone terribly wrong.
+@end
+So the next time you have a long day, remember. On Venus, it would have lasted eight months.

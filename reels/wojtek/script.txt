@@ -1,0 +1,31 @@
+# title: Wojtek, the soldier bear
+# mood: playful
+# source: https://en.wikipedia.org/wiki/Wojtek_(bear)
+@hook sfx=drum
+In the Second World War, the Polish army had a soldier who was a bear. He had a rank, a serial number, and a paybook.
+@found
+In {1942|nineteen forty two}, Polish soldiers travelling through Iran met a boy with a bear cub. Its mother had been shot by hunters.
+@bought sfx=ding
+They bought the cub, and named him {Wojtek|Voytek}.
+@milk sfx=bubble
+At first, they fed him condensed milk from an old vodka bottle.
+@grow
+He grew up among the men of the twenty second Artillery Supply Company. He wrestled with them, slept beside them on cold nights, and learned to salute.
+@beer sfx=pop
+His favourite drink was beer. He was also fond of cigarettes, which he sometimes smoked, and sometimes simply ate.
+@ship sfx=wind
+Then the company was ordered to Italy. But the British transport ship did not allow pets.
+@enlist sfx=ding
+So the Poles enlisted him. Private {Wojtek|Voytek}, officially a soldier.
+@cassino sfx=boom,boom+0.8
+In {1944|nineteen forty four} came the battle of Monte Cassino. The company's job was to haul artillery shells up to the guns.
+@carry
+And {Wojtek|Voytek}, it is said, joined in, carrying crates that weighed forty five kilograms. The story is debated, but at least one British soldier described seeing a bear carrying ammunition.
+@emblem sfx=drum
+The company made a bear carrying a shell its official emblem. And {Wojtek|Voytek} was promoted to corporal.
+@scot
+After the war, he sailed to Scotland with his unit. In {1947|nineteen forty seven}, he retired to Edinburgh Zoo.
+@zoo
+He lived there until {1963|nineteen sixty three}. By then he weighed nearly {500|five hundred} kilograms.
+@end
+Today, there are statues of him in Edinburgh, in {Kraków|Krackoof}, and in Cassino. The bear who went to war.

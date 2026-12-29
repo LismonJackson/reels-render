@@ -1,0 +1,105 @@
+{
+"duration": 103.873,
+"title": "The deepest hole ever dug",
+"mood": "tension",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"drum",
+0.0
+]
+]
+},
+{
+"name": "why",
+"t": 8.983
+},
+{
+"name": "drill",
+"t": 19.653,
+"sfx": [
+[
+"rumble",
+0.0
+]
+]
+},
+{
+"name": "deep",
+"t": 22.154
+},
+{
+"name": "water",
+"t": 32.391,
+"sfx": [
+[
+"splash",
+0.0
+]
+]
+},
+{
+"name": "fossil",
+"t": 40.095
+},
+{
+"name": "basalt",
+"t": 44.685
+},
+{
+"name": "mud",
+"t": 52.481,
+"sfx": [
+[
+"bubble",
+0.0
+]
+]
+},
+{
+"name": "heat",
+"t": 56.963,
+"sfx": [
+[
+"crackle",
+0.0
+]
+]
+},
+{
+"name": "stop",
+"t": 65.378
+},
+{
+"name": "third",
+"t": 73.935
+},
+{
+"name": "apple",
+"t": 78.584,
+"sfx": [
+[
+"whoosh",
+0.0
+]
+]
+},
+{
+"name": "legend",
+"t": 87.673,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "end",
+"t": 96.458
+}
+]
+}

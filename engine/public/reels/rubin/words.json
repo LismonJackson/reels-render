@@ -1,0 +1,1361 @@
+[
+{
+"word": "On",
+"start": 0.35,
+"end": 0.51
+},
+{
+"word": "a",
+"start": 0.51,
+"end": 0.56
+},
+{
+"word": "mountain",
+"start": 0.56,
+"end": 1.16
+},
+{
+"word": "in",
+"start": 1.16,
+"end": 1.29
+},
+{
+"word": "Chile,",
+"start": 1.29,
+"end": 1.84
+},
+{
+"word": "there",
+"start": 1.84,
+"end": 2.35
+},
+{
+"word": "is",
+"start": 2.35,
+"end": 2.47
+},
+{
+"word": "a",
+"start": 2.47,
+"end": 2.52
+},
+{
+"word": "camera",
+"start": 2.52,
+"end": 3.08
+},
+{
+"word": "with",
+"start": 3.08,
+"end": 3.27
+},
+{
+"word": "three",
+"start": 3.27,
+"end": 3.56
+},
+{
+"word": "thousand",
+"start": 3.56,
+"end": 4.02
+},
+{
+"word": "two",
+"start": 4.02,
+"end": 4.2
+},
+{
+"word": "hundred",
+"start": 4.2,
+"end": 4.52
+},
+{
+"word": "megapixels.",
+"start": 4.52,
+"end": 5.41,
+"eos": true
+},
+{
+"word": "And",
+"start": 5.765,
+"end": 5.875
+},
+{
+"word": "it",
+"start": 5.875,
+"end": 5.965
+},
+{
+"word": "is",
+"start": 5.965,
+"end": 6.105
+},
+{
+"word": "making",
+"start": 6.105,
+"end": 6.415
+},
+{
+"word": "a",
+"start": 6.415,
+"end": 6.445
+},
+{
+"word": "movie",
+"start": 6.445,
+"end": 6.945
+},
+{
+"word": "of",
+"start": 6.945,
+"end": 7.075
+},
+{
+"word": "the",
+"start": 7.075,
+"end": 7.205
+},
+{
+"word": "entire",
+"start": 7.205,
+"end": 7.685
+},
+{
+"word": "sky.",
+"start": 7.685,
+"end": 8.245,
+"eos": true
+},
+{
+"word": "The",
+"start": 8.591,
+"end": 8.681
+},
+{
+"word": "Vera",
+"start": 8.681,
+"end": 9.111
+},
+{
+"word": "Rubin",
+"start": 9.111,
+"end": 9.611
+},
+{
+"word": "Observatory",
+"start": 9.611,
+"end": 10.531
+},
+{
+"word": "sits",
+"start": 10.531,
+"end": 10.891
+},
+{
+"word": "on",
+"start": 10.891,
+"end": 11.001
+},
+{
+"word": "a",
+"start": 11.001,
+"end": 11.041
+},
+{
+"word": "peak",
+"start": 11.041,
+"end": 11.481
+},
+{
+"word": "nearly",
+"start": 11.481,
+"end": 11.841
+},
+{
+"word": "twenty",
+"start": 11.841,
+"end": 12.191
+},
+{
+"word": "seven",
+"start": 12.191,
+"end": 12.521
+},
+{
+"word": "hundred",
+"start": 12.521,
+"end": 12.871
+},
+{
+"word": "metres",
+"start": 12.871,
+"end": 13.321
+},
+{
+"word": "up,",
+"start": 13.321,
+"end": 13.621
+},
+{
+"word": "under",
+"start": 13.961,
+"end": 14.161
+},
+{
+"word": "some",
+"start": 14.161,
+"end": 14.401
+},
+{
+"word": "of",
+"start": 14.401,
+"end": 14.491
+},
+{
+"word": "the",
+"start": 14.491,
+"end": 14.571
+},
+{
+"word": "darkest",
+"start": 14.571,
+"end": 15.141
+},
+{
+"word": "skies",
+"start": 15.141,
+"end": 15.791
+},
+{
+"word": "on",
+"start": 15.791,
+"end": 15.971
+},
+{
+"word": "Earth.",
+"start": 15.971,
+"end": 16.441,
+"eos": true
+},
+{
+"word": "Its",
+"start": 16.789,
+"end": 16.949
+},
+{
+"word": "camera",
+"start": 16.949,
+"end": 17.409
+},
+{
+"word": "is",
+"start": 17.409,
+"end": 17.649
+},
+{
+"word": "the",
+"start": 17.649,
+"end": 17.729
+},
+{
+"word": "largest",
+"start": 17.729,
+"end": 18.329
+},
+{
+"word": "ever",
+"start": 18.329,
+"end": 18.559
+},
+{
+"word": "built.",
+"start": 18.559,
+"end": 18.999,
+"eos": true
+},
+{
+"word": "It",
+"start": 19.352,
+"end": 19.512
+},
+{
+"word": "is",
+"start": 19.512,
+"end": 19.642
+},
+{
+"word": "about",
+"start": 19.642,
+"end": 19.842
+},
+{
+"word": "the",
+"start": 19.842,
+"end": 19.922
+},
+{
+"word": "size",
+"start": 19.922,
+"end": 20.392
+},
+{
+"word": "of",
+"start": 20.392,
+"end": 20.472
+},
+{
+"word": "a",
+"start": 20.472,
+"end": 20.512
+},
+{
+"word": "small",
+"start": 20.512,
+"end": 20.912
+},
+{
+"word": "car.",
+"start": 20.912,
+"end": 21.422,
+"eos": true
+},
+{
+"word": "It",
+"start": 21.768,
+"end": 21.878
+},
+{
+"word": "looks",
+"start": 21.878,
+"end": 22.138
+},
+{
+"word": "through",
+"start": 22.138,
+"end": 22.358
+},
+{
+"word": "a",
+"start": 22.358,
+"end": 22.388
+},
+{
+"word": "mirror",
+"start": 22.388,
+"end": 22.788
+},
+{
+"word": "more",
+"start": 22.888,
+"end": 23.038
+},
+{
+"word": "than",
+"start": 23.038,
+"end": 23.168
+},
+{
+"word": "eight",
+"start": 23.168,
+"end": 23.428
+},
+{
+"word": "metres",
+"start": 23.428,
+"end": 23.828
+},
+{
+"word": "wide.",
+"start": 23.828,
+"end": 24.368,
+"eos": true
+},
+{
+"word": "Each",
+"start": 24.714,
+"end": 24.974
+},
+{
+"word": "picture",
+"start": 24.974,
+"end": 25.354
+},
+{
+"word": "covers",
+"start": 25.354,
+"end": 25.694
+},
+{
+"word": "a",
+"start": 25.694,
+"end": 25.734
+},
+{
+"word": "patch",
+"start": 25.734,
+"end": 26.064
+},
+{
+"word": "of",
+"start": 26.064,
+"end": 26.144
+},
+{
+"word": "sky",
+"start": 26.144,
+"end": 26.654
+},
+{
+"word": "as",
+"start": 26.654,
+"end": 26.894
+},
+{
+"word": "big",
+"start": 26.894,
+"end": 27.264
+},
+{
+"word": "as",
+"start": 27.264,
+"end": 27.404
+},
+{
+"word": "forty",
+"start": 27.404,
+"end": 27.744
+},
+{
+"word": "full",
+"start": 27.744,
+"end": 27.984
+},
+{
+"word": "Moons.",
+"start": 27.984,
+"end": 28.584,
+"eos": true
+},
+{
+"word": "To",
+"start": 28.938,
+"end": 29.028
+},
+{
+"word": "show",
+"start": 29.028,
+"end": 29.378
+},
+{
+"word": "a",
+"start": 29.378,
+"end": 29.418
+},
+{
+"word": "single",
+"start": 29.418,
+"end": 29.948
+},
+{
+"word": "image",
+"start": 29.948,
+"end": 30.388
+},
+{
+"word": "at",
+"start": 30.388,
+"end": 30.498
+},
+{
+"word": "full",
+"start": 30.498,
+"end": 30.798
+},
+{
+"word": "size,",
+"start": 30.798,
+"end": 31.408
+},
+{
+"word": "you",
+"start": 31.738,
+"end": 31.868
+},
+{
+"word": "would",
+"start": 31.868,
+"end": 32.028
+},
+{
+"word": "need",
+"start": 32.028,
+"end": 32.288
+},
+{
+"word": "almost",
+"start": 32.288,
+"end": 32.828
+},
+{
+"word": "four",
+"start": 32.828,
+"end": 33.238
+},
+{
+"word": "hundred",
+"start": 33.238,
+"end": 33.738
+},
+{
+"word": "ultra",
+"start": 33.738,
+"end": 34.078
+},
+{
+"word": "high",
+"start": 34.078,
+"end": 34.428
+},
+{
+"word": "definition",
+"start": 34.428,
+"end": 35.078
+},
+{
+"word": "TV",
+"start": 35.078,
+"end": 35.538
+},
+{
+"word": "screens.",
+"start": 35.538,
+"end": 36.248,
+"eos": true
+},
+{
+"word": "Night",
+"start": 36.596,
+"end": 36.876
+},
+{
+"word": "after",
+"start": 36.876,
+"end": 37.146
+},
+{
+"word": "night,",
+"start": 37.146,
+"end": 37.456
+},
+{
+"word": "it",
+"start": 37.456,
+"end": 37.566
+},
+{
+"word": "takes",
+"start": 37.566,
+"end": 37.836
+},
+{
+"word": "a",
+"start": 37.836,
+"end": 37.876
+},
+{
+"word": "picture,",
+"start": 37.876,
+"end": 38.456
+},
+{
+"word": "then",
+"start": 38.746,
+"end": 38.956
+},
+{
+"word": "swings",
+"start": 38.956,
+"end": 39.476
+},
+{
+"word": "to",
+"start": 39.476,
+"end": 39.576
+},
+{
+"word": "the",
+"start": 39.576,
+"end": 39.656
+},
+{
+"word": "next",
+"start": 39.656,
+"end": 39.936
+},
+{
+"word": "patch",
+"start": 39.936,
+"end": 40.256
+},
+{
+"word": "of",
+"start": 40.256,
+"end": 40.346
+},
+{
+"word": "sky.",
+"start": 40.346,
+"end": 40.986,
+"eos": true
+},
+{
+"word": "Every",
+"start": 41.333,
+"end": 41.583
+},
+{
+"word": "few",
+"start": 41.583,
+"end": 41.793
+},
+{
+"word": "nights,",
+"start": 41.793,
+"end": 42.283
+},
+{
+"word": "it",
+"start": 42.403,
+"end": 42.483
+},
+{
+"word": "has",
+"start": 42.483,
+"end": 42.643
+},
+{
+"word": "photographed",
+"start": 42.643,
+"end": 43.223
+},
+{
+"word": "the",
+"start": 43.223,
+"end": 43.363
+},
+{
+"word": "entire",
+"start": 43.363,
+"end": 43.873
+},
+{
+"word": "southern",
+"start": 43.873,
+"end": 44.273
+},
+{
+"word": "sky.",
+"start": 44.273,
+"end": 44.873,
+"eos": true
+},
+{
+"word": "Then",
+"start": 45.226,
+"end": 45.446
+},
+{
+"word": "it",
+"start": 45.446,
+"end": 45.556
+},
+{
+"word": "starts",
+"start": 45.556,
+"end": 45.946
+},
+{
+"word": "again.",
+"start": 45.946,
+"end": 46.436,
+"eos": true
+},
+{
+"word": "It",
+"start": 46.791,
+"end": 46.871
+},
+{
+"word": "will",
+"start": 46.871,
+"end": 47.011
+},
+{
+"word": "do",
+"start": 47.011,
+"end": 47.161
+},
+{
+"word": "that",
+"start": 47.161,
+"end": 47.381
+},
+{
+"word": "for",
+"start": 47.381,
+"end": 47.531
+},
+{
+"word": "ten",
+"start": 47.531,
+"end": 47.821
+},
+{
+"word": "years.",
+"start": 47.821,
+"end": 48.361,
+"eos": true
+},
+{
+"word": "The",
+"start": 48.713,
+"end": 48.793
+},
+{
+"word": "result",
+"start": 48.793,
+"end": 49.303
+},
+{
+"word": "is",
+"start": 49.303,
+"end": 49.483
+},
+{
+"word": "not",
+"start": 49.483,
+"end": 49.673
+},
+{
+"word": "a",
+"start": 49.673,
+"end": 49.713
+},
+{
+"word": "photograph.",
+"start": 49.713,
+"end": 50.573,
+"eos": true
+},
+{
+"word": "It",
+"start": 50.924,
+"end": 51.054
+},
+{
+"word": "is",
+"start": 51.054,
+"end": 51.174
+},
+{
+"word": "a",
+"start": 51.174,
+"end": 51.224
+},
+{
+"word": "time",
+"start": 51.224,
+"end": 51.674
+},
+{
+"word": "lapse",
+"start": 51.674,
+"end": 52.014
+},
+{
+"word": "of",
+"start": 52.014,
+"end": 52.084
+},
+{
+"word": "the",
+"start": 52.084,
+"end": 52.164
+},
+{
+"word": "universe.",
+"start": 52.164,
+"end": 52.794,
+"eos": true
+},
+{
+"word": "Anything",
+"start": 53.144,
+"end": 53.504
+},
+{
+"word": "that",
+"start": 53.504,
+"end": 53.664
+},
+{
+"word": "moves,",
+"start": 53.664,
+"end": 54.214
+},
+{
+"word": "flashes",
+"start": 54.264,
+"end": 54.864
+},
+{
+"word": "or",
+"start": 54.864,
+"end": 54.994
+},
+{
+"word": "explodes",
+"start": 54.994,
+"end": 55.594
+},
+{
+"word": "gets",
+"start": 55.594,
+"end": 55.854
+},
+{
+"word": "flagged.",
+"start": 55.854,
+"end": 56.444,
+"eos": true
+},
+{
+"word": "Up",
+"start": 56.797,
+"end": 56.947
+},
+{
+"word": "to",
+"start": 56.947,
+"end": 57.057
+},
+{
+"word": "ten",
+"start": 57.057,
+"end": 57.357
+},
+{
+"word": "million",
+"start": 57.357,
+"end": 57.687
+},
+{
+"word": "alerts,",
+"start": 57.687,
+"end": 58.157
+},
+{
+"word": "every",
+"start": 58.157,
+"end": 58.487
+},
+{
+"word": "night.",
+"start": 58.487,
+"end": 58.937,
+"eos": true
+},
+{
+"word": "When",
+"start": 59.285,
+"end": 59.405
+},
+{
+"word": "its",
+"start": 59.405,
+"end": 59.565
+},
+{
+"word": "first",
+"start": 59.565,
+"end": 59.945
+},
+{
+"word": "images",
+"start": 59.945,
+"end": 60.495
+},
+{
+"word": "were",
+"start": 60.495,
+"end": 60.625
+},
+{
+"word": "released",
+"start": 60.625,
+"end": 61.185
+},
+{
+"word": "in",
+"start": 61.185,
+"end": 61.375
+},
+{
+"word": "June",
+"start": 61.375,
+"end": 61.835
+},
+{
+"word": "2025,",
+"start": 61.835,
+"end": 62.955
+},
+{
+"word": "they",
+"start": 63.345,
+"end": 63.475
+},
+{
+"word": "revealed",
+"start": 63.475,
+"end": 64.005
+},
+{
+"word": "more",
+"start": 64.005,
+"end": 64.285
+},
+{
+"word": "than",
+"start": 64.285,
+"end": 64.495
+},
+{
+"word": "two",
+"start": 64.495,
+"end": 64.835
+},
+{
+"word": "thousand",
+"start": 64.835,
+"end": 65.365
+},
+{
+"word": "asteroids",
+"start": 65.365,
+"end": 66.205
+},
+{
+"word": "nobody",
+"start": 66.205,
+"end": 66.825
+},
+{
+"word": "had",
+"start": 66.825,
+"end": 67.015
+},
+{
+"word": "ever",
+"start": 67.015,
+"end": 67.305
+},
+{
+"word": "seen.",
+"start": 67.305,
+"end": 67.855,
+"eos": true
+},
+{
+"word": "In",
+"start": 68.2,
+"end": 68.31
+},
+{
+"word": "the",
+"start": 68.31,
+"end": 68.38
+},
+{
+"word": "middle",
+"start": 68.38,
+"end": 68.73
+},
+{
+"word": "of",
+"start": 68.73,
+"end": 68.82
+},
+{
+"word": "2026,",
+"start": 68.82,
+"end": 69.96
+},
+{
+"word": "the",
+"start": 69.96,
+"end": 70.28
+},
+{
+"word": "full",
+"start": 70.28,
+"end": 70.67
+},
+{
+"word": "ten",
+"start": 70.67,
+"end": 70.98
+},
+{
+"word": "year",
+"start": 70.98,
+"end": 71.19
+},
+{
+"word": "survey",
+"start": 71.19,
+"end": 71.65
+},
+{
+"word": "began.",
+"start": 71.65,
+"end": 72.25,
+"eos": true
+},
+{
+"word": "By",
+"start": 72.596,
+"end": 72.726
+},
+{
+"word": "the",
+"start": 72.726,
+"end": 72.916
+},
+{
+"word": "end,",
+"start": 72.916,
+"end": 73.316
+},
+{
+"word": "it",
+"start": 73.316,
+"end": 73.426
+},
+{
+"word": "should",
+"start": 73.426,
+"end": 73.606
+},
+{
+"word": "catalogue",
+"start": 73.606,
+"end": 74.276
+},
+{
+"word": "about",
+"start": 74.276,
+"end": 74.606
+},
+{
+"word": "twenty",
+"start": 74.606,
+"end": 74.996
+},
+{
+"word": "billion",
+"start": 74.996,
+"end": 75.476
+},
+{
+"word": "galaxies.",
+"start": 75.476,
+"end": 76.296,
+"eos": true
+},
+{
+"word": "More",
+"start": 76.643,
+"end": 76.853
+},
+{
+"word": "than",
+"start": 76.853,
+"end": 77.023
+},
+{
+"word": "two",
+"start": 77.023,
+"end": 77.323
+},
+{
+"word": "for",
+"start": 77.323,
+"end": 77.543
+},
+{
+"word": "every",
+"start": 77.543,
+"end": 77.823
+},
+{
+"word": "person",
+"start": 77.823,
+"end": 78.243
+},
+{
+"word": "on",
+"start": 78.243,
+"end": 78.423
+},
+{
+"word": "Earth.",
+"start": 78.423,
+"end": 78.853,
+"eos": true
+},
+{
+"word": "It",
+"start": 79.207,
+"end": 79.387
+},
+{
+"word": "is",
+"start": 79.387,
+"end": 79.577
+},
+{
+"word": "named",
+"start": 79.577,
+"end": 79.927
+},
+{
+"word": "for",
+"start": 79.927,
+"end": 80.127
+},
+{
+"word": "Vera",
+"start": 80.127,
+"end": 80.547
+},
+{
+"word": "Rubin,",
+"start": 80.547,
+"end": 81.167
+},
+{
+"word": "the",
+"start": 81.467,
+"end": 81.627
+},
+{
+"word": "astronomer",
+"start": 81.627,
+"end": 82.317
+},
+{
+"word": "whose",
+"start": 82.317,
+"end": 82.537
+},
+{
+"word": "studies",
+"start": 82.537,
+"end": 83.067
+},
+{
+"word": "of",
+"start": 83.067,
+"end": 83.147
+},
+{
+"word": "spinning",
+"start": 83.147,
+"end": 83.657
+},
+{
+"word": "galaxies",
+"start": 83.657,
+"end": 84.407
+},
+{
+"word": "helped",
+"start": 84.407,
+"end": 84.787
+},
+{
+"word": "reveal",
+"start": 84.787,
+"end": 85.307
+},
+{
+"word": "that",
+"start": 85.307,
+"end": 85.467
+},
+{
+"word": "most",
+"start": 85.467,
+"end": 85.827
+},
+{
+"word": "of",
+"start": 85.827,
+"end": 85.897
+},
+{
+"word": "the",
+"start": 85.897,
+"end": 85.977
+},
+{
+"word": "universe",
+"start": 85.977,
+"end": 86.577
+},
+{
+"word": "is",
+"start": 86.577,
+"end": 86.807
+},
+{
+"word": "invisible",
+"start": 86.807,
+"end": 87.467
+},
+{
+"word": "dark",
+"start": 87.467,
+"end": 87.827
+},
+{
+"word": "matter.",
+"start": 87.827,
+"end": 88.267,
+"eos": true
+},
+{
+"word": "She",
+"start": 88.622,
+"end": 88.792
+},
+{
+"word": "showed",
+"start": 88.792,
+"end": 89.142
+},
+{
+"word": "us",
+"start": 89.142,
+"end": 89.332
+},
+{
+"word": "that",
+"start": 89.332,
+"end": 89.532
+},
+{
+"word": "most",
+"start": 89.532,
+"end": 89.952
+},
+{
+"word": "of",
+"start": 89.952,
+"end": 90.012
+},
+{
+"word": "the",
+"start": 90.012,
+"end": 90.092
+},
+{
+"word": "universe",
+"start": 90.092,
+"end": 90.642
+},
+{
+"word": "is",
+"start": 90.642,
+"end": 90.832
+},
+{
+"word": "missing.",
+"start": 90.832,
+"end": 91.372,
+"eos": true
+},
+{
+"word": "Now",
+"start": 91.722,
+"end": 92.002
+},
+{
+"word": "this",
+"start": 92.002,
+"end": 92.192
+},
+{
+"word": "camera",
+"start": 92.192,
+"end": 92.562
+},
+{
+"word": "is",
+"start": 92.562,
+"end": 92.732
+},
+{
+"word": "going",
+"start": 92.732,
+"end": 92.972
+},
+{
+"word": "to",
+"start": 92.972,
+"end": 93.032
+},
+{
+"word": "look",
+"start": 93.032,
+"end": 93.252
+},
+{
+"word": "for",
+"start": 93.252,
+"end": 93.512
+},
+{
+"word": "it.",
+"start": 93.512,
+"end": 93.682,
+"eos": true
+},
+{
+"word": "Every",
+"start": 94.035,
+"end": 94.295
+},
+{
+"word": "night,",
+"start": 94.295,
+"end": 94.595
+},
+{
+"word": "for",
+"start": 94.595,
+"end": 94.765
+},
+{
+"word": "a",
+"start": 94.765,
+"end": 94.795
+},
+{
+"word": "decade.",
+"start": 94.795,
+"end": 95.435,
+"eos": true
+}
+]

@@ -1,0 +1,1361 @@
+[
+{
+"word": "The",
+"start": 0.35,
+"end": 0.42
+},
+{
+"word": "marathon",
+"start": 0.42,
+"end": 1.19
+},
+{
+"word": "at",
+"start": 1.19,
+"end": 1.3
+},
+{
+"word": "the",
+"start": 1.3,
+"end": 1.38
+},
+{
+"word": "1904",
+"start": 1.38,
+"end": 2.47
+},
+{
+"word": "Olympics",
+"start": 2.47,
+"end": 3.12
+},
+{
+"word": "may",
+"start": 3.39,
+"end": 3.59
+},
+{
+"word": "be",
+"start": 3.59,
+"end": 3.76
+},
+{
+"word": "the",
+"start": 3.76,
+"end": 3.84
+},
+{
+"word": "strangest",
+"start": 3.84,
+"end": 4.59
+},
+{
+"word": "race",
+"start": 4.59,
+"end": 4.96
+},
+{
+"word": "ever",
+"start": 4.96,
+"end": 5.27
+},
+{
+"word": "run.",
+"start": 5.27,
+"end": 5.67,
+"eos": true
+},
+{
+"word": "St.",
+"start": 6.02,
+"end": 6.57,
+"eos": true
+},
+{
+"word": "Louis,",
+"start": 6.922,
+"end": 7.292
+},
+{
+"word": "the",
+"start": 7.292,
+"end": 7.382
+},
+{
+"word": "thirtieth",
+"start": 7.382,
+"end": 7.812
+},
+{
+"word": "of",
+"start": 7.812,
+"end": 7.902
+},
+{
+"word": "August.",
+"start": 7.902,
+"end": 8.432,
+"eos": true
+},
+{
+"word": "Three",
+"start": 8.787,
+"end": 9.067
+},
+{
+"word": "in",
+"start": 9.067,
+"end": 9.157
+},
+{
+"word": "the",
+"start": 9.157,
+"end": 9.287
+},
+{
+"word": "afternoon,",
+"start": 9.287,
+"end": 10.007
+},
+{
+"word": "and",
+"start": 10.077,
+"end": 10.197
+},
+{
+"word": "about",
+"start": 10.197,
+"end": 10.477
+},
+{
+"word": "ninety",
+"start": 10.477,
+"end": 10.877
+},
+{
+"word": "degrees.",
+"start": 10.877,
+"end": 11.567,
+"eos": true
+},
+{
+"word": "The",
+"start": 11.916,
+"end": 11.986
+},
+{
+"word": "course",
+"start": 11.986,
+"end": 12.326
+},
+{
+"word": "followed",
+"start": 12.326,
+"end": 12.796
+},
+{
+"word": "dusty",
+"start": 12.796,
+"end": 13.176
+},
+{
+"word": "country",
+"start": 13.176,
+"end": 13.546
+},
+{
+"word": "roads.",
+"start": 13.546,
+"end": 14.106,
+"eos": true
+},
+{
+"word": "Officials",
+"start": 14.458,
+"end": 15.048
+},
+{
+"word": "drove",
+"start": 15.048,
+"end": 15.378
+},
+{
+"word": "ahead",
+"start": 15.378,
+"end": 15.688
+},
+{
+"word": "in",
+"start": 15.688,
+"end": 15.818
+},
+{
+"word": "cars,",
+"start": 15.818,
+"end": 16.508
+},
+{
+"word": "kicking",
+"start": 16.758,
+"end": 17.118
+},
+{
+"word": "up",
+"start": 17.118,
+"end": 17.248
+},
+{
+"word": "clouds",
+"start": 17.248,
+"end": 17.748
+},
+{
+"word": "of",
+"start": 17.748,
+"end": 17.828
+},
+{
+"word": "dust",
+"start": 17.828,
+"end": 18.258
+},
+{
+"word": "for",
+"start": 18.258,
+"end": 18.398
+},
+{
+"word": "the",
+"start": 18.398,
+"end": 18.488
+},
+{
+"word": "runners",
+"start": 18.488,
+"end": 18.918
+},
+{
+"word": "to",
+"start": 18.918,
+"end": 19.028
+},
+{
+"word": "breathe.",
+"start": 19.028,
+"end": 19.628,
+"eos": true
+},
+{
+"word": "And",
+"start": 19.974,
+"end": 20.084
+},
+{
+"word": "along",
+"start": 20.084,
+"end": 20.394
+},
+{
+"word": "the",
+"start": 20.394,
+"end": 20.454
+},
+{
+"word": "entire",
+"start": 20.454,
+"end": 20.894
+},
+{
+"word": "route,",
+"start": 20.894,
+"end": 21.314
+},
+{
+"word": "there",
+"start": 21.404,
+"end": 21.544
+},
+{
+"word": "was",
+"start": 21.544,
+"end": 21.734
+},
+{
+"word": "one",
+"start": 21.734,
+"end": 21.964
+},
+{
+"word": "well.",
+"start": 21.964,
+"end": 22.334,
+"eos": true
+},
+{
+"word": "One.",
+"start": 22.68,
+"end": 23.09,
+"eos": true
+},
+{
+"word": "The",
+"start": 23.533,
+"end": 23.603
+},
+{
+"word": "first",
+"start": 23.603,
+"end": 23.973
+},
+{
+"word": "man",
+"start": 23.973,
+"end": 24.243
+},
+{
+"word": "across",
+"start": 24.243,
+"end": 24.573
+},
+{
+"word": "the",
+"start": 24.573,
+"end": 24.653
+},
+{
+"word": "line",
+"start": 24.653,
+"end": 25.063
+},
+{
+"word": "was",
+"start": 25.063,
+"end": 25.263
+},
+{
+"word": "Fred",
+"start": 25.263,
+"end": 25.563
+},
+{
+"word": "Lorz.",
+"start": 25.563,
+"end": 26.143,
+"eos": true
+},
+{
+"word": "He",
+"start": 26.496,
+"end": 26.616
+},
+{
+"word": "was",
+"start": 26.616,
+"end": 26.796
+},
+{
+"word": "greeted",
+"start": 26.796,
+"end": 27.286
+},
+{
+"word": "as",
+"start": 27.286,
+"end": 27.556
+},
+{
+"word": "the",
+"start": 27.556,
+"end": 27.636
+},
+{
+"word": "winner,",
+"start": 27.636,
+"end": 28.116
+},
+{
+"word": "until",
+"start": 28.396,
+"end": 28.716
+},
+{
+"word": "it",
+"start": 28.716,
+"end": 28.796
+},
+{
+"word": "came",
+"start": 28.796,
+"end": 29.106
+},
+{
+"word": "out",
+"start": 29.106,
+"end": 29.376
+},
+{
+"word": "that",
+"start": 29.376,
+"end": 29.526
+},
+{
+"word": "he",
+"start": 29.526,
+"end": 29.656
+},
+{
+"word": "had",
+"start": 29.656,
+"end": 29.776
+},
+{
+"word": "covered",
+"start": 29.776,
+"end": 30.186
+},
+{
+"word": "about",
+"start": 30.186,
+"end": 30.526
+},
+{
+"word": "ten",
+"start": 30.526,
+"end": 30.856
+},
+{
+"word": "miles",
+"start": 30.856,
+"end": 31.336
+},
+{
+"word": "of",
+"start": 31.336,
+"end": 31.416
+},
+{
+"word": "the",
+"start": 31.416,
+"end": 31.486
+},
+{
+"word": "race",
+"start": 31.486,
+"end": 31.936
+},
+{
+"word": "in",
+"start": 31.936,
+"end": 32.046
+},
+{
+"word": "a",
+"start": 32.046,
+"end": 32.086
+},
+{
+"word": "car.",
+"start": 32.086,
+"end": 32.676,
+"eos": true
+},
+{
+"word": "The",
+"start": 33.026,
+"end": 33.126
+},
+{
+"word": "real",
+"start": 33.126,
+"end": 33.486
+},
+{
+"word": "leader",
+"start": 33.486,
+"end": 33.796
+},
+{
+"word": "was",
+"start": 33.796,
+"end": 33.986
+},
+{
+"word": "Thomas",
+"start": 33.986,
+"end": 34.386
+},
+{
+"word": "Hicks,",
+"start": 34.386,
+"end": 34.826
+},
+{
+"word": "and",
+"start": 34.826,
+"end": 35.156
+},
+{
+"word": "he",
+"start": 35.156,
+"end": 35.226
+},
+{
+"word": "was",
+"start": 35.226,
+"end": 35.396
+},
+{
+"word": "falling",
+"start": 35.396,
+"end": 35.876
+},
+{
+"word": "apart.",
+"start": 35.876,
+"end": 36.436,
+"eos": true
+},
+{
+"word": "His",
+"start": 36.785,
+"end": 36.934
+},
+{
+"word": "trainers",
+"start": 36.934,
+"end": 37.425
+},
+{
+"word": "refused",
+"start": 37.425,
+"end": 38.005
+},
+{
+"word": "to",
+"start": 38.005,
+"end": 38.084
+},
+{
+"word": "let",
+"start": 38.084,
+"end": 38.275
+},
+{
+"word": "him",
+"start": 38.275,
+"end": 38.415
+},
+{
+"word": "lie",
+"start": 38.415,
+"end": 38.645
+},
+{
+"word": "down.",
+"start": 38.645,
+"end": 39.124,
+"eos": true
+},
+{
+"word": "Instead,",
+"start": 39.475,
+"end": 40.025
+},
+{
+"word": "they",
+"start": 40.025,
+"end": 40.135
+},
+{
+"word": "gave",
+"start": 40.135,
+"end": 40.385
+},
+{
+"word": "him",
+"start": 40.385,
+"end": 40.535
+},
+{
+"word": "a",
+"start": 40.535,
+"end": 40.575
+},
+{
+"word": "mixture",
+"start": 40.575,
+"end": 41.065
+},
+{
+"word": "of",
+"start": 41.065,
+"end": 41.165
+},
+{
+"word": "brandy,",
+"start": 41.165,
+"end": 41.735
+},
+{
+"word": "egg",
+"start": 41.975,
+"end": 42.175
+},
+{
+"word": "white,",
+"start": 42.175,
+"end": 42.465
+},
+{
+"word": "and",
+"start": 42.465,
+"end": 42.585
+},
+{
+"word": "strychnine.",
+"start": 42.585,
+"end": 43.225,
+"eos": true
+},
+{
+"word": "Yes,",
+"start": 43.574,
+"end": 43.844
+},
+{
+"word": "the",
+"start": 43.844,
+"end": 43.944
+},
+{
+"word": "poison.",
+"start": 43.944,
+"end": 44.624,
+"eos": true
+},
+{
+"word": "In",
+"start": 44.973,
+"end": 45.103
+},
+{
+"word": "tiny",
+"start": 45.103,
+"end": 45.523
+},
+{
+"word": "doses,",
+"start": 45.523,
+"end": 46.143
+},
+{
+"word": "it",
+"start": 46.253,
+"end": 46.343
+},
+{
+"word": "was",
+"start": 46.343,
+"end": 46.523
+},
+{
+"word": "used",
+"start": 46.523,
+"end": 46.893
+},
+{
+"word": "as",
+"start": 46.893,
+"end": 47.043
+},
+{
+"word": "a",
+"start": 47.043,
+"end": 47.083
+},
+{
+"word": "stimulant.",
+"start": 47.083,
+"end": 47.833,
+"eos": true
+},
+{
+"word": "Hicks",
+"start": 48.184,
+"end": 48.454
+},
+{
+"word": "was",
+"start": 48.454,
+"end": 48.614
+},
+{
+"word": "hallucinating.",
+"start": 48.614,
+"end": 49.514,
+"eos": true
+},
+{
+"word": "His",
+"start": 49.865,
+"end": 50.035
+},
+{
+"word": "team",
+"start": 50.035,
+"end": 50.405
+},
+{
+"word": "carried",
+"start": 50.405,
+"end": 50.785
+},
+{
+"word": "him",
+"start": 50.785,
+"end": 50.935
+},
+{
+"word": "over",
+"start": 50.935,
+"end": 51.095
+},
+{
+"word": "the",
+"start": 51.095,
+"end": 51.185
+},
+{
+"word": "line",
+"start": 51.185,
+"end": 51.675
+},
+{
+"word": "while",
+"start": 51.675,
+"end": 51.945
+},
+{
+"word": "his",
+"start": 51.945,
+"end": 52.115
+},
+{
+"word": "feet",
+"start": 52.115,
+"end": 52.405
+},
+{
+"word": "shuffled",
+"start": 52.405,
+"end": 52.925
+},
+{
+"word": "in",
+"start": 52.925,
+"end": 53.025
+},
+{
+"word": "the",
+"start": 53.025,
+"end": 53.205
+},
+{
+"word": "air.",
+"start": 53.205,
+"end": 53.585,
+"eos": true
+},
+{
+"word": "He",
+"start": 53.934,
+"end": 54.124
+},
+{
+"word": "won.",
+"start": 54.124,
+"end": 54.594,
+"eos": true
+},
+{
+"word": "Then",
+"start": 54.941,
+"end": 55.201
+},
+{
+"word": "there",
+"start": 55.201,
+"end": 55.341
+},
+{
+"word": "was",
+"start": 55.341,
+"end": 55.571
+},
+{
+"word": "Andar\u00edn",
+"start": 55.571,
+"end": 56.151
+},
+{
+"word": "Carvajal,",
+"start": 56.151,
+"end": 56.941
+},
+{
+"word": "a",
+"start": 57.231,
+"end": 57.301
+},
+{
+"word": "Cuban",
+"start": 57.301,
+"end": 57.761
+},
+{
+"word": "runner",
+"start": 57.761,
+"end": 58.161
+},
+{
+"word": "who",
+"start": 58.161,
+"end": 58.331
+},
+{
+"word": "had",
+"start": 58.331,
+"end": 58.441
+},
+{
+"word": "hitchhiked",
+"start": 58.441,
+"end": 59.021
+},
+{
+"word": "to",
+"start": 59.021,
+"end": 59.151
+},
+{
+"word": "St.",
+"start": 59.151,
+"end": 59.601,
+"eos": true
+},
+{
+"word": "Louis",
+"start": 59.947,
+"end": 60.297
+},
+{
+"word": "after",
+"start": 60.297,
+"end": 60.587
+},
+{
+"word": "losing",
+"start": 60.587,
+"end": 60.997
+},
+{
+"word": "his",
+"start": 60.997,
+"end": 61.187
+},
+{
+"word": "money",
+"start": 61.187,
+"end": 61.437
+},
+{
+"word": "gambling.",
+"start": 61.437,
+"end": 61.967,
+"eos": true
+},
+{
+"word": "He",
+"start": 62.317,
+"end": 62.437
+},
+{
+"word": "ran",
+"start": 62.437,
+"end": 62.707
+},
+{
+"word": "in",
+"start": 62.707,
+"end": 62.797
+},
+{
+"word": "street",
+"start": 62.797,
+"end": 63.097
+},
+{
+"word": "clothes,",
+"start": 63.097,
+"end": 63.697
+},
+{
+"word": "cut",
+"start": 63.697,
+"end": 64.027
+},
+{
+"word": "off",
+"start": 64.027,
+"end": 64.227
+},
+{
+"word": "at",
+"start": 64.227,
+"end": 64.307
+},
+{
+"word": "the",
+"start": 64.307,
+"end": 64.377
+},
+{
+"word": "knee.",
+"start": 64.377,
+"end": 64.817,
+"eos": true
+},
+{
+"word": "He",
+"start": 65.165,
+"end": 65.255
+},
+{
+"word": "had",
+"start": 65.255,
+"end": 65.345
+},
+{
+"word": "not",
+"start": 65.345,
+"end": 65.565
+},
+{
+"word": "eaten",
+"start": 65.565,
+"end": 65.875
+},
+{
+"word": "in",
+"start": 65.875,
+"end": 66.005
+},
+{
+"word": "forty",
+"start": 66.005,
+"end": 66.405
+},
+{
+"word": "hours.",
+"start": 66.405,
+"end": 67.015,
+"eos": true
+},
+{
+"word": "So",
+"start": 67.362,
+"end": 67.552
+},
+{
+"word": "he",
+"start": 67.552,
+"end": 67.622
+},
+{
+"word": "stole",
+"start": 67.622,
+"end": 67.982
+},
+{
+"word": "two",
+"start": 67.982,
+"end": 68.262
+},
+{
+"word": "peaches",
+"start": 68.262,
+"end": 68.812
+},
+{
+"word": "from",
+"start": 68.812,
+"end": 68.962
+},
+{
+"word": "a",
+"start": 68.962,
+"end": 68.992
+},
+{
+"word": "spectator,",
+"start": 68.992,
+"end": 69.792
+},
+{
+"word": "then",
+"start": 70.042,
+"end": 70.272
+},
+{
+"word": "stopped",
+"start": 70.272,
+"end": 70.782
+},
+{
+"word": "at",
+"start": 70.782,
+"end": 70.912
+},
+{
+"word": "an",
+"start": 70.912,
+"end": 71.012
+},
+{
+"word": "orchard,",
+"start": 71.012,
+"end": 71.622
+},
+{
+"word": "ate",
+"start": 71.862,
+"end": 72.072
+},
+{
+"word": "some",
+"start": 72.072,
+"end": 72.342
+},
+{
+"word": "rotten",
+"start": 72.342,
+"end": 72.732
+},
+{
+"word": "apples,",
+"start": 72.732,
+"end": 73.282
+},
+{
+"word": "got",
+"start": 73.282,
+"end": 73.542
+},
+{
+"word": "stomach",
+"start": 73.542,
+"end": 73.992
+},
+{
+"word": "cramps,",
+"start": 73.992,
+"end": 74.512
+},
+{
+"word": "and",
+"start": 74.512,
+"end": 74.642
+},
+{
+"word": "took",
+"start": 74.642,
+"end": 74.802
+},
+{
+"word": "a",
+"start": 74.802,
+"end": 74.852
+},
+{
+"word": "nap.",
+"start": 74.852,
+"end": 75.302,
+"eos": true
+},
+{
+"word": "He",
+"start": 75.649,
+"end": 75.789
+},
+{
+"word": "still",
+"start": 75.789,
+"end": 76.079
+},
+{
+"word": "finished",
+"start": 76.079,
+"end": 76.409
+},
+{
+"word": "fourth.",
+"start": 76.409,
+"end": 76.959,
+"eos": true
+},
+{
+"word": "Len",
+"start": 77.307,
+"end": 77.657
+},
+{
+"word": "Taunyane,",
+"start": 77.657,
+"end": 78.457
+},
+{
+"word": "one",
+"start": 78.617,
+"end": 78.737
+},
+{
+"word": "of",
+"start": 78.737,
+"end": 78.817
+},
+{
+"word": "the",
+"start": 78.817,
+"end": 78.897
+},
+{
+"word": "first",
+"start": 78.897,
+"end": 79.387
+},
+{
+"word": "Africans",
+"start": 79.387,
+"end": 80.017
+},
+{
+"word": "to",
+"start": 80.017,
+"end": 80.117
+},
+{
+"word": "run",
+"start": 80.117,
+"end": 80.517
+},
+{
+"word": "in",
+"start": 80.517,
+"end": 80.627
+},
+{
+"word": "the",
+"start": 80.627,
+"end": 80.787
+},
+{
+"word": "Olympics,",
+"start": 80.787,
+"end": 81.447
+},
+{
+"word": "was",
+"start": 81.797,
+"end": 81.987
+},
+{
+"word": "chased",
+"start": 81.987,
+"end": 82.477
+},
+{
+"word": "about",
+"start": 82.477,
+"end": 82.697
+},
+{
+"word": "a",
+"start": 82.697,
+"end": 82.727
+},
+{
+"word": "mile",
+"start": 82.727,
+"end": 83.177
+},
+{
+"word": "off",
+"start": 83.177,
+"end": 83.417
+},
+{
+"word": "course",
+"start": 83.417,
+"end": 83.847
+},
+{
+"word": "by",
+"start": 83.847,
+"end": 84.037
+},
+{
+"word": "a",
+"start": 84.037,
+"end": 84.137
+},
+{
+"word": "dog.",
+"start": 84.137,
+"end": 84.737,
+"eos": true
+},
+{
+"word": "He",
+"start": 85.09,
+"end": 85.21
+},
+{
+"word": "came",
+"start": 85.21,
+"end": 85.5
+},
+{
+"word": "ninth.",
+"start": 85.5,
+"end": 86.06,
+"eos": true
+},
+{
+"word": "Of",
+"start": 86.408,
+"end": 86.518
+},
+{
+"word": "thirty",
+"start": 86.518,
+"end": 86.868
+},
+{
+"word": "two",
+"start": 86.868,
+"end": 87.068
+},
+{
+"word": "starters,",
+"start": 87.068,
+"end": 87.618
+},
+{
+"word": "only",
+"start": 87.618,
+"end": 87.948
+},
+{
+"word": "fourteen",
+"start": 87.948,
+"end": 88.458
+},
+{
+"word": "finished.",
+"start": 88.458,
+"end": 89.038,
+"eos": true
+},
+{
+"word": "The",
+"start": 89.388,
+"end": 89.448
+},
+{
+"word": "winning",
+"start": 89.448,
+"end": 89.718
+},
+{
+"word": "time",
+"start": 89.718,
+"end": 90.088
+},
+{
+"word": "was",
+"start": 90.088,
+"end": 90.308
+},
+{
+"word": "three",
+"start": 90.308,
+"end": 90.628
+},
+{
+"word": "hours",
+"start": 90.628,
+"end": 91.118
+},
+{
+"word": "and",
+"start": 91.118,
+"end": 91.248
+},
+{
+"word": "twenty",
+"start": 91.248,
+"end": 91.568
+},
+{
+"word": "eight",
+"start": 91.568,
+"end": 91.718
+},
+{
+"word": "minutes.",
+"start": 91.718,
+"end": 92.218,
+"eos": true
+},
+{
+"word": "It",
+"start": 92.573,
+"end": 92.683
+},
+{
+"word": "is",
+"start": 92.683,
+"end": 92.773
+},
+{
+"word": "still",
+"start": 92.773,
+"end": 93.043
+},
+{
+"word": "the",
+"start": 93.043,
+"end": 93.123
+},
+{
+"word": "slowest",
+"start": 93.123,
+"end": 93.723
+},
+{
+"word": "in",
+"start": 93.723,
+"end": 93.833
+},
+{
+"word": "Olympic",
+"start": 93.833,
+"end": 94.243
+},
+{
+"word": "history.",
+"start": 94.243,
+"end": 94.773,
+"eos": true
+}
+]

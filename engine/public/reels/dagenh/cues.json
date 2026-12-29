@@ -1,0 +1,121 @@
+{
+"duration": 97.366,
+"title": "The day Sweden switched sides",
+"mood": "playful",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "why",
+"t": 8.848
+},
+{
+"name": "cars",
+"t": 13.291,
+"sfx": [
+[
+"crash",
+3.0
+]
+]
+},
+{
+"name": "vote",
+"t": 21.786
+},
+{
+"name": "anyway",
+"t": 29.628,
+"sfx": [
+[
+"pop",
+0.0
+]
+]
+},
+{
+"name": "prep",
+"t": 31.514
+},
+{
+"name": "bus",
+"t": 39.234
+},
+{
+"name": "song",
+"t": 44.773,
+"sfx": [
+[
+"drum",
+0.0
+],
+[
+"drum",
+0.4
+]
+]
+},
+{
+"name": "night",
+"t": 52.543
+},
+{
+"name": "stop",
+"t": 58.758,
+"sfx": [
+[
+"tick",
+0.0
+],
+[
+"tick",
+1.0
+],
+[
+"tick",
+2.0
+]
+]
+},
+{
+"name": "go",
+"t": 66.801,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "result",
+"t": 71.404
+},
+{
+"name": "why2",
+"t": 79.878
+},
+{
+"name": "fade",
+"t": 84.652
+},
+{
+"name": "end",
+"t": 89.701,
+"sfx": [
+[
+"pop",
+0.0
+]
+]
+}
+]
+}

@@ -1,0 +1,30 @@
+# title: Lightning is five times hotter than the Sun
+# mood: epic
+# source: https://en.wikipedia.org/wiki/Lightning
+# source: https://en.wikipedia.org/wiki/Roy_Sullivan
+@hook sfx=thunder
+A bolt of lightning is about five times hotter than the surface of the Sun.
+@count sfx=zap,zap+0.4,zap+0.8
+And right now, it is striking somewhere on Earth about forty four times every second. That is one point four billion flashes a year.
+@cloud
+It starts inside a storm cloud, where ice crystals and soft hail collide and scrape electric charge off each other.
+@charge
+The top of the cloud turns positive. The bottom turns negative. And the tension builds until the air itself gives way.
+@leader sfx=crackle
+A faint channel zigzags down from the cloud, step by step.
+@return sfx=thunder
+The instant it touches the ground, a surge of current races back up at a third of the speed of light. That is the flash you see.
+@amps
+A typical bolt carries about thirty thousand amps.
+@thunder sfx=boom
+The air around it heats to thirty thousand degrees, so fast that it explodes outward. That shock wave is thunder.
+@count2 sfx=tick,tick+1,tick+2
+So you can measure it. Count the seconds from flash to bang, divide by three, and that is the distance in kilometres.
+@twice sfx=zap
+And lightning absolutely strikes the same place twice. The Empire State Building is hit about twenty three times a year.
+@lake sfx=thunder
+The lightning capital of the world is Lake Maracaibo in Venezuela, where storms flash on nearly three hundred nights a year.
+@sullivan sfx=zap
+And a park ranger named Roy Sullivan holds the record for being struck the most times. Seven. He survived every one.
+@end
+One spark. Five times hotter than the Sun, forty four times a second. And scientists still do not fully understand how it starts.

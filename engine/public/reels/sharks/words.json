@@ -1,0 +1,1317 @@
+[
+{
+"word": "Sharks",
+"start": 0.35,
+"end": 0.72
+},
+{
+"word": "are",
+"start": 0.72,
+"end": 0.86
+},
+{
+"word": "older",
+"start": 0.86,
+"end": 1.19
+},
+{
+"word": "than",
+"start": 1.19,
+"end": 1.35
+},
+{
+"word": "trees.",
+"start": 1.35,
+"end": 1.98,
+"eos": true
+},
+{
+"word": "Not",
+"start": 2.332,
+"end": 2.612
+},
+{
+"word": "older",
+"start": 2.612,
+"end": 2.902
+},
+{
+"word": "than",
+"start": 2.902,
+"end": 3.062
+},
+{
+"word": "some",
+"start": 3.062,
+"end": 3.312
+},
+{
+"word": "trees.",
+"start": 3.312,
+"end": 3.912,
+"eos": true
+},
+{
+"word": "Older",
+"start": 4.265,
+"end": 4.605
+},
+{
+"word": "than",
+"start": 4.605,
+"end": 4.775
+},
+{
+"word": "trees",
+"start": 4.775,
+"end": 5.315
+},
+{
+"word": "as",
+"start": 5.315,
+"end": 5.465
+},
+{
+"word": "a",
+"start": 5.465,
+"end": 5.515
+},
+{
+"word": "thing",
+"start": 5.515,
+"end": 5.825
+},
+{
+"word": "that",
+"start": 5.825,
+"end": 5.955
+},
+{
+"word": "exists.",
+"start": 5.955,
+"end": 6.605,
+"eos": true
+},
+{
+"word": "The",
+"start": 6.952,
+"end": 7.072
+},
+{
+"word": "oldest",
+"start": 7.072,
+"end": 7.512
+},
+{
+"word": "shark",
+"start": 7.512,
+"end": 7.962
+},
+{
+"word": "like",
+"start": 7.962,
+"end": 8.172
+},
+{
+"word": "scales",
+"start": 8.172,
+"end": 8.762
+},
+{
+"word": "ever",
+"start": 8.762,
+"end": 8.982
+},
+{
+"word": "found",
+"start": 8.982,
+"end": 9.512
+},
+{
+"word": "are",
+"start": 9.642,
+"end": 9.782
+},
+{
+"word": "about",
+"start": 9.782,
+"end": 10.072
+},
+{
+"word": "four",
+"start": 10.072,
+"end": 10.482
+},
+{
+"word": "hundred",
+"start": 10.482,
+"end": 10.912
+},
+{
+"word": "and",
+"start": 10.912,
+"end": 11.032
+},
+{
+"word": "fifty",
+"start": 11.032,
+"end": 11.442
+},
+{
+"word": "million",
+"start": 11.442,
+"end": 11.842
+},
+{
+"word": "years",
+"start": 11.842,
+"end": 12.122
+},
+{
+"word": "old.",
+"start": 12.122,
+"end": 12.562,
+"eos": true
+},
+{
+"word": "The",
+"start": 12.916,
+"end": 13.066
+},
+{
+"word": "earliest",
+"start": 13.066,
+"end": 13.526
+},
+{
+"word": "known",
+"start": 13.526,
+"end": 13.846
+},
+{
+"word": "trees",
+"start": 13.846,
+"end": 14.356
+},
+{
+"word": "do",
+"start": 14.356,
+"end": 14.486
+},
+{
+"word": "not",
+"start": 14.486,
+"end": 14.776
+},
+{
+"word": "show",
+"start": 14.776,
+"end": 15.106
+},
+{
+"word": "up",
+"start": 15.106,
+"end": 15.366
+},
+{
+"word": "until",
+"start": 15.526,
+"end": 15.846
+},
+{
+"word": "about",
+"start": 15.846,
+"end": 16.156
+},
+{
+"word": "sixty",
+"start": 16.156,
+"end": 16.636
+},
+{
+"word": "five",
+"start": 16.636,
+"end": 17.046
+},
+{
+"word": "million",
+"start": 17.046,
+"end": 17.486
+},
+{
+"word": "years",
+"start": 17.486,
+"end": 17.796
+},
+{
+"word": "later.",
+"start": 17.796,
+"end": 18.246,
+"eos": true
+},
+{
+"word": "Trees",
+"start": 18.595,
+"end": 19.025
+},
+{
+"word": "are",
+"start": 19.025,
+"end": 19.125
+},
+{
+"word": "the",
+"start": 19.125,
+"end": 19.205
+},
+{
+"word": "newcomers.",
+"start": 19.205,
+"end": 19.945,
+"eos": true
+},
+{
+"word": "So",
+"start": 20.291,
+"end": 20.541
+},
+{
+"word": "for",
+"start": 20.541,
+"end": 20.691
+},
+{
+"word": "millions",
+"start": 20.691,
+"end": 21.211
+},
+{
+"word": "of",
+"start": 21.211,
+"end": 21.311
+},
+{
+"word": "years",
+"start": 21.311,
+"end": 21.771
+},
+{
+"word": "there",
+"start": 21.771,
+"end": 21.921
+},
+{
+"word": "were",
+"start": 21.921,
+"end": 22.061
+},
+{
+"word": "sharks",
+"start": 22.061,
+"end": 22.541
+},
+{
+"word": "in",
+"start": 22.541,
+"end": 22.651
+},
+{
+"word": "the",
+"start": 22.651,
+"end": 22.731
+},
+{
+"word": "sea,",
+"start": 22.731,
+"end": 23.251
+},
+{
+"word": "and",
+"start": 23.421,
+"end": 23.651
+},
+{
+"word": "not",
+"start": 23.651,
+"end": 23.891
+},
+{
+"word": "one",
+"start": 23.891,
+"end": 24.191
+},
+{
+"word": "forest",
+"start": 24.191,
+"end": 24.771
+},
+{
+"word": "on",
+"start": 24.771,
+"end": 24.931
+},
+{
+"word": "Earth.",
+"start": 24.931,
+"end": 25.381,
+"eos": true
+},
+{
+"word": "They",
+"start": 25.731,
+"end": 25.871
+},
+{
+"word": "were",
+"start": 25.871,
+"end": 26.041
+},
+{
+"word": "already",
+"start": 26.041,
+"end": 26.531
+},
+{
+"word": "ancient",
+"start": 26.531,
+"end": 27.151
+},
+{
+"word": "when",
+"start": 27.151,
+"end": 27.271
+},
+{
+"word": "the",
+"start": 27.271,
+"end": 27.331
+},
+{
+"word": "first",
+"start": 27.331,
+"end": 27.741
+},
+{
+"word": "dinosaurs",
+"start": 27.741,
+"end": 28.411
+},
+{
+"word": "appeared.",
+"start": 28.411,
+"end": 28.981,
+"eos": true
+},
+{
+"word": "And",
+"start": 29.331,
+"end": 29.441
+},
+{
+"word": "they",
+"start": 29.441,
+"end": 29.571
+},
+{
+"word": "swam",
+"start": 29.571,
+"end": 29.971
+},
+{
+"word": "straight",
+"start": 29.971,
+"end": 30.411
+},
+{
+"word": "through",
+"start": 30.411,
+"end": 30.661
+},
+{
+"word": "the",
+"start": 30.661,
+"end": 30.801
+},
+{
+"word": "asteroid",
+"start": 30.801,
+"end": 31.531
+},
+{
+"word": "that",
+"start": 31.531,
+"end": 31.661
+},
+{
+"word": "wiped",
+"start": 31.661,
+"end": 32.061
+},
+{
+"word": "the",
+"start": 32.061,
+"end": 32.151
+},
+{
+"word": "dinosaurs",
+"start": 32.151,
+"end": 32.851
+},
+{
+"word": "out.",
+"start": 32.851,
+"end": 33.111,
+"eos": true
+},
+{
+"word": "Part",
+"start": 33.465,
+"end": 33.695
+},
+{
+"word": "of",
+"start": 33.695,
+"end": 33.765
+},
+{
+"word": "the",
+"start": 33.765,
+"end": 33.845
+},
+{
+"word": "secret",
+"start": 33.845,
+"end": 34.465
+},
+{
+"word": "is",
+"start": 34.465,
+"end": 34.615
+},
+{
+"word": "the",
+"start": 34.615,
+"end": 34.695
+},
+{
+"word": "design.",
+"start": 34.695,
+"end": 35.355,
+"eos": true
+},
+{
+"word": "A",
+"start": 35.705,
+"end": 35.755
+},
+{
+"word": "shark",
+"start": 35.755,
+"end": 36.135
+},
+{
+"word": "has",
+"start": 36.135,
+"end": 36.295
+},
+{
+"word": "no",
+"start": 36.295,
+"end": 36.505
+},
+{
+"word": "bones",
+"start": 36.505,
+"end": 36.885
+},
+{
+"word": "at",
+"start": 36.885,
+"end": 37.015
+},
+{
+"word": "all.",
+"start": 37.015,
+"end": 37.315,
+"eos": true
+},
+{
+"word": "Its",
+"start": 37.663,
+"end": 37.843
+},
+{
+"word": "skeleton",
+"start": 37.843,
+"end": 38.333
+},
+{
+"word": "is",
+"start": 38.333,
+"end": 38.483
+},
+{
+"word": "cartilage,",
+"start": 38.483,
+"end": 39.223
+},
+{
+"word": "about",
+"start": 39.423,
+"end": 39.673
+},
+{
+"word": "half",
+"start": 39.673,
+"end": 39.993
+},
+{
+"word": "as",
+"start": 39.993,
+"end": 40.143
+},
+{
+"word": "dense",
+"start": 40.143,
+"end": 40.513
+},
+{
+"word": "as",
+"start": 40.513,
+"end": 40.673
+},
+{
+"word": "bone.",
+"start": 40.673,
+"end": 41.213,
+"eos": true
+},
+{
+"word": "Light,",
+"start": 41.566,
+"end": 41.886
+},
+{
+"word": "flexible,",
+"start": 41.886,
+"end": 42.566
+},
+{
+"word": "and",
+"start": 42.566,
+"end": 42.776
+},
+{
+"word": "built",
+"start": 42.776,
+"end": 42.996
+},
+{
+"word": "to",
+"start": 42.996,
+"end": 43.096
+},
+{
+"word": "keep",
+"start": 43.096,
+"end": 43.316
+},
+{
+"word": "moving.",
+"start": 43.316,
+"end": 43.826,
+"eos": true
+},
+{
+"word": "Its",
+"start": 44.176,
+"end": 44.366
+},
+{
+"word": "teeth",
+"start": 44.366,
+"end": 44.676
+},
+{
+"word": "are",
+"start": 44.676,
+"end": 44.776
+},
+{
+"word": "disposable.",
+"start": 44.776,
+"end": 45.626,
+"eos": true
+},
+{
+"word": "They",
+"start": 45.976,
+"end": 46.176
+},
+{
+"word": "are",
+"start": 46.176,
+"end": 46.286
+},
+{
+"word": "constantly",
+"start": 46.286,
+"end": 46.956
+},
+{
+"word": "replaced,",
+"start": 46.956,
+"end": 47.666
+},
+{
+"word": "and",
+"start": 47.886,
+"end": 48.046
+},
+{
+"word": "some",
+"start": 48.046,
+"end": 48.296
+},
+{
+"word": "sharks",
+"start": 48.296,
+"end": 48.776
+},
+{
+"word": "go",
+"start": 48.776,
+"end": 48.976
+},
+{
+"word": "through",
+"start": 48.976,
+"end": 49.256
+},
+{
+"word": "thirty",
+"start": 49.256,
+"end": 49.686
+},
+{
+"word": "thousand",
+"start": 49.686,
+"end": 50.246
+},
+{
+"word": "in",
+"start": 50.246,
+"end": 50.336
+},
+{
+"word": "a",
+"start": 50.336,
+"end": 50.366
+},
+{
+"word": "lifetime.",
+"start": 50.366,
+"end": 51.166,
+"eos": true
+},
+{
+"word": "And",
+"start": 51.52,
+"end": 51.67
+},
+{
+"word": "it",
+"start": 51.67,
+"end": 51.75
+},
+{
+"word": "has",
+"start": 51.75,
+"end": 51.92
+},
+{
+"word": "a",
+"start": 51.92,
+"end": 51.97
+},
+{
+"word": "sixth",
+"start": 51.97,
+"end": 52.37
+},
+{
+"word": "sense.",
+"start": 52.37,
+"end": 52.83,
+"eos": true
+},
+{
+"word": "Pores",
+"start": 53.185,
+"end": 53.625
+},
+{
+"word": "on",
+"start": 53.625,
+"end": 53.765
+},
+{
+"word": "its",
+"start": 53.765,
+"end": 53.965
+},
+{
+"word": "snout",
+"start": 53.965,
+"end": 54.345
+},
+{
+"word": "detect",
+"start": 54.485,
+"end": 54.915
+},
+{
+"word": "the",
+"start": 54.915,
+"end": 55.015
+},
+{
+"word": "faint",
+"start": 55.015,
+"end": 55.435
+},
+{
+"word": "electric",
+"start": 55.435,
+"end": 55.965
+},
+{
+"word": "fields",
+"start": 55.965,
+"end": 56.535
+},
+{
+"word": "that",
+"start": 56.535,
+"end": 56.775
+},
+{
+"word": "every",
+"start": 56.775,
+"end": 57.095
+},
+{
+"word": "living",
+"start": 57.095,
+"end": 57.485
+},
+{
+"word": "thing",
+"start": 57.485,
+"end": 57.745
+},
+{
+"word": "gives",
+"start": 57.745,
+"end": 58.035
+},
+{
+"word": "off.",
+"start": 58.035,
+"end": 58.475,
+"eos": true
+},
+{
+"word": "No",
+"start": 58.828,
+"end": 59.148
+},
+{
+"word": "animal",
+"start": 59.148,
+"end": 59.658
+},
+{
+"word": "is",
+"start": 59.658,
+"end": 59.848
+},
+{
+"word": "more",
+"start": 59.848,
+"end": 60.058
+},
+{
+"word": "sensitive",
+"start": 60.058,
+"end": 60.658
+},
+{
+"word": "to",
+"start": 60.658,
+"end": 60.828
+},
+{
+"word": "electricity.",
+"start": 60.828,
+"end": 61.618,
+"eos": true
+},
+{
+"word": "Today",
+"start": 61.969,
+"end": 62.449
+},
+{
+"word": "there",
+"start": 62.449,
+"end": 62.579
+},
+{
+"word": "are",
+"start": 62.579,
+"end": 62.659
+},
+{
+"word": "more",
+"start": 62.659,
+"end": 62.869
+},
+{
+"word": "than",
+"start": 62.869,
+"end": 63.009
+},
+{
+"word": "five",
+"start": 63.009,
+"end": 63.429
+},
+{
+"word": "hundred",
+"start": 63.429,
+"end": 63.799
+},
+{
+"word": "species.",
+"start": 63.799,
+"end": 64.559,
+"eos": true
+},
+{
+"word": "One",
+"start": 64.913,
+"end": 65.093
+},
+{
+"word": "is",
+"start": 65.093,
+"end": 65.193
+},
+{
+"word": "small",
+"start": 65.193,
+"end": 65.613
+},
+{
+"word": "enough",
+"start": 65.613,
+"end": 65.833
+},
+{
+"word": "to",
+"start": 65.833,
+"end": 65.953
+},
+{
+"word": "fit",
+"start": 65.953,
+"end": 66.193
+},
+{
+"word": "in",
+"start": 66.193,
+"end": 66.263
+},
+{
+"word": "your",
+"start": 66.263,
+"end": 66.363
+},
+{
+"word": "hand.",
+"start": 66.363,
+"end": 66.873,
+"eos": true
+},
+{
+"word": "One",
+"start": 67.228,
+"end": 67.478
+},
+{
+"word": "is",
+"start": 67.478,
+"end": 67.628
+},
+{
+"word": "as",
+"start": 67.628,
+"end": 67.758
+},
+{
+"word": "long",
+"start": 67.758,
+"end": 68.028
+},
+{
+"word": "as",
+"start": 68.028,
+"end": 68.118
+},
+{
+"word": "a",
+"start": 68.118,
+"end": 68.158
+},
+{
+"word": "bus.",
+"start": 68.158,
+"end": 68.638,
+"eos": true
+},
+{
+"word": "And",
+"start": 68.989,
+"end": 69.129
+},
+{
+"word": "then",
+"start": 69.129,
+"end": 69.339
+},
+{
+"word": "there",
+"start": 69.339,
+"end": 69.549
+},
+{
+"word": "is",
+"start": 69.549,
+"end": 69.729
+},
+{
+"word": "the",
+"start": 69.729,
+"end": 69.819
+},
+{
+"word": "Greenland",
+"start": 69.819,
+"end": 70.449
+},
+{
+"word": "shark,",
+"start": 70.449,
+"end": 71.019
+},
+{
+"word": "drifting",
+"start": 71.279,
+"end": 71.789
+},
+{
+"word": "in",
+"start": 71.789,
+"end": 71.889
+},
+{
+"word": "the",
+"start": 71.889,
+"end": 71.969
+},
+{
+"word": "dark,",
+"start": 71.969,
+"end": 72.459
+},
+{
+"word": "freezing",
+"start": 72.459,
+"end": 73.049
+},
+{
+"word": "water",
+"start": 73.049,
+"end": 73.469
+},
+{
+"word": "of",
+"start": 73.469,
+"end": 73.569
+},
+{
+"word": "the",
+"start": 73.569,
+"end": 73.709
+},
+{
+"word": "Arctic.",
+"start": 73.709,
+"end": 74.319,
+"eos": true
+},
+{
+"word": "One",
+"start": 74.669,
+"end": 74.909
+},
+{
+"word": "was",
+"start": 74.909,
+"end": 75.179
+},
+{
+"word": "estimated",
+"start": 75.179,
+"end": 75.889
+},
+{
+"word": "to",
+"start": 75.889,
+"end": 76.059
+},
+{
+"word": "be",
+"start": 76.059,
+"end": 76.179
+},
+{
+"word": "nearly",
+"start": 76.179,
+"end": 76.529
+},
+{
+"word": "four",
+"start": 76.529,
+"end": 76.959
+},
+{
+"word": "hundred",
+"start": 76.959,
+"end": 77.309
+},
+{
+"word": "years",
+"start": 77.309,
+"end": 77.569
+},
+{
+"word": "old.",
+"start": 77.569,
+"end": 78.019,
+"eos": true
+},
+{
+"word": "It",
+"start": 78.368,
+"end": 78.49
+},
+{
+"word": "could",
+"start": 78.49,
+"end": 78.796
+},
+{
+"word": "have",
+"start": 78.796,
+"end": 79.041
+},
+{
+"word": "been",
+"start": 79.041,
+"end": 79.285
+},
+{
+"word": "swimming",
+"start": 79.285,
+"end": 79.775
+},
+{
+"word": "before",
+"start": 79.775,
+"end": 80.142
+},
+{
+"word": "Isaac",
+"start": 80.142,
+"end": 80.448
+},
+{
+"word": "Newton",
+"start": 80.448,
+"end": 80.815
+},
+{
+"word": "was",
+"start": 80.815,
+"end": 80.998
+},
+{
+"word": "born.",
+"start": 80.998,
+"end": 81.243,
+"eos": true
+},
+{
+"word": "That",
+"start": 81.583,
+"end": 81.743
+},
+{
+"word": "makes",
+"start": 81.743,
+"end": 82.053
+},
+{
+"word": "it",
+"start": 82.053,
+"end": 82.173
+},
+{
+"word": "the",
+"start": 82.173,
+"end": 82.253
+},
+{
+"word": "longest",
+"start": 82.253,
+"end": 82.883
+},
+{
+"word": "lived",
+"start": 82.883,
+"end": 83.163
+},
+{
+"word": "animal",
+"start": 83.163,
+"end": 83.693
+},
+{
+"word": "with",
+"start": 83.723,
+"end": 83.843
+},
+{
+"word": "a",
+"start": 83.843,
+"end": 83.883
+},
+{
+"word": "backbone",
+"start": 83.883,
+"end": 84.453
+},
+{
+"word": "ever",
+"start": 84.453,
+"end": 84.723
+},
+{
+"word": "found.",
+"start": 84.723,
+"end": 85.333,
+"eos": true
+},
+{
+"word": "Four",
+"start": 85.681,
+"end": 85.921
+},
+{
+"word": "hundred",
+"start": 85.921,
+"end": 86.381
+},
+{
+"word": "and",
+"start": 86.381,
+"end": 86.501
+},
+{
+"word": "fifty",
+"start": 86.501,
+"end": 86.901
+},
+{
+"word": "million",
+"start": 86.901,
+"end": 87.291
+},
+{
+"word": "years.",
+"start": 87.291,
+"end": 87.841,
+"eos": true
+},
+{
+"word": "Older",
+"start": 88.192,
+"end": 88.502
+},
+{
+"word": "than",
+"start": 88.502,
+"end": 88.652
+},
+{
+"word": "trees.",
+"start": 88.652,
+"end": 89.272,
+"eos": true
+},
+{
+"word": "Older",
+"start": 89.627,
+"end": 89.957
+},
+{
+"word": "than",
+"start": 89.957,
+"end": 90.137
+},
+{
+"word": "dinosaurs.",
+"start": 90.137,
+"end": 90.997,
+"eos": true
+},
+{
+"word": "And",
+"start": 91.343,
+"end": 91.493
+},
+{
+"word": "still",
+"start": 91.493,
+"end": 91.783
+},
+{
+"word": "here.",
+"start": 91.783,
+"end": 92.233,
+"eos": true
+},
+{
+"word": "Still",
+"start": 92.588,
+"end": 92.888
+},
+{
+"word": "swimming.",
+"start": 92.888,
+"end": 93.518,
+"eos": true
+}
+]

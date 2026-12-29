@@ -1,0 +1,115 @@
+{
+"duration": 96.063,
+"title": "Wojtek, the soldier bear",
+"mood": "playful",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"drum",
+0.0
+]
+]
+},
+{
+"name": "found",
+"t": 7.503
+},
+{
+"name": "bought",
+"t": 15.806,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "milk",
+"t": 18.259,
+"sfx": [
+[
+"bubble",
+0.0
+]
+]
+},
+{
+"name": "grow",
+"t": 22.364
+},
+{
+"name": "beer",
+"t": 31.784,
+"sfx": [
+[
+"pop",
+0.0
+]
+]
+},
+{
+"name": "ship",
+"t": 39.1,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "enlist",
+"t": 44.362,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "cassino",
+"t": 48.762,
+"sfx": [
+[
+"boom",
+0.0
+],
+[
+"boom",
+0.8
+]
+]
+},
+{
+"name": "carry",
+"t": 56.88
+},
+{
+"name": "emblem",
+"t": 69.188,
+"sfx": [
+[
+"drum",
+0.0
+]
+]
+},
+{
+"name": "scot",
+"t": 75.185
+},
+{
+"name": "zoo",
+"t": 82.185
+},
+{
+"name": "end",
+"t": 88.07
+}
+]
+}

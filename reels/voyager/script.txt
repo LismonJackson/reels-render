@@ -1,0 +1,33 @@
+# title: The golden record is now one light day away
+# mood: wonder
+# source: https://en.wikipedia.org/wiki/Voyager_Golden_Record
+# source: https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/
+# source: https://science.nasa.gov/mission/voyager/golden-record-contents/
+@hook sfx=riser
+In November {2026|twenty twenty six}, Voyager One became the first human made object to travel one full light day from Earth. And bolted to its side is a golden record.
+@far
+That is nearly twenty six billion kilometres. A radio message sent today arrives tomorrow.
+@launch sfx=rumble
+Two Voyagers launched in {1977|nineteen seventy seven} to tour the giant planets. But everyone knew they would never stop. They would drift between the stars long after we are gone.
+@sagan
+So a small team led by the astronomer Carl Sagan decided to send a message along. Just in case.
+@disc sfx=ding
+A copper disc, plated in gold, twelve inches wide. A record, with a needle included.
+@hello
+On it are greetings in fifty five languages.
+@sounds sfx=thunder
+The sound of surf, wind and thunder. Footsteps. Laughter. The song of a humpback whale.
+@music sfx=drum
+Music from all over the world. Bach. Beethoven. And Chuck Berry, playing Johnny B. Goode.
+@images
+One hundred and sixteen pictures, encoded as sound.
+@brain
+And the brain waves of a young woman named Ann Druyan. An hour of her thoughts, squeezed into a single minute.
+@cover
+The cover is the instruction manual. It shows how to play the record, and a map of fourteen pulsars that points the way back to our Sun.
+@clock sfx=tick
+There is even a clock. A speck of uranium, slowly decaying, so a finder can work out how long the record has been travelling.
+@star
+In about forty thousand years, Voyager One will drift within two light years of another star.
+@end
+Maybe nobody will ever find it. But tonight, a day's journey away at the speed of light, the best of one small planet is still travelling.

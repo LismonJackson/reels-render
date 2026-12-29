@@ -1,0 +1,1366 @@
+[
+{
+"word": "The",
+"start": 0.35,
+"end": 0.42
+},
+{
+"word": "deepest",
+"start": 0.42,
+"end": 0.89
+},
+{
+"word": "hole",
+"start": 0.89,
+"end": 1.18
+},
+{
+"word": "humans",
+"start": 1.18,
+"end": 1.63
+},
+{
+"word": "have",
+"start": 1.63,
+"end": 1.77
+},
+{
+"word": "ever",
+"start": 1.77,
+"end": 2.08
+},
+{
+"word": "dug",
+"start": 2.08,
+"end": 2.53
+},
+{
+"word": "is",
+"start": 2.76,
+"end": 3.08
+},
+{
+"word": "in",
+"start": 3.08,
+"end": 3.19
+},
+{
+"word": "the",
+"start": 3.19,
+"end": 3.26
+},
+{
+"word": "Russian",
+"start": 3.26,
+"end": 3.71
+},
+{
+"word": "Arctic.",
+"start": 3.71,
+"end": 4.3,
+"eos": true
+},
+{
+"word": "It",
+"start": 4.654,
+"end": 4.824
+},
+{
+"word": "is",
+"start": 4.824,
+"end": 4.984
+},
+{
+"word": "twelve",
+"start": 4.984,
+"end": 5.414
+},
+{
+"word": "kilometres",
+"start": 5.414,
+"end": 6.094
+},
+{
+"word": "deep,",
+"start": 6.094,
+"end": 6.504
+},
+{
+"word": "and",
+"start": 6.704,
+"end": 6.864
+},
+{
+"word": "just",
+"start": 6.864,
+"end": 7.114
+},
+{
+"word": "twenty",
+"start": 7.114,
+"end": 7.464
+},
+{
+"word": "three",
+"start": 7.464,
+"end": 7.734
+},
+{
+"word": "centimetres",
+"start": 7.734,
+"end": 8.344
+},
+{
+"word": "wide.",
+"start": 8.344,
+"end": 8.884,
+"eos": true
+},
+{
+"word": "In",
+"start": 9.233,
+"end": 9.353
+},
+{
+"word": "1970,",
+"start": 9.353,
+"end": 10.463
+},
+{
+"word": "Soviet",
+"start": 10.783,
+"end": 11.323
+},
+{
+"word": "scientists",
+"start": 11.323,
+"end": 12.073
+},
+{
+"word": "set",
+"start": 12.073,
+"end": 12.303
+},
+{
+"word": "out",
+"start": 12.303,
+"end": 12.523
+},
+{
+"word": "to",
+"start": 12.523,
+"end": 12.623
+},
+{
+"word": "drill",
+"start": 12.623,
+"end": 13.163
+},
+{
+"word": "as",
+"start": 13.163,
+"end": 13.363
+},
+{
+"word": "deep",
+"start": 13.363,
+"end": 13.713
+},
+{
+"word": "into",
+"start": 13.713,
+"end": 13.893
+},
+{
+"word": "the",
+"start": 13.893,
+"end": 14.063
+},
+{
+"word": "Earth's",
+"start": 14.063,
+"end": 14.383
+},
+{
+"word": "crust",
+"start": 14.383,
+"end": 14.933
+},
+{
+"word": "as",
+"start": 14.933,
+"end": 15.103
+},
+{
+"word": "they",
+"start": 15.103,
+"end": 15.253
+},
+{
+"word": "possibly",
+"start": 15.253,
+"end": 15.823
+},
+{
+"word": "could.",
+"start": 15.823,
+"end": 16.313,
+"eos": true
+},
+{
+"word": "Not",
+"start": 16.668,
+"end": 16.918
+},
+{
+"word": "for",
+"start": 16.918,
+"end": 17.138
+},
+{
+"word": "oil.",
+"start": 17.138,
+"end": 17.608,
+"eos": true
+},
+{
+"word": "Just",
+"start": 17.96,
+"end": 18.22
+},
+{
+"word": "to",
+"start": 18.22,
+"end": 18.3
+},
+{
+"word": "see",
+"start": 18.3,
+"end": 18.53
+},
+{
+"word": "what",
+"start": 18.53,
+"end": 18.69
+},
+{
+"word": "was",
+"start": 18.69,
+"end": 18.86
+},
+{
+"word": "down",
+"start": 18.86,
+"end": 19.21
+},
+{
+"word": "there.",
+"start": 19.21,
+"end": 19.55,
+"eos": true
+},
+{
+"word": "They",
+"start": 19.903,
+"end": 20.013
+},
+{
+"word": "kept",
+"start": 20.013,
+"end": 20.293
+},
+{
+"word": "drilling",
+"start": 20.293,
+"end": 20.723
+},
+{
+"word": "for",
+"start": 20.723,
+"end": 20.853
+},
+{
+"word": "nearly",
+"start": 20.853,
+"end": 21.143
+},
+{
+"word": "twenty",
+"start": 21.143,
+"end": 21.453
+},
+{
+"word": "years.",
+"start": 21.453,
+"end": 22.053,
+"eos": true
+},
+{
+"word": "By",
+"start": 22.404,
+"end": 22.524
+},
+{
+"word": "1989,",
+"start": 22.524,
+"end": 23.704
+},
+{
+"word": "the",
+"start": 23.874,
+"end": 23.954
+},
+{
+"word": "hole",
+"start": 23.954,
+"end": 24.294
+},
+{
+"word": "reached",
+"start": 24.294,
+"end": 24.644
+},
+{
+"word": "twelve",
+"start": 24.644,
+"end": 24.934
+},
+{
+"word": "thousand,",
+"start": 24.934,
+"end": 25.574
+},
+{
+"word": "two",
+"start": 25.574,
+"end": 25.894
+},
+{
+"word": "hundred",
+"start": 25.894,
+"end": 26.334
+},
+{
+"word": "and",
+"start": 26.334,
+"end": 26.454
+},
+{
+"word": "sixty",
+"start": 26.454,
+"end": 26.854
+},
+{
+"word": "two",
+"start": 26.854,
+"end": 27.054
+},
+{
+"word": "metres.",
+"start": 27.054,
+"end": 27.664,
+"eos": true
+},
+{
+"word": "Deeper",
+"start": 28.013,
+"end": 28.383
+},
+{
+"word": "than",
+"start": 28.383,
+"end": 28.563
+},
+{
+"word": "Mount",
+"start": 28.563,
+"end": 28.883
+},
+{
+"word": "Everest",
+"start": 28.883,
+"end": 29.323
+},
+{
+"word": "is",
+"start": 29.323,
+"end": 29.463
+},
+{
+"word": "tall.",
+"start": 29.463,
+"end": 29.963,
+"eos": true
+},
+{
+"word": "Deeper",
+"start": 30.311,
+"end": 30.691
+},
+{
+"word": "than",
+"start": 30.691,
+"end": 30.821
+},
+{
+"word": "the",
+"start": 30.821,
+"end": 30.891
+},
+{
+"word": "deepest",
+"start": 30.891,
+"end": 31.361
+},
+{
+"word": "ocean",
+"start": 31.361,
+"end": 31.771
+},
+{
+"word": "trench.",
+"start": 31.771,
+"end": 32.291,
+"eos": true
+},
+{
+"word": "On",
+"start": 32.641,
+"end": 32.761
+},
+{
+"word": "the",
+"start": 32.761,
+"end": 32.821
+},
+{
+"word": "way",
+"start": 32.821,
+"end": 33.041
+},
+{
+"word": "down,",
+"start": 33.041,
+"end": 33.451
+},
+{
+"word": "the",
+"start": 33.451,
+"end": 33.611
+},
+{
+"word": "Earth",
+"start": 33.611,
+"end": 33.831
+},
+{
+"word": "kept",
+"start": 33.831,
+"end": 34.091
+},
+{
+"word": "surprising",
+"start": 34.091,
+"end": 34.781
+},
+{
+"word": "them.",
+"start": 34.781,
+"end": 35.021,
+"eos": true
+},
+{
+"word": "Kilometres",
+"start": 35.373,
+"end": 36.023
+},
+{
+"word": "below",
+"start": 36.023,
+"end": 36.343
+},
+{
+"word": "the",
+"start": 36.343,
+"end": 36.433
+},
+{
+"word": "surface,",
+"start": 36.433,
+"end": 36.963
+},
+{
+"word": "they",
+"start": 36.963,
+"end": 37.083
+},
+{
+"word": "found",
+"start": 37.083,
+"end": 37.443
+},
+{
+"word": "water,",
+"start": 37.443,
+"end": 37.943
+},
+{
+"word": "trapped",
+"start": 38.203,
+"end": 38.613
+},
+{
+"word": "inside",
+"start": 38.613,
+"end": 39.073
+},
+{
+"word": "solid",
+"start": 39.073,
+"end": 39.533
+},
+{
+"word": "rock.",
+"start": 39.533,
+"end": 39.993,
+"eos": true
+},
+{
+"word": "Six",
+"start": 40.345,
+"end": 40.675
+},
+{
+"word": "kilometres",
+"start": 40.675,
+"end": 41.335
+},
+{
+"word": "down,",
+"start": 41.335,
+"end": 41.815
+},
+{
+"word": "they",
+"start": 41.975,
+"end": 42.105
+},
+{
+"word": "found",
+"start": 42.105,
+"end": 42.505
+},
+{
+"word": "microscopic",
+"start": 42.505,
+"end": 43.335
+},
+{
+"word": "fossils",
+"start": 43.335,
+"end": 43.925
+},
+{
+"word": "of",
+"start": 43.925,
+"end": 43.985
+},
+{
+"word": "plankton.",
+"start": 43.985,
+"end": 44.585,
+"eos": true
+},
+{
+"word": "And",
+"start": 44.935,
+"end": 45.055
+},
+{
+"word": "the",
+"start": 45.055,
+"end": 45.115
+},
+{
+"word": "layer",
+"start": 45.115,
+"end": 45.615
+},
+{
+"word": "of",
+"start": 45.615,
+"end": 45.725
+},
+{
+"word": "basalt",
+"start": 45.725,
+"end": 46.295
+},
+{
+"word": "that",
+"start": 46.295,
+"end": 46.495
+},
+{
+"word": "geologists",
+"start": 46.495,
+"end": 47.365
+},
+{
+"word": "expected",
+"start": 47.365,
+"end": 47.965
+},
+{
+"word": "at",
+"start": 47.965,
+"end": 48.105
+},
+{
+"word": "seven",
+"start": 48.105,
+"end": 48.535
+},
+{
+"word": "kilometres",
+"start": 48.535,
+"end": 49.295
+},
+{
+"word": "was",
+"start": 49.525,
+"end": 49.735
+},
+{
+"word": "simply",
+"start": 49.735,
+"end": 50.185
+},
+{
+"word": "not",
+"start": 50.185,
+"end": 50.475
+},
+{
+"word": "there.",
+"start": 50.475,
+"end": 50.975,
+"eos": true
+},
+{
+"word": "Just",
+"start": 51.327,
+"end": 51.607
+},
+{
+"word": "more",
+"start": 51.607,
+"end": 51.817
+},
+{
+"word": "granite.",
+"start": 51.817,
+"end": 52.377,
+"eos": true
+},
+{
+"word": "The",
+"start": 52.731,
+"end": 52.811
+},
+{
+"word": "drilling",
+"start": 52.811,
+"end": 53.271
+},
+{
+"word": "mud",
+"start": 53.271,
+"end": 53.631
+},
+{
+"word": "came",
+"start": 53.631,
+"end": 53.931
+},
+{
+"word": "up",
+"start": 53.931,
+"end": 54.051
+},
+{
+"word": "bubbling",
+"start": 54.051,
+"end": 54.551
+},
+{
+"word": "with",
+"start": 54.551,
+"end": 54.671
+},
+{
+"word": "hydrogen,",
+"start": 54.671,
+"end": 55.421
+},
+{
+"word": "as",
+"start": 55.691,
+"end": 55.951
+},
+{
+"word": "if",
+"start": 55.951,
+"end": 56.081
+},
+{
+"word": "it",
+"start": 56.081,
+"end": 56.141
+},
+{
+"word": "were",
+"start": 56.141,
+"end": 56.251
+},
+{
+"word": "boiling.",
+"start": 56.251,
+"end": 56.861,
+"eos": true
+},
+{
+"word": "But",
+"start": 57.213,
+"end": 57.323
+},
+{
+"word": "the",
+"start": 57.323,
+"end": 57.393
+},
+{
+"word": "real",
+"start": 57.393,
+"end": 57.733
+},
+{
+"word": "problem",
+"start": 57.733,
+"end": 58.203
+},
+{
+"word": "was",
+"start": 58.203,
+"end": 58.403
+},
+{
+"word": "heat.",
+"start": 58.403,
+"end": 58.863,
+"eos": true
+},
+{
+"word": "Near",
+"start": 59.212,
+"end": 59.442
+},
+{
+"word": "the",
+"start": 59.442,
+"end": 59.522
+},
+{
+"word": "bottom",
+"start": 59.522,
+"end": 59.972
+},
+{
+"word": "it",
+"start": 59.972,
+"end": 60.092
+},
+{
+"word": "was",
+"start": 60.092,
+"end": 60.332
+},
+{
+"word": "one",
+"start": 60.332,
+"end": 60.652
+},
+{
+"word": "hundred",
+"start": 60.652,
+"end": 61.172
+},
+{
+"word": "and",
+"start": 61.172,
+"end": 61.412
+},
+{
+"word": "eighty",
+"start": 61.412,
+"end": 61.672
+},
+{
+"word": "degrees",
+"start": 61.672,
+"end": 62.062
+},
+{
+"word": "Celsius.",
+"start": 62.062,
+"end": 62.802,
+"eos": true
+},
+{
+"word": "Far",
+"start": 63.148,
+"end": 63.468
+},
+{
+"word": "hotter",
+"start": 63.468,
+"end": 63.928
+},
+{
+"word": "than",
+"start": 63.928,
+"end": 64.118
+},
+{
+"word": "anyone",
+"start": 64.118,
+"end": 64.538
+},
+{
+"word": "had",
+"start": 64.538,
+"end": 64.648
+},
+{
+"word": "predicted.",
+"start": 64.648,
+"end": 65.278,
+"eos": true
+},
+{
+"word": "The",
+"start": 65.628,
+"end": 65.698
+},
+{
+"word": "target",
+"start": 65.698,
+"end": 66.078
+},
+{
+"word": "was",
+"start": 66.078,
+"end": 66.288
+},
+{
+"word": "fifteen",
+"start": 66.288,
+"end": 66.748
+},
+{
+"word": "kilometres.",
+"start": 66.748,
+"end": 67.548,
+"eos": true
+},
+{
+"word": "They",
+"start": 67.898,
+"end": 68.048
+},
+{
+"word": "never",
+"start": 68.048,
+"end": 68.358
+},
+{
+"word": "got",
+"start": 68.358,
+"end": 68.618
+},
+{
+"word": "there.",
+"start": 68.618,
+"end": 69.068,
+"eos": true
+},
+{
+"word": "Drilling",
+"start": 69.419,
+"end": 69.839
+},
+{
+"word": "stopped",
+"start": 69.839,
+"end": 70.309
+},
+{
+"word": "in",
+"start": 70.309,
+"end": 70.419
+},
+{
+"word": "1992,",
+"start": 70.419,
+"end": 71.629
+},
+{
+"word": "and",
+"start": 71.859,
+"end": 72.009
+},
+{
+"word": "the",
+"start": 72.009,
+"end": 72.069
+},
+{
+"word": "money",
+"start": 72.069,
+"end": 72.439
+},
+{
+"word": "ran",
+"start": 72.439,
+"end": 72.759
+},
+{
+"word": "out",
+"start": 72.759,
+"end": 72.979
+},
+{
+"word": "soon",
+"start": 72.979,
+"end": 73.329
+},
+{
+"word": "after.",
+"start": 73.329,
+"end": 73.839,
+"eos": true
+},
+{
+"word": "After",
+"start": 74.185,
+"end": 74.545
+},
+{
+"word": "all",
+"start": 74.545,
+"end": 74.755
+},
+{
+"word": "that",
+"start": 74.755,
+"end": 74.945
+},
+{
+"word": "work,",
+"start": 74.945,
+"end": 75.425
+},
+{
+"word": "they",
+"start": 75.425,
+"end": 75.665
+},
+{
+"word": "were",
+"start": 75.665,
+"end": 75.855
+},
+{
+"word": "only",
+"start": 75.855,
+"end": 76.225
+},
+{
+"word": "about",
+"start": 76.225,
+"end": 76.475
+},
+{
+"word": "a",
+"start": 76.475,
+"end": 76.505
+},
+{
+"word": "third",
+"start": 76.505,
+"end": 76.975
+},
+{
+"word": "of",
+"start": 76.975,
+"end": 77.065
+},
+{
+"word": "the",
+"start": 77.065,
+"end": 77.145
+},
+{
+"word": "way",
+"start": 77.145,
+"end": 77.525
+},
+{
+"word": "through",
+"start": 77.525,
+"end": 77.785
+},
+{
+"word": "the",
+"start": 77.785,
+"end": 77.875
+},
+{
+"word": "crust.",
+"start": 77.875,
+"end": 78.485,
+"eos": true
+},
+{
+"word": "Measured",
+"start": 78.834,
+"end": 79.294
+},
+{
+"word": "against",
+"start": 79.294,
+"end": 79.674
+},
+{
+"word": "the",
+"start": 79.674,
+"end": 79.764
+},
+{
+"word": "whole",
+"start": 79.764,
+"end": 80.054
+},
+{
+"word": "planet,",
+"start": 80.054,
+"end": 80.644
+},
+{
+"word": "it",
+"start": 80.914,
+"end": 81.054
+},
+{
+"word": "is",
+"start": 81.054,
+"end": 81.194
+},
+{
+"word": "less",
+"start": 81.194,
+"end": 81.584
+},
+{
+"word": "than",
+"start": 81.584,
+"end": 81.734
+},
+{
+"word": "a",
+"start": 81.734,
+"end": 81.774
+},
+{
+"word": "fifth",
+"start": 81.774,
+"end": 82.224
+},
+{
+"word": "of",
+"start": 82.224,
+"end": 82.374
+},
+{
+"word": "one",
+"start": 82.374,
+"end": 82.654
+},
+{
+"word": "percent",
+"start": 82.654,
+"end": 83.124
+},
+{
+"word": "of",
+"start": 83.124,
+"end": 83.214
+},
+{
+"word": "the",
+"start": 83.214,
+"end": 83.284
+},
+{
+"word": "way",
+"start": 83.284,
+"end": 83.634
+},
+{
+"word": "to",
+"start": 83.634,
+"end": 83.754
+},
+{
+"word": "the",
+"start": 83.754,
+"end": 83.844
+},
+{
+"word": "centre.",
+"start": 83.844,
+"end": 84.434,
+"eos": true
+},
+{
+"word": "If",
+"start": 84.78,
+"end": 84.94
+},
+{
+"word": "the",
+"start": 84.94,
+"end": 85.14
+},
+{
+"word": "Earth",
+"start": 85.14,
+"end": 85.4
+},
+{
+"word": "were",
+"start": 85.4,
+"end": 85.54
+},
+{
+"word": "an",
+"start": 85.54,
+"end": 85.63
+},
+{
+"word": "apple,",
+"start": 85.63,
+"end": 86.13
+},
+{
+"word": "we",
+"start": 86.28,
+"end": 86.38
+},
+{
+"word": "never",
+"start": 86.38,
+"end": 86.65
+},
+{
+"word": "broke",
+"start": 86.65,
+"end": 86.97
+},
+{
+"word": "the",
+"start": 86.97,
+"end": 87.05
+},
+{
+"word": "skin.",
+"start": 87.05,
+"end": 87.57,
+"eos": true
+},
+{
+"word": "Today",
+"start": 87.923,
+"end": 88.243
+},
+{
+"word": "the",
+"start": 88.243,
+"end": 88.333
+},
+{
+"word": "site",
+"start": 88.333,
+"end": 88.653
+},
+{
+"word": "lies",
+"start": 88.653,
+"end": 89.023
+},
+{
+"word": "abandoned.",
+"start": 89.023,
+"end": 89.673,
+"eos": true
+},
+{
+"word": "A",
+"start": 90.026,
+"end": 90.086
+},
+{
+"word": "famous",
+"start": 90.086,
+"end": 90.586
+},
+{
+"word": "legend",
+"start": 90.586,
+"end": 91.176
+},
+{
+"word": "says",
+"start": 91.176,
+"end": 91.446
+},
+{
+"word": "microphones",
+"start": 91.446,
+"end": 92.356
+},
+{
+"word": "lowered",
+"start": 92.356,
+"end": 92.866
+},
+{
+"word": "into",
+"start": 92.866,
+"end": 93.056
+},
+{
+"word": "the",
+"start": 93.056,
+"end": 93.146
+},
+{
+"word": "hole",
+"start": 93.146,
+"end": 93.566
+},
+{
+"word": "recorded",
+"start": 93.566,
+"end": 94.076
+},
+{
+"word": "screams",
+"start": 94.076,
+"end": 94.566
+},
+{
+"word": "from",
+"start": 94.566,
+"end": 94.736
+},
+{
+"word": "hell.",
+"start": 94.736,
+"end": 95.136,
+"eos": true
+},
+{
+"word": "They",
+"start": 95.485,
+"end": 95.655
+},
+{
+"word": "did",
+"start": 95.655,
+"end": 95.845
+},
+{
+"word": "not.",
+"start": 95.845,
+"end": 96.355,
+"eos": true
+},
+{
+"word": "But",
+"start": 96.708,
+"end": 96.808
+},
+{
+"word": "the",
+"start": 96.808,
+"end": 96.878
+},
+{
+"word": "record",
+"start": 96.878,
+"end": 97.258
+},
+{
+"word": "still",
+"start": 97.258,
+"end": 97.528
+},
+{
+"word": "stands.",
+"start": 97.528,
+"end": 98.138,
+"eos": true
+},
+{
+"word": "Since",
+"start": 98.486,
+"end": 98.776
+},
+{
+"word": "1979,",
+"start": 98.776,
+"end": 99.916
+},
+{
+"word": "nobody",
+"start": 100.166,
+"end": 100.706
+},
+{
+"word": "on",
+"start": 100.706,
+"end": 100.886
+},
+{
+"word": "Earth",
+"start": 100.886,
+"end": 101.246
+},
+{
+"word": "has",
+"start": 101.246,
+"end": 101.466
+},
+{
+"word": "dug",
+"start": 101.466,
+"end": 101.746
+},
+{
+"word": "deeper.",
+"start": 101.746,
+"end": 102.226,
+"eos": true
+}
+]

@@ -1,0 +1,129 @@
+{
+"duration": 94.831,
+"title": "Lightning is five times hotter than the Sun",
+"mood": "epic",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"thunder",
+0.0
+]
+]
+},
+{
+"name": "count",
+"t": 4.92,
+"sfx": [
+[
+"zap",
+0.0
+],
+[
+"zap",
+0.4
+],
+[
+"zap",
+0.8
+]
+]
+},
+{
+"name": "cloud",
+"t": 13.402
+},
+{
+"name": "charge",
+"t": 21.007
+},
+{
+"name": "leader",
+"t": 28.641,
+"sfx": [
+[
+"crackle",
+0.0
+]
+]
+},
+{
+"name": "return",
+"t": 32.755,
+"sfx": [
+[
+"thunder",
+0.0
+]
+]
+},
+{
+"name": "amps",
+"t": 41.016
+},
+{
+"name": "thunder",
+"t": 44.293,
+"sfx": [
+[
+"boom",
+0.0
+]
+]
+},
+{
+"name": "count2",
+"t": 51.908,
+"sfx": [
+[
+"tick",
+0.0
+],
+[
+"tick",
+1.0
+],
+[
+"tick",
+2.0
+]
+]
+},
+{
+"name": "twice",
+"t": 59.74,
+"sfx": [
+[
+"zap",
+0.0
+]
+]
+},
+{
+"name": "lake",
+"t": 67.527,
+"sfx": [
+[
+"thunder",
+0.0
+]
+]
+},
+{
+"name": "sullivan",
+"t": 75.771,
+"sfx": [
+[
+"zap",
+0.0
+]
+]
+},
+{
+"name": "end",
+"t": 84.212
+}
+]
+}

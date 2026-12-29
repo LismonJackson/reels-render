@@ -1,0 +1,33 @@
+# title: The day it rained meat in Kentucky
+# mood: playful
+# source: https://en.wikipedia.org/wiki/Kentucky_meat_shower
+@hook sfx=pop,pop+0.4,pop+0.7
+On the third of March, {1876|eighteen seventy six}, in Kentucky, it rained meat.
+@hook2
+Real, raw meat.
+@crouch sfx=pop+3
+It was late morning, near Olympia Springs. Mrs. Crouch was making soap on her porch, when chunks of flesh began slapping down around her. She said it was snowing meat.
+@area
+It went on for several minutes, and covered a patch about a hundred yards long and fifty wide. Most pieces were about two inches square. It looked like beef.
+@taste sfx=ding
+Naturally, two local men tasted it. Their verdict? Possibly lamb. Or maybe deer.
+@smell
+A grocer who handled it was less impressed. He said it smelled like a dead body.
+@news
+The story reached the newspapers, and scientists started asking for samples.
+@nostoc
+One of them said it was not meat at all. It was nostoc, a jelly like microbe that swells up after rain.
+@micro sfx=riser
+Then came the microscopes. The samples contained lung tissue, muscle, and cartilage. It really was meat.
+@how
+So how does meat fall out of the sky?
+@vulture sfx=wind
+A doctor named Kastenbine proposed the answer most people still accept. Vultures.
+@vomit sfx=bubble
+Vultures throw up to lighten the load. And he pointed out that when one bird does it, the others tend to follow.
+@flock sfx=pop,pop+0.3,pop+0.6,pop+0.9
+So picture a flock of well fed vultures, high above the Crouch farm, all losing their lunch at once.
+@sure
+To be fair, the exact cause has never been proven.
+@end sfx=ding
+One sample still survives. It sits in a glass vial at Transylvania University, which, yes, is a real place, in Lexington, Kentucky. The label reads, Olympia Springs.

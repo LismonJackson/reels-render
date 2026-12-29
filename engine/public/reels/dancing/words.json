@@ -1,0 +1,1274 @@
+[
+{
+"word": "In",
+"start": 0.35,
+"end": 0.47
+},
+{
+"word": "July",
+"start": 0.47,
+"end": 0.88
+},
+{
+"word": "1518,",
+"start": 0.88,
+"end": 1.99
+},
+{
+"word": "a",
+"start": 2.27,
+"end": 2.33
+},
+{
+"word": "woman",
+"start": 2.33,
+"end": 2.7
+},
+{
+"word": "stepped",
+"start": 2.7,
+"end": 3.07
+},
+{
+"word": "into",
+"start": 3.07,
+"end": 3.31
+},
+{
+"word": "a",
+"start": 3.31,
+"end": 3.35
+},
+{
+"word": "street",
+"start": 3.35,
+"end": 3.79
+},
+{
+"word": "in",
+"start": 3.79,
+"end": 3.94
+},
+{
+"word": "Strasbourg",
+"start": 3.94,
+"end": 4.73
+},
+{
+"word": "and",
+"start": 4.73,
+"end": 4.84
+},
+{
+"word": "began",
+"start": 4.84,
+"end": 5.23
+},
+{
+"word": "to",
+"start": 5.23,
+"end": 5.33
+},
+{
+"word": "dance.",
+"start": 5.33,
+"end": 5.92,
+"eos": true
+},
+{
+"word": "She",
+"start": 6.273,
+"end": 6.453
+},
+{
+"word": "did",
+"start": 6.453,
+"end": 6.583
+},
+{
+"word": "not",
+"start": 6.583,
+"end": 6.823
+},
+{
+"word": "stop.",
+"start": 6.823,
+"end": 7.353,
+"eos": true
+},
+{
+"word": "The",
+"start": 7.708,
+"end": 7.798
+},
+{
+"word": "chronicles",
+"start": 7.798,
+"end": 8.348
+},
+{
+"word": "call",
+"start": 8.348,
+"end": 8.608
+},
+{
+"word": "her",
+"start": 8.608,
+"end": 8.698
+},
+{
+"word": "Frau",
+"start": 8.698,
+"end": 9.048
+},
+{
+"word": "Troffea.",
+"start": 9.048,
+"end": 9.738,
+"eos": true
+},
+{
+"word": "There",
+"start": 10.084,
+"end": 10.184
+},
+{
+"word": "was",
+"start": 10.184,
+"end": 10.344
+},
+{
+"word": "no",
+"start": 10.344,
+"end": 10.534
+},
+{
+"word": "music,",
+"start": 10.534,
+"end": 11.084
+},
+{
+"word": "and",
+"start": 11.084,
+"end": 11.334
+},
+{
+"word": "no",
+"start": 11.334,
+"end": 11.524
+},
+{
+"word": "celebration.",
+"start": 11.524,
+"end": 12.434,
+"eos": true
+},
+{
+"word": "She",
+"start": 12.78,
+"end": 12.94
+},
+{
+"word": "simply",
+"start": 12.94,
+"end": 13.26
+},
+{
+"word": "danced,",
+"start": 13.26,
+"end": 13.65
+},
+{
+"word": "for",
+"start": 13.65,
+"end": 13.8
+},
+{
+"word": "days.",
+"start": 13.8,
+"end": 14.32,
+"eos": true
+},
+{
+"word": "Within",
+"start": 14.67,
+"end": 15.0
+},
+{
+"word": "days,",
+"start": 15.0,
+"end": 15.54
+},
+{
+"word": "more",
+"start": 15.54,
+"end": 15.78
+},
+{
+"word": "than",
+"start": 15.78,
+"end": 15.92
+},
+{
+"word": "thirty",
+"start": 15.92,
+"end": 16.3
+},
+{
+"word": "people",
+"start": 16.3,
+"end": 16.67
+},
+{
+"word": "had",
+"start": 16.67,
+"end": 16.83
+},
+{
+"word": "joined",
+"start": 16.83,
+"end": 17.22
+},
+{
+"word": "her.",
+"start": 17.22,
+"end": 17.49,
+"eos": true
+},
+{
+"word": "They",
+"start": 17.836,
+"end": 18.006
+},
+{
+"word": "hopped",
+"start": 18.006,
+"end": 18.426
+},
+{
+"word": "and",
+"start": 18.426,
+"end": 18.586
+},
+{
+"word": "twisted",
+"start": 18.586,
+"end": 19.056
+},
+{
+"word": "through",
+"start": 19.056,
+"end": 19.276
+},
+{
+"word": "the",
+"start": 19.276,
+"end": 19.356
+},
+{
+"word": "streets,",
+"start": 19.356,
+"end": 19.996
+},
+{
+"word": "apparently",
+"start": 20.226,
+"end": 20.856
+},
+{
+"word": "unable",
+"start": 20.856,
+"end": 21.356
+},
+{
+"word": "to",
+"start": 21.356,
+"end": 21.476
+},
+{
+"word": "stop.",
+"start": 21.476,
+"end": 22.016,
+"eos": true
+},
+{
+"word": "By",
+"start": 22.368,
+"end": 22.538
+},
+{
+"word": "August,",
+"start": 22.538,
+"end": 23.118
+},
+{
+"word": "there",
+"start": 23.118,
+"end": 23.288
+},
+{
+"word": "may",
+"start": 23.288,
+"end": 23.508
+},
+{
+"word": "have",
+"start": 23.508,
+"end": 23.608
+},
+{
+"word": "been",
+"start": 23.608,
+"end": 23.778
+},
+{
+"word": "as",
+"start": 23.778,
+"end": 23.928
+},
+{
+"word": "many",
+"start": 23.928,
+"end": 24.318
+},
+{
+"word": "as",
+"start": 24.318,
+"end": 24.458
+},
+{
+"word": "400.",
+"start": 24.458,
+"end": 25.268,
+"eos": true
+},
+{
+"word": "The",
+"start": 25.622,
+"end": 25.712
+},
+{
+"word": "city",
+"start": 25.712,
+"end": 25.992
+},
+{
+"word": "council",
+"start": 25.992,
+"end": 26.462
+},
+{
+"word": "turned",
+"start": 26.462,
+"end": 26.792
+},
+{
+"word": "to",
+"start": 26.792,
+"end": 26.872
+},
+{
+"word": "the",
+"start": 26.872,
+"end": 26.952
+},
+{
+"word": "physicians.",
+"start": 26.952,
+"end": 27.702,
+"eos": true
+},
+{
+"word": "Their",
+"start": 28.055,
+"end": 28.215
+},
+{
+"word": "prescription",
+"start": 28.215,
+"end": 28.845
+},
+{
+"word": "was",
+"start": 28.845,
+"end": 28.965
+},
+{
+"word": "simple.",
+"start": 28.965,
+"end": 29.545,
+"eos": true
+},
+{
+"word": "Let",
+"start": 29.893,
+"end": 30.103
+},
+{
+"word": "them",
+"start": 30.103,
+"end": 30.283
+},
+{
+"word": "dance",
+"start": 30.283,
+"end": 30.603
+},
+{
+"word": "themselves",
+"start": 30.603,
+"end": 31.133
+},
+{
+"word": "free",
+"start": 31.133,
+"end": 31.383
+},
+{
+"word": "of",
+"start": 31.383,
+"end": 31.493
+},
+{
+"word": "it.",
+"start": 31.493,
+"end": 31.613,
+"eos": true
+},
+{
+"word": "So",
+"start": 31.963,
+"end": 32.123
+},
+{
+"word": "the",
+"start": 32.123,
+"end": 32.203
+},
+{
+"word": "city",
+"start": 32.203,
+"end": 32.603
+},
+{
+"word": "reportedly",
+"start": 32.603,
+"end": 33.333
+},
+{
+"word": "opened",
+"start": 33.333,
+"end": 33.773
+},
+{
+"word": "guild",
+"start": 33.773,
+"end": 34.143
+},
+{
+"word": "halls,",
+"start": 34.143,
+"end": 34.723
+},
+{
+"word": "hired",
+"start": 34.803,
+"end": 35.253
+},
+{
+"word": "musicians,",
+"start": 35.253,
+"end": 36.043
+},
+{
+"word": "and",
+"start": 36.303,
+"end": 36.473
+},
+{
+"word": "paid",
+"start": 36.473,
+"end": 36.763
+},
+{
+"word": "strong",
+"start": 36.763,
+"end": 37.243
+},
+{
+"word": "men",
+"start": 37.243,
+"end": 37.553
+},
+{
+"word": "to",
+"start": 37.553,
+"end": 37.653
+},
+{
+"word": "keep",
+"start": 37.653,
+"end": 37.963
+},
+{
+"word": "the",
+"start": 37.963,
+"end": 38.053
+},
+{
+"word": "dancers",
+"start": 38.053,
+"end": 38.693
+},
+{
+"word": "on",
+"start": 38.693,
+"end": 38.843
+},
+{
+"word": "their",
+"start": 38.843,
+"end": 38.973
+},
+{
+"word": "feet.",
+"start": 38.973,
+"end": 39.493,
+"eos": true
+},
+{
+"word": "It",
+"start": 39.845,
+"end": 39.975
+},
+{
+"word": "backfired.",
+"start": 39.975,
+"end": 40.735,
+"eos": true
+},
+{
+"word": "The",
+"start": 41.09,
+"end": 41.17
+},
+{
+"word": "music",
+"start": 41.17,
+"end": 41.55
+},
+{
+"word": "only",
+"start": 41.55,
+"end": 41.88
+},
+{
+"word": "pulled",
+"start": 41.88,
+"end": 42.21
+},
+{
+"word": "more",
+"start": 42.21,
+"end": 42.44
+},
+{
+"word": "people",
+"start": 42.44,
+"end": 42.83
+},
+{
+"word": "in.",
+"start": 42.83,
+"end": 43.1,
+"eos": true
+},
+{
+"word": "The",
+"start": 43.453,
+"end": 43.523
+},
+{
+"word": "council",
+"start": 43.523,
+"end": 43.943
+},
+{
+"word": "panicked,",
+"start": 43.943,
+"end": 44.463
+},
+{
+"word": "and",
+"start": 44.593,
+"end": 44.753
+},
+{
+"word": "banned",
+"start": 44.753,
+"end": 45.093
+},
+{
+"word": "public",
+"start": 45.093,
+"end": 45.513
+},
+{
+"word": "dancing",
+"start": 45.513,
+"end": 45.993
+},
+{
+"word": "altogether.",
+"start": 45.993,
+"end": 46.723,
+"eos": true
+},
+{
+"word": "Many",
+"start": 47.077,
+"end": 47.337
+},
+{
+"word": "believed",
+"start": 47.337,
+"end": 47.847
+},
+{
+"word": "it",
+"start": 47.847,
+"end": 47.947
+},
+{
+"word": "was",
+"start": 47.947,
+"end": 48.177
+},
+{
+"word": "a",
+"start": 48.177,
+"end": 48.237
+},
+{
+"word": "punishment",
+"start": 48.237,
+"end": 48.867
+},
+{
+"word": "from",
+"start": 48.867,
+"end": 49.047
+},
+{
+"word": "Saint",
+"start": 49.047,
+"end": 49.357
+},
+{
+"word": "Vitus.",
+"start": 49.357,
+"end": 49.887,
+"eos": true
+},
+{
+"word": "Some",
+"start": 50.233,
+"end": 50.503
+},
+{
+"word": "even",
+"start": 50.503,
+"end": 50.853
+},
+{
+"word": "joined",
+"start": 50.853,
+"end": 51.273
+},
+{
+"word": "in,",
+"start": 51.273,
+"end": 51.593
+},
+{
+"word": "hoping",
+"start": 51.833,
+"end": 52.243
+},
+{
+"word": "to",
+"start": 52.243,
+"end": 52.343
+},
+{
+"word": "dance",
+"start": 52.343,
+"end": 52.683
+},
+{
+"word": "away",
+"start": 52.683,
+"end": 53.003
+},
+{
+"word": "their",
+"start": 53.003,
+"end": 53.173
+},
+{
+"word": "sins.",
+"start": 53.173,
+"end": 53.793,
+"eos": true
+},
+{
+"word": "Later",
+"start": 54.145,
+"end": 54.485
+},
+{
+"word": "writers",
+"start": 54.485,
+"end": 54.965
+},
+{
+"word": "claimed",
+"start": 54.965,
+"end": 55.335
+},
+{
+"word": "that",
+"start": 55.335,
+"end": 55.475
+},
+{
+"word": "people",
+"start": 55.475,
+"end": 55.845
+},
+{
+"word": "dropped",
+"start": 55.845,
+"end": 56.265
+},
+{
+"word": "dead,",
+"start": 56.265,
+"end": 56.725
+},
+{
+"word": "up",
+"start": 56.995,
+"end": 57.145
+},
+{
+"word": "to",
+"start": 57.145,
+"end": 57.255
+},
+{
+"word": "fifteen",
+"start": 57.255,
+"end": 57.785
+},
+{
+"word": "a",
+"start": 57.785,
+"end": 57.815
+},
+{
+"word": "day.",
+"start": 57.815,
+"end": 58.275,
+"eos": true
+},
+{
+"word": "But",
+"start": 58.628,
+"end": 58.728
+},
+{
+"word": "the",
+"start": 58.728,
+"end": 58.808
+},
+{
+"word": "city's",
+"start": 58.808,
+"end": 59.268
+},
+{
+"word": "own",
+"start": 59.268,
+"end": 59.488
+},
+{
+"word": "records",
+"start": 59.488,
+"end": 60.048
+},
+{
+"word": "do",
+"start": 60.138,
+"end": 60.258
+},
+{
+"word": "not",
+"start": 60.258,
+"end": 60.498
+},
+{
+"word": "mention",
+"start": 60.498,
+"end": 61.008
+},
+{
+"word": "a",
+"start": 61.008,
+"end": 61.098
+},
+{
+"word": "single",
+"start": 61.098,
+"end": 61.558
+},
+{
+"word": "death.",
+"start": 61.558,
+"end": 61.998,
+"eos": true
+},
+{
+"word": "In",
+"start": 62.346,
+"end": 62.466
+},
+{
+"word": "the",
+"start": 62.466,
+"end": 62.616
+},
+{
+"word": "end,",
+"start": 62.616,
+"end": 62.936
+},
+{
+"word": "the",
+"start": 62.936,
+"end": 63.036
+},
+{
+"word": "dancers",
+"start": 63.036,
+"end": 63.666
+},
+{
+"word": "were",
+"start": 63.666,
+"end": 63.786
+},
+{
+"word": "given",
+"start": 63.786,
+"end": 64.146
+},
+{
+"word": "red",
+"start": 64.146,
+"end": 64.476
+},
+{
+"word": "shoes,",
+"start": 64.476,
+"end": 65.146
+},
+{
+"word": "sprinkled",
+"start": 65.346,
+"end": 65.866
+},
+{
+"word": "with",
+"start": 65.866,
+"end": 66.026
+},
+{
+"word": "holy",
+"start": 66.026,
+"end": 66.476
+},
+{
+"word": "water,",
+"start": 66.476,
+"end": 66.986
+},
+{
+"word": "and",
+"start": 66.986,
+"end": 67.236
+},
+{
+"word": "led",
+"start": 67.236,
+"end": 67.466
+},
+{
+"word": "to",
+"start": 67.466,
+"end": 67.556
+},
+{
+"word": "the",
+"start": 67.556,
+"end": 67.656
+},
+{
+"word": "saint's",
+"start": 67.656,
+"end": 68.056
+},
+{
+"word": "shrine",
+"start": 68.056,
+"end": 68.576
+},
+{
+"word": "in",
+"start": 68.576,
+"end": 68.706
+},
+{
+"word": "the",
+"start": 68.706,
+"end": 68.766
+},
+{
+"word": "mountains.",
+"start": 68.766,
+"end": 69.586,
+"eos": true
+},
+{
+"word": "By",
+"start": 69.932,
+"end": 70.062
+},
+{
+"word": "September,",
+"start": 70.062,
+"end": 70.712
+},
+{
+"word": "as",
+"start": 70.712,
+"end": 70.872
+},
+{
+"word": "strangely",
+"start": 70.872,
+"end": 71.602
+},
+{
+"word": "as",
+"start": 71.602,
+"end": 71.722
+},
+{
+"word": "it",
+"start": 71.722,
+"end": 71.782
+},
+{
+"word": "had",
+"start": 71.782,
+"end": 71.892
+},
+{
+"word": "begun,",
+"start": 71.892,
+"end": 72.402
+},
+{
+"word": "the",
+"start": 72.622,
+"end": 72.712
+},
+{
+"word": "dancing",
+"start": 72.712,
+"end": 73.232
+},
+{
+"word": "stopped.",
+"start": 73.232,
+"end": 73.822,
+"eos": true
+},
+{
+"word": "So",
+"start": 74.169,
+"end": 74.369
+},
+{
+"word": "what",
+"start": 74.369,
+"end": 74.609
+},
+{
+"word": "was",
+"start": 74.609,
+"end": 74.869
+},
+{
+"word": "it?",
+"start": 74.869,
+"end": 75.139,
+"eos": true
+},
+{
+"word": "One",
+"start": 75.485,
+"end": 75.735
+},
+{
+"word": "idea",
+"start": 75.735,
+"end": 76.165
+},
+{
+"word": "is",
+"start": 76.165,
+"end": 76.375
+},
+{
+"word": "ergot,",
+"start": 76.375,
+"end": 76.795
+},
+{
+"word": "a",
+"start": 77.025,
+"end": 77.075
+},
+{
+"word": "fungus",
+"start": 77.075,
+"end": 77.595
+},
+{
+"word": "that",
+"start": 77.595,
+"end": 77.745
+},
+{
+"word": "grows",
+"start": 77.745,
+"end": 78.155
+},
+{
+"word": "on",
+"start": 78.155,
+"end": 78.365
+},
+{
+"word": "rye.",
+"start": 78.365,
+"end": 78.835,
+"eos": true
+},
+{
+"word": "But",
+"start": 79.181,
+"end": 79.291
+},
+{
+"word": "people",
+"start": 79.291,
+"end": 79.651
+},
+{
+"word": "poisoned",
+"start": 79.651,
+"end": 80.231
+},
+{
+"word": "by",
+"start": 80.231,
+"end": 80.421
+},
+{
+"word": "ergot",
+"start": 80.421,
+"end": 80.821
+},
+{
+"word": "could",
+"start": 80.821,
+"end": 81.031
+},
+{
+"word": "hardly",
+"start": 81.031,
+"end": 81.511
+},
+{
+"word": "dance",
+"start": 81.511,
+"end": 81.861
+},
+{
+"word": "for",
+"start": 81.861,
+"end": 82.001
+},
+{
+"word": "days.",
+"start": 82.001,
+"end": 82.581,
+"eos": true
+},
+{
+"word": "The",
+"start": 82.934,
+"end": 82.994
+},
+{
+"word": "leading",
+"start": 82.994,
+"end": 83.334
+},
+{
+"word": "theory",
+"start": 83.334,
+"end": 83.724
+},
+{
+"word": "is",
+"start": 83.724,
+"end": 83.814
+},
+{
+"word": "simpler,",
+"start": 83.814,
+"end": 84.354
+},
+{
+"word": "and",
+"start": 84.444,
+"end": 84.594
+},
+{
+"word": "stranger.",
+"start": 84.594,
+"end": 85.354,
+"eos": true
+},
+{
+"word": "After",
+"start": 85.703,
+"end": 86.003
+},
+{
+"word": "years",
+"start": 86.003,
+"end": 86.413
+},
+{
+"word": "of",
+"start": 86.413,
+"end": 86.493
+},
+{
+"word": "hunger",
+"start": 86.493,
+"end": 87.013
+},
+{
+"word": "and",
+"start": 87.013,
+"end": 87.123
+},
+{
+"word": "disease,",
+"start": 87.123,
+"end": 87.793
+},
+{
+"word": "a",
+"start": 88.083,
+"end": 88.143
+},
+{
+"word": "frightened",
+"start": 88.143,
+"end": 88.673
+},
+{
+"word": "city",
+"start": 88.673,
+"end": 89.053
+},
+{
+"word": "slipped",
+"start": 89.053,
+"end": 89.453
+},
+{
+"word": "into",
+"start": 89.453,
+"end": 89.703
+},
+{
+"word": "a",
+"start": 89.703,
+"end": 89.733
+},
+{
+"word": "shared",
+"start": 89.733,
+"end": 90.203
+},
+{
+"word": "trance.",
+"start": 90.203,
+"end": 90.803,
+"eos": true
+},
+{
+"word": "Five",
+"start": 91.158,
+"end": 91.508
+},
+{
+"word": "hundred",
+"start": 91.508,
+"end": 91.828
+},
+{
+"word": "years",
+"start": 91.828,
+"end": 92.128
+},
+{
+"word": "later,",
+"start": 92.128,
+"end": 92.508
+},
+{
+"word": "nobody",
+"start": 92.628,
+"end": 93.108
+},
+{
+"word": "really",
+"start": 93.108,
+"end": 93.408
+},
+{
+"word": "knows.",
+"start": 93.408,
+"end": 94.008,
+"eos": true
+}
+]

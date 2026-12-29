@@ -1,0 +1,33 @@
+# title: Galloping Gertie
+# mood: tension
+# source: https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)
+@hook sfx=rumble
+In {1940|nineteen forty}, one of the longest suspension bridges in the world tore itself apart. And somebody filmed it.
+@open sfx=ding
+The Tacoma Narrows Bridge opened on the first of July. It was the third longest suspension bridge on Earth.
+@slim
+It was also unusually slender. To save money, the deep trusses in the plan were swapped for girders just eight feet tall.
+@gertie sfx=wind
+Even while it was being built, the deck rose and fell in the wind. The workers called her Galloping Gertie.
+@drive
+After she opened, drivers could feel the road moving under their wheels.
+@day sfx=wind
+Then came the seventh of November. The wind was about {40|forty} miles an hour. Strong, but nothing special.
+@twist sfx=rumble
+The bridge started doing something new. Instead of bouncing, it began to twist. One side of the road rose as the other fell.
+@car
+A newspaper editor named Leonard Coatsworth abandoned his car on the deck, and crawled to safety.
+@tubby
+Left behind in the car was his daughter's dog. A cocker spaniel named Tubby.
+@fall sfx=crash,splash+1.2
+That morning, the centre span broke away and dropped into the water.
+@only
+Tubby was the only life lost.
+@film sfx=tick
+Two owners of a local camera shop caught it on film, which is why you have probably seen it.
+@myth
+For decades, textbooks blamed resonance, like a singer shattering a glass. That explanation is wrong.
+@flutter sfx=riser
+The real cause is called aeroelastic flutter. The wind and the twisting deck fed each other, every twist catching more wind, until the steel gave up.
+@end sfx=bubble
+A new bridge opened ten years later. The old one still lies on the bottom. Today, it is a reef.

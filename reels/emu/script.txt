@@ -1,0 +1,33 @@
+# title: The Great Emu War
+# mood: playful
+# source: https://en.wikipedia.org/wiki/Emu_War
+@hook sfx=drum
+In {1932|nineteen thirty two}, the Australian army went to war against emus.
+@hook2 sfx=pop
+The emus won.
+@farm
+It started in Western Australia. Veterans of the First World War had been given land to grow wheat. Then, about {20,000|twenty thousand} emus arrived.
+@crops sfx=crash
+They ate the crops, trampled what was left, and tore holes in the fences that let the rabbits in.
+@ask
+The farmers were old soldiers, so they asked for what they knew. Machine guns.
+@army sfx=drum,drum+0.4
+The army sent Major Meredith, two men, two Lewis guns, and {10,000|ten thousand} rounds of ammunition.
+@first sfx=zap
+It did not go well. The first shots were fired from too far away, and the birds simply scattered.
+@jam sfx=tick+3.5
+Two days later, they set an ambush at a dam. More than a thousand emus walked toward the gun. It killed twelve, and jammed.
+@truck sfx=rumble
+So they mounted a gun on a truck. The emus outran it, and the ride was so rough the gunner could not fire a single shot.
+@tactics
+The birds split into small groups and ran in every direction. One naturalist said they had adopted guerrilla tactics.
+@quote
+Meredith was impressed. He said they could face machine guns with the invulnerability of tanks.
+@withdraw sfx=wind
+After a week, and about two and a half thousand rounds, the army pulled out.
+@return
+They came back for a second try, and claimed {986|nine hundred and eighty six} kills. That is ten bullets for every bird.
+@outcome sfx=pop
+It barely dented the emu population. Farmers asked for soldiers again, three more times. The government said no.
+@end sfx=ding
+What finally worked was not an army. It was a bounty, and better fences.

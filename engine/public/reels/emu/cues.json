@@ -1,0 +1,131 @@
+{
+"duration": 95.6,
+"title": "The Great Emu War",
+"mood": "playful",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"drum",
+0.0
+]
+]
+},
+{
+"name": "hook2",
+"t": 5.077,
+"sfx": [
+[
+"pop",
+0.0
+]
+]
+},
+{
+"name": "farm",
+"t": 6.386
+},
+{
+"name": "crops",
+"t": 15.837,
+"sfx": [
+[
+"crash",
+0.0
+]
+]
+},
+{
+"name": "ask",
+"t": 21.948
+},
+{
+"name": "army",
+"t": 27.274,
+"sfx": [
+[
+"drum",
+0.0
+],
+[
+"drum",
+0.4
+]
+]
+},
+{
+"name": "first",
+"t": 33.919,
+"sfx": [
+[
+"zap",
+0.0
+]
+]
+},
+{
+"name": "jam",
+"t": 40.293,
+"sfx": [
+[
+"tick",
+3.5
+]
+]
+},
+{
+"name": "truck",
+"t": 47.917,
+"sfx": [
+[
+"rumble",
+0.0
+]
+]
+},
+{
+"name": "tactics",
+"t": 55.97
+},
+{
+"name": "quote",
+"t": 63.146
+},
+{
+"name": "withdraw",
+"t": 69.603,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "return",
+"t": 74.061
+},
+{
+"name": "outcome",
+"t": 81.423,
+"sfx": [
+[
+"pop",
+0.0
+]
+]
+},
+{
+"name": "end",
+"t": 89.16,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+}
+]
+}

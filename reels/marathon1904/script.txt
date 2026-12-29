@@ -1,0 +1,33 @@
+# title: The strangest marathon ever run
+# mood: playful
+# source: https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon
+@hook sfx=drum
+The marathon at the {1904|nineteen oh four} Olympics may be the strangest race ever run.
+@heat
+St. Louis, the thirtieth of August. Three in the afternoon, and about ninety degrees.
+@dust sfx=rumble
+The course followed dusty country roads. Officials drove ahead in cars, kicking up clouds of dust for the runners to breathe.
+@water sfx=splash
+And along the entire route, there was one well. One.
+@lorz sfx=ding
+The first man across the line was Fred Lorz. He was greeted as the winner, until it came out that he had covered about ten miles of the race in a car.
+@hicks
+The real leader was Thomas Hicks, and he was falling apart. His trainers refused to let him lie down.
+@poison sfx=bubble
+Instead, they gave him a mixture of brandy, egg white, and strychnine. Yes, the poison. In tiny doses, it was used as a stimulant.
+@carry sfx=ding
+Hicks was hallucinating. His team carried him over the line while his feet shuffled in the air. He won.
+@carv
+Then there was Andarín Carvajal, a Cuban runner who had hitchhiked to St. Louis after losing his money gambling.
+@clothes sfx=tick
+He ran in street clothes, cut off at the knee.
+@apples sfx=pop
+He had not eaten in forty hours. So he stole two peaches from a spectator, then stopped at an orchard, ate some rotten apples, got stomach cramps, and took a nap.
+@fourth sfx=ding
+He still finished fourth.
+@dog sfx=drum,drum+0.3
+Len Taunyane, one of the first Africans to run in the Olympics, was chased about a mile off course by a dog. He came ninth.
+@toll
+Of thirty two starters, only fourteen finished.
+@end
+The winning time was three hours and twenty eight minutes. It is still the slowest in Olympic history.

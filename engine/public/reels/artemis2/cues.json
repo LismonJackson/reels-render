@@ -1,0 +1,101 @@
+{
+"duration": 93.074,
+"title": "The farthest humans have ever been",
+"mood": "epic",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "gap",
+"t": 6.452
+},
+{
+"name": "launch",
+"t": 13.481,
+"sfx": [
+[
+"rumble",
+0.0
+]
+]
+},
+{
+"name": "crew",
+"t": 19.726
+},
+{
+"name": "firsts",
+"t": 28.406
+},
+{
+"name": "loop",
+"t": 35.476,
+"sfx": [
+[
+"whoosh",
+0.0
+]
+]
+},
+{
+"name": "far",
+"t": 42.597,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "moon",
+"t": 51.773
+},
+{
+"name": "eclipse",
+"t": 59.276
+},
+{
+"name": "toilet",
+"t": 66.239,
+"sfx": [
+[
+"pop",
+0.0
+]
+]
+},
+{
+"name": "reentry",
+"t": 72.37,
+"sfx": [
+[
+"crackle",
+0.0
+]
+]
+},
+{
+"name": "splash",
+"t": 77.665,
+"sfx": [
+[
+"splash",
+0.0
+]
+]
+},
+{
+"name": "end",
+"t": 83.387
+}
+]
+}

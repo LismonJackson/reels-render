@@ -1,0 +1,1347 @@
+[
+{
+"word": "In",
+"start": 0.35,
+"end": 0.48
+},
+{
+"word": "1628,",
+"start": 0.48,
+"end": 1.62
+},
+{
+"word": "Sweden",
+"start": 1.89,
+"end": 2.35
+},
+{
+"word": "launched",
+"start": 2.35,
+"end": 2.72
+},
+{
+"word": "the",
+"start": 2.72,
+"end": 2.79
+},
+{
+"word": "most",
+"start": 2.79,
+"end": 3.11
+},
+{
+"word": "fearsome",
+"start": 3.11,
+"end": 3.73
+},
+{
+"word": "warship",
+"start": 3.73,
+"end": 4.23
+},
+{
+"word": "in",
+"start": 4.23,
+"end": 4.33
+},
+{
+"word": "the",
+"start": 4.33,
+"end": 4.41
+},
+{
+"word": "Baltic.",
+"start": 4.41,
+"end": 5.03,
+"eos": true
+},
+{
+"word": "She",
+"start": 5.385,
+"end": 5.575
+},
+{
+"word": "sank",
+"start": 5.575,
+"end": 5.975
+},
+{
+"word": "before",
+"start": 5.975,
+"end": 6.245
+},
+{
+"word": "she",
+"start": 6.245,
+"end": 6.405
+},
+{
+"word": "had",
+"start": 6.405,
+"end": 6.505
+},
+{
+"word": "even",
+"start": 6.505,
+"end": 6.805
+},
+{
+"word": "left",
+"start": 6.805,
+"end": 7.065
+},
+{
+"word": "the",
+"start": 7.065,
+"end": 7.155
+},
+{
+"word": "harbour.",
+"start": 7.155,
+"end": 7.735,
+"eos": true
+},
+{
+"word": "King",
+"start": 8.084,
+"end": 8.384
+},
+{
+"word": "Gustavus",
+"start": 8.384,
+"end": 9.084
+},
+{
+"word": "Adolphus",
+"start": 9.084,
+"end": 9.834
+},
+{
+"word": "was",
+"start": 9.834,
+"end": 10.054
+},
+{
+"word": "at",
+"start": 10.054,
+"end": 10.174
+},
+{
+"word": "war",
+"start": 10.174,
+"end": 10.564
+},
+{
+"word": "with",
+"start": 10.564,
+"end": 10.754
+},
+{
+"word": "Poland,",
+"start": 10.754,
+"end": 11.424
+},
+{
+"word": "and",
+"start": 11.694,
+"end": 11.854
+},
+{
+"word": "he",
+"start": 11.854,
+"end": 11.924
+},
+{
+"word": "wanted",
+"start": 11.924,
+"end": 12.334
+},
+{
+"word": "a",
+"start": 12.334,
+"end": 12.374
+},
+{
+"word": "floating",
+"start": 12.374,
+"end": 13.004
+},
+{
+"word": "statement.",
+"start": 13.004,
+"end": 13.654,
+"eos": true
+},
+{
+"word": "Two",
+"start": 14.001,
+"end": 14.201
+},
+{
+"word": "gun",
+"start": 14.201,
+"end": 14.451
+},
+{
+"word": "decks.",
+"start": 14.451,
+"end": 14.971,
+"eos": true
+},
+{
+"word": "Sixty",
+"start": 15.318,
+"end": 15.708
+},
+{
+"word": "four",
+"start": 15.708,
+"end": 15.998
+},
+{
+"word": "guns.",
+"start": 15.998,
+"end": 16.538,
+"eos": true
+},
+{
+"word": "Hundreds",
+"start": 16.888,
+"end": 17.338
+},
+{
+"word": "of",
+"start": 17.338,
+"end": 17.428
+},
+{
+"word": "carved",
+"start": 17.428,
+"end": 17.968
+},
+{
+"word": "and",
+"start": 17.968,
+"end": 18.108
+},
+{
+"word": "painted",
+"start": 18.108,
+"end": 18.478
+},
+{
+"word": "sculptures.",
+"start": 18.478,
+"end": 19.258,
+"eos": true
+},
+{
+"word": "But",
+"start": 19.612,
+"end": 19.732
+},
+{
+"word": "the",
+"start": 19.732,
+"end": 19.812
+},
+{
+"word": "hull",
+"start": 19.812,
+"end": 20.212
+},
+{
+"word": "above",
+"start": 20.212,
+"end": 20.492
+},
+{
+"word": "the",
+"start": 20.492,
+"end": 20.562
+},
+{
+"word": "water",
+"start": 20.562,
+"end": 20.942
+},
+{
+"word": "was",
+"start": 20.942,
+"end": 21.152
+},
+{
+"word": "too",
+"start": 21.152,
+"end": 21.382
+},
+{
+"word": "tall,",
+"start": 21.382,
+"end": 21.902
+},
+{
+"word": "and",
+"start": 22.112,
+"end": 22.262
+},
+{
+"word": "too",
+"start": 22.262,
+"end": 22.502
+},
+{
+"word": "heavily",
+"start": 22.502,
+"end": 22.932
+},
+{
+"word": "built.",
+"start": 22.932,
+"end": 23.382,
+"eos": true
+},
+{
+"word": "Her",
+"start": 23.734,
+"end": 23.844
+},
+{
+"word": "centre",
+"start": 23.844,
+"end": 24.194
+},
+{
+"word": "of",
+"start": 24.194,
+"end": 24.274
+},
+{
+"word": "gravity",
+"start": 24.274,
+"end": 24.814
+},
+{
+"word": "was",
+"start": 24.814,
+"end": 25.074
+},
+{
+"word": "far",
+"start": 25.074,
+"end": 25.404
+},
+{
+"word": "too",
+"start": 25.404,
+"end": 25.654
+},
+{
+"word": "high.",
+"start": 25.654,
+"end": 26.094,
+"eos": true
+},
+{
+"word": "Before",
+"start": 26.447,
+"end": 26.717
+},
+{
+"word": "she",
+"start": 26.717,
+"end": 26.877
+},
+{
+"word": "sailed,",
+"start": 26.877,
+"end": 27.367
+},
+{
+"word": "the",
+"start": 27.367,
+"end": 27.457
+},
+{
+"word": "navy",
+"start": 27.457,
+"end": 27.807
+},
+{
+"word": "ran",
+"start": 27.807,
+"end": 28.057
+},
+{
+"word": "a",
+"start": 28.057,
+"end": 28.127
+},
+{
+"word": "test.",
+"start": 28.127,
+"end": 28.688,
+"eos": true
+},
+{
+"word": "Thirty",
+"start": 29.041,
+"end": 29.361
+},
+{
+"word": "men",
+"start": 29.361,
+"end": 29.651
+},
+{
+"word": "ran",
+"start": 29.651,
+"end": 29.971
+},
+{
+"word": "back",
+"start": 29.971,
+"end": 30.261
+},
+{
+"word": "and",
+"start": 30.261,
+"end": 30.361
+},
+{
+"word": "forth",
+"start": 30.361,
+"end": 30.791
+},
+{
+"word": "across",
+"start": 30.791,
+"end": 31.141
+},
+{
+"word": "the",
+"start": 31.141,
+"end": 31.231
+},
+{
+"word": "deck,",
+"start": 31.231,
+"end": 31.681
+},
+{
+"word": "to",
+"start": 31.881,
+"end": 31.991
+},
+{
+"word": "make",
+"start": 31.991,
+"end": 32.201
+},
+{
+"word": "her",
+"start": 32.201,
+"end": 32.301
+},
+{
+"word": "rock.",
+"start": 32.301,
+"end": 32.871,
+"eos": true
+},
+{
+"word": "After",
+"start": 33.224,
+"end": 33.484
+},
+{
+"word": "three",
+"start": 33.484,
+"end": 33.744
+},
+{
+"word": "runs,",
+"start": 33.744,
+"end": 34.134
+},
+{
+"word": "the",
+"start": 34.134,
+"end": 34.274
+},
+{
+"word": "admiral",
+"start": 34.274,
+"end": 34.684
+},
+{
+"word": "stopped",
+"start": 34.684,
+"end": 35.124
+},
+{
+"word": "it.",
+"start": 35.124,
+"end": 35.274,
+"eos": true
+},
+{
+"word": "He",
+"start": 35.628,
+"end": 35.688
+},
+{
+"word": "was",
+"start": 35.688,
+"end": 35.818
+},
+{
+"word": "afraid",
+"start": 35.818,
+"end": 36.248
+},
+{
+"word": "she",
+"start": 36.248,
+"end": 36.368
+},
+{
+"word": "would",
+"start": 36.368,
+"end": 36.518
+},
+{
+"word": "capsize",
+"start": 36.518,
+"end": 37.168
+},
+{
+"word": "right",
+"start": 37.168,
+"end": 37.498
+},
+{
+"word": "there",
+"start": 37.498,
+"end": 37.698
+},
+{
+"word": "at",
+"start": 37.698,
+"end": 37.778
+},
+{
+"word": "the",
+"start": 37.778,
+"end": 37.848
+},
+{
+"word": "quay.",
+"start": 37.848,
+"end": 38.298,
+"eos": true
+},
+{
+"word": "The",
+"start": 38.644,
+"end": 38.714
+},
+{
+"word": "king",
+"start": 38.714,
+"end": 38.984
+},
+{
+"word": "was",
+"start": 38.984,
+"end": 39.124
+},
+{
+"word": "away",
+"start": 39.124,
+"end": 39.424
+},
+{
+"word": "at",
+"start": 39.424,
+"end": 39.554
+},
+{
+"word": "war.",
+"start": 39.554,
+"end": 40.034,
+"eos": true
+},
+{
+"word": "So",
+"start": 40.385,
+"end": 40.605
+},
+{
+"word": "on",
+"start": 40.605,
+"end": 40.795
+},
+{
+"word": "the",
+"start": 40.795,
+"end": 40.875
+},
+{
+"word": "tenth",
+"start": 40.875,
+"end": 41.125
+},
+{
+"word": "of",
+"start": 41.125,
+"end": 41.225
+},
+{
+"word": "August,",
+"start": 41.225,
+"end": 41.705
+},
+{
+"word": "with",
+"start": 41.705,
+"end": 41.865
+},
+{
+"word": "crowds",
+"start": 41.865,
+"end": 42.465
+},
+{
+"word": "watching",
+"start": 42.465,
+"end": 42.975
+},
+{
+"word": "from",
+"start": 42.975,
+"end": 43.175
+},
+{
+"word": "the",
+"start": 43.175,
+"end": 43.235
+},
+{
+"word": "shore,",
+"start": 43.235,
+"end": 43.785
+},
+{
+"word": "the",
+"start": 44.055,
+"end": 44.135
+},
+{
+"word": "Vasa",
+"start": 44.135,
+"end": 44.595
+},
+{
+"word": "set",
+"start": 44.595,
+"end": 44.885
+},
+{
+"word": "sail.",
+"start": 44.885,
+"end": 45.385,
+"eos": true
+},
+{
+"word": "Her",
+"start": 45.73,
+"end": 45.84
+},
+{
+"word": "gun",
+"start": 45.84,
+"end": 46.11
+},
+{
+"word": "ports",
+"start": 46.11,
+"end": 46.46
+},
+{
+"word": "were",
+"start": 46.46,
+"end": 46.64
+},
+{
+"word": "open,",
+"start": 46.64,
+"end": 47.07
+},
+{
+"word": "ready",
+"start": 47.35,
+"end": 47.63
+},
+{
+"word": "for",
+"start": 47.63,
+"end": 47.85
+},
+{
+"word": "a",
+"start": 47.85,
+"end": 47.88
+},
+{
+"word": "farewell",
+"start": 47.88,
+"end": 48.36
+},
+{
+"word": "salute.",
+"start": 48.36,
+"end": 48.92,
+"eos": true
+},
+{
+"word": "A",
+"start": 49.27,
+"end": 49.35
+},
+{
+"word": "gust",
+"start": 49.35,
+"end": 49.65
+},
+{
+"word": "of",
+"start": 49.65,
+"end": 49.78
+},
+{
+"word": "wind",
+"start": 49.78,
+"end": 50.15
+},
+{
+"word": "pushed",
+"start": 50.15,
+"end": 50.47
+},
+{
+"word": "her",
+"start": 50.47,
+"end": 50.62
+},
+{
+"word": "over.",
+"start": 50.62,
+"end": 51.01,
+"eos": true
+},
+{
+"word": "She",
+"start": 51.364,
+"end": 51.534
+},
+{
+"word": "righted",
+"start": 51.534,
+"end": 51.904
+},
+{
+"word": "herself.",
+"start": 51.904,
+"end": 52.504,
+"eos": true
+},
+{
+"word": "Then",
+"start": 52.855,
+"end": 53.005
+},
+{
+"word": "a",
+"start": 53.005,
+"end": 53.045
+},
+{
+"word": "second,",
+"start": 53.045,
+"end": 53.495
+},
+{
+"word": "stronger",
+"start": 53.495,
+"end": 53.965
+},
+{
+"word": "gust",
+"start": 53.965,
+"end": 54.305
+},
+{
+"word": "hit.",
+"start": 54.305,
+"end": 54.575,
+"eos": true
+},
+{
+"word": "Water",
+"start": 54.928,
+"end": 55.208
+},
+{
+"word": "poured",
+"start": 55.208,
+"end": 55.588
+},
+{
+"word": "in",
+"start": 55.588,
+"end": 55.758
+},
+{
+"word": "through",
+"start": 55.758,
+"end": 55.938
+},
+{
+"word": "the",
+"start": 55.938,
+"end": 56.068
+},
+{
+"word": "open",
+"start": 56.068,
+"end": 56.478
+},
+{
+"word": "gun",
+"start": 56.478,
+"end": 56.718
+},
+{
+"word": "ports.",
+"start": 56.718,
+"end": 57.298,
+"eos": true
+},
+{
+"word": "She",
+"start": 57.649,
+"end": 57.819
+},
+{
+"word": "went",
+"start": 57.819,
+"end": 58.039
+},
+{
+"word": "down",
+"start": 58.039,
+"end": 58.429
+},
+{
+"word": "about",
+"start": 58.429,
+"end": 58.669
+},
+{
+"word": "a",
+"start": 58.669,
+"end": 58.699
+},
+{
+"word": "hundred",
+"start": 58.699,
+"end": 59.259
+},
+{
+"word": "and",
+"start": 59.259,
+"end": 59.409
+},
+{
+"word": "twenty",
+"start": 59.409,
+"end": 59.709
+},
+{
+"word": "metres",
+"start": 59.709,
+"end": 60.149
+},
+{
+"word": "from",
+"start": 60.149,
+"end": 60.299
+},
+{
+"word": "shore.",
+"start": 60.299,
+"end": 60.819,
+"eos": true
+},
+{
+"word": "Around",
+"start": 61.172,
+"end": 61.472
+},
+{
+"word": "thirty",
+"start": 61.472,
+"end": 61.852
+},
+{
+"word": "people",
+"start": 61.852,
+"end": 62.222
+},
+{
+"word": "died.",
+"start": 62.222,
+"end": 62.722,
+"eos": true
+},
+{
+"word": "She",
+"start": 63.076,
+"end": 63.236
+},
+{
+"word": "had",
+"start": 63.236,
+"end": 63.346
+},
+{
+"word": "sailed",
+"start": 63.346,
+"end": 63.746
+},
+{
+"word": "roughly",
+"start": 63.746,
+"end": 64.206
+},
+{
+"word": "1,300",
+"start": 64.206,
+"end": 65.086
+},
+{
+"word": "metres.",
+"start": 65.086,
+"end": 65.706,
+"eos": true
+},
+{
+"word": "There",
+"start": 66.055,
+"end": 66.215
+},
+{
+"word": "was",
+"start": 66.215,
+"end": 66.415
+},
+{
+"word": "an",
+"start": 66.415,
+"end": 66.515
+},
+{
+"word": "inquiry.",
+"start": 66.515,
+"end": 67.235,
+"eos": true
+},
+{
+"word": "Nobody",
+"start": 67.582,
+"end": 68.032
+},
+{
+"word": "was",
+"start": 68.032,
+"end": 68.202
+},
+{
+"word": "punished.",
+"start": 68.202,
+"end": 68.772,
+"eos": true
+},
+{
+"word": "The",
+"start": 69.122,
+"end": 69.212
+},
+{
+"word": "blame",
+"start": 69.212,
+"end": 69.702
+},
+{
+"word": "settled",
+"start": 69.702,
+"end": 70.162
+},
+{
+"word": "on",
+"start": 70.162,
+"end": 70.342
+},
+{
+"word": "the",
+"start": 70.342,
+"end": 70.492
+},
+{
+"word": "original",
+"start": 70.492,
+"end": 70.922
+},
+{
+"word": "shipbuilder,",
+"start": 70.922,
+"end": 71.652
+},
+{
+"word": "who",
+"start": 71.892,
+"end": 72.002
+},
+{
+"word": "was",
+"start": 72.002,
+"end": 72.172
+},
+{
+"word": "already",
+"start": 72.172,
+"end": 72.582
+},
+{
+"word": "dead.",
+"start": 72.582,
+"end": 73.012,
+"eos": true
+},
+{
+"word": "And",
+"start": 73.361,
+"end": 73.521
+},
+{
+"word": "there",
+"start": 73.521,
+"end": 73.701
+},
+{
+"word": "she",
+"start": 73.701,
+"end": 73.901
+},
+{
+"word": "lay,",
+"start": 73.901,
+"end": 74.311
+},
+{
+"word": "in",
+"start": 74.311,
+"end": 74.441
+},
+{
+"word": "the",
+"start": 74.441,
+"end": 74.521
+},
+{
+"word": "cold",
+"start": 74.521,
+"end": 74.931
+},
+{
+"word": "mud,",
+"start": 74.931,
+"end": 75.341
+},
+{
+"word": "for",
+"start": 75.541,
+"end": 75.671
+},
+{
+"word": "more",
+"start": 75.671,
+"end": 75.901
+},
+{
+"word": "than",
+"start": 75.901,
+"end": 76.061
+},
+{
+"word": "three",
+"start": 76.061,
+"end": 76.361
+},
+{
+"word": "hundred",
+"start": 76.361,
+"end": 76.751
+},
+{
+"word": "years.",
+"start": 76.751,
+"end": 77.291,
+"eos": true
+},
+{
+"word": "In",
+"start": 77.641,
+"end": 77.761
+},
+{
+"word": "1956,",
+"start": 77.761,
+"end": 79.001
+},
+{
+"word": "an",
+"start": 79.211,
+"end": 79.381
+},
+{
+"word": "amateur",
+"start": 79.381,
+"end": 79.971
+},
+{
+"word": "archaeologist",
+"start": 79.971,
+"end": 80.941
+},
+{
+"word": "found",
+"start": 80.941,
+"end": 81.311
+},
+{
+"word": "her",
+"start": 81.311,
+"end": 81.421
+},
+{
+"word": "with",
+"start": 81.421,
+"end": 81.601
+},
+{
+"word": "a",
+"start": 81.601,
+"end": 81.651
+},
+{
+"word": "homemade",
+"start": 81.651,
+"end": 82.351
+},
+{
+"word": "probe.",
+"start": 82.351,
+"end": 82.901,
+"eos": true
+},
+{
+"word": "In",
+"start": 83.248,
+"end": 83.358
+},
+{
+"word": "1961,",
+"start": 83.358,
+"end": 84.678
+},
+{
+"word": "she",
+"start": 84.778,
+"end": 84.968
+},
+{
+"word": "rose",
+"start": 84.968,
+"end": 85.368
+},
+{
+"word": "to",
+"start": 85.368,
+"end": 85.478
+},
+{
+"word": "the",
+"start": 85.478,
+"end": 85.558
+},
+{
+"word": "surface",
+"start": 85.558,
+"end": 86.028
+},
+{
+"word": "again,",
+"start": 86.028,
+"end": 86.428
+},
+{
+"word": "her",
+"start": 86.658,
+"end": 86.778
+},
+{
+"word": "hull",
+"start": 86.778,
+"end": 87.178
+},
+{
+"word": "largely",
+"start": 87.178,
+"end": 87.818
+},
+{
+"word": "intact.",
+"start": 87.818,
+"end": 88.498,
+"eos": true
+},
+{
+"word": "Today",
+"start": 88.846,
+"end": 89.166
+},
+{
+"word": "she",
+"start": 89.166,
+"end": 89.346
+},
+{
+"word": "stands",
+"start": 89.346,
+"end": 89.796
+},
+{
+"word": "in",
+"start": 89.796,
+"end": 89.876
+},
+{
+"word": "her",
+"start": 89.876,
+"end": 90.036
+},
+{
+"word": "own",
+"start": 90.036,
+"end": 90.266
+},
+{
+"word": "museum",
+"start": 90.266,
+"end": 90.816
+},
+{
+"word": "in",
+"start": 90.816,
+"end": 90.956
+},
+{
+"word": "Stockholm.",
+"start": 90.956,
+"end": 91.636,
+"eos": true
+},
+{
+"word": "More",
+"start": 91.986,
+"end": 92.316
+},
+{
+"word": "than",
+"start": 92.316,
+"end": 92.496
+},
+{
+"word": "forty",
+"start": 92.496,
+"end": 92.906
+},
+{
+"word": "five",
+"start": 92.906,
+"end": 93.296
+},
+{
+"word": "million",
+"start": 93.296,
+"end": 93.716
+},
+{
+"word": "people",
+"start": 93.716,
+"end": 94.246
+},
+{
+"word": "have",
+"start": 94.466,
+"end": 94.616
+},
+{
+"word": "come",
+"start": 94.616,
+"end": 94.886
+},
+{
+"word": "to",
+"start": 94.886,
+"end": 94.976
+},
+{
+"word": "see",
+"start": 94.976,
+"end": 95.226
+},
+{
+"word": "the",
+"start": 95.226,
+"end": 95.296
+},
+{
+"word": "ship",
+"start": 95.296,
+"end": 95.706
+},
+{
+"word": "that",
+"start": 95.706,
+"end": 95.876
+},
+{
+"word": "could",
+"start": 95.876,
+"end": 96.076
+},
+{
+"word": "not",
+"start": 96.076,
+"end": 96.366
+},
+{
+"word": "sail.",
+"start": 96.366,
+"end": 96.906,
+"eos": true
+}
+]

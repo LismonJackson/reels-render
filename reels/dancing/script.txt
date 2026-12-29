@@ -1,0 +1,33 @@
+# title: The Dancing Plague of 1518
+# mood: mystery
+# source: https://en.wikipedia.org/wiki/Dancing_plague_of_1518
+@hook
+In July {1518|fifteen eighteen}, a woman stepped into a street in Strasbourg and began to dance.
+@hook2 sfx=ding
+She did not stop.
+@troffea
+The chronicles call her Frau Troffea. There was no music, and no celebration. She simply danced, for days.
+@spread sfx=drum,drum+0.5
+Within days, more than thirty people had joined her. They hopped and twisted through the streets, apparently unable to stop. By August, there may have been as many as {400|four hundred}.
+@doctors
+The city council turned to the physicians. Their prescription was simple. Let them dance themselves free of it.
+@stage sfx=drum,drum+0.4,drum+0.8
+So the city reportedly opened guild halls, hired musicians, and paid strong men to keep the dancers on their feet.
+@backfire sfx=riser
+It backfired. The music only pulled more people in.
+@ban sfx=boom
+The council panicked, and banned public dancing altogether.
+@vitus
+Many believed it was a punishment from Saint Vitus. Some even joined in, hoping to dance away their sins.
+@deaths
+Later writers claimed that people dropped dead, up to fifteen a day. But the city's own records do not mention a single death.
+@shoes sfx=ding
+In the end, the dancers were given red shoes, sprinkled with holy water, and led to the saint's shrine in the mountains.
+@stop sfx=wind
+By September, as strangely as it had begun, the dancing stopped.
+@why
+So what was it? One idea is ergot, a fungus that grows on rye. But people poisoned by ergot could hardly dance for days.
+@stress
+The leading theory is simpler, and stranger. After years of hunger and disease, a frightened city slipped into a shared trance.
+@end
+Five hundred years later, nobody really knows.

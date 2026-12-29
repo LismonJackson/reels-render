@@ -1,0 +1,103 @@
+{
+"duration": 96.734,
+"title": "The spy telescope that will map the dark universe",
+"mood": "wonder",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "gift",
+"t": 6.155
+},
+{
+"name": "mirror",
+"t": 17.465,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "turn",
+"t": 22.004,
+"sfx": [
+[
+"whoosh",
+0.0
+]
+]
+},
+{
+"name": "name",
+"t": 25.667
+},
+{
+"name": "launch",
+"t": 32.89,
+"sfx": [
+[
+"rumble",
+0.0
+]
+]
+},
+{
+"name": "wide",
+"t": 42.221
+},
+{
+"name": "camera",
+"t": 50.184,
+"sfx": [
+[
+"tick",
+0.0
+]
+]
+},
+{
+"name": "dark",
+"t": 57.566
+},
+{
+"name": "planets",
+"t": 66.378,
+"sfx": [
+[
+"pop",
+0.0
+],
+[
+"pop",
+0.3
+],
+[
+"pop",
+0.6
+]
+]
+},
+{
+"name": "corona",
+"t": 72.999
+},
+{
+"name": "first",
+"t": 80.621
+},
+{
+"name": "end",
+"t": 87.864
+}
+]
+}

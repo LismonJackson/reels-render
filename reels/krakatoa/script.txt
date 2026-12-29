@@ -1,0 +1,31 @@
+# title: The loudest sound in recorded history
+# mood: epic
+# source: https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa
+@hook sfx=boom
+On the twenty seventh of August, {1883|eighteen eighty three}, a volcano made what may be the loudest sound in recorded history.
+@where sfx=rumble
+Krakatoa was an island in the Sunda Strait, between Java and Sumatra. It had been rumbling since May.
+@bang sfx=boom,crash+0.4
+That morning, it blew itself apart. More than seventy percent of the island and its surroundings collapsed into the sea.
+@sound
+The explosion was heard in Perth, Australia, more than {3,000|three thousand} kilometres away.
+@far
+It was heard on the island of Rodrigues, near Mauritius. That is {4,800|four thousand eight hundred} kilometres. People there took it for distant gunfire.
+@db sfx=riser
+A hundred and sixty kilometres from the volcano, the sound is estimated at {180|a hundred and eighty} decibels. Far beyond the threshold of pain.
+@wave sfx=wind
+The pressure wave showed up on barometers all over the world. It circled the entire planet more than three times.
+@tsunami sfx=splash,rumble+0.5
+The real killer was the sea. Tsunamis up to forty six metres high wiped out towns along the coast.
+@toll
+At least {36,000|thirty six thousand} people died.
+@energy sfx=boom
+The energy released was about two hundred megatons. Roughly four times the largest nuclear bomb ever tested.
+@sky
+Ash and gas spread around the globe. For months, sunsets everywhere turned a deep, eerie red.
+@fire sfx=ding,ding+0.4
+In New York, the glow was so intense that fire engines were called out, to fight fires that did not exist.
+@scream
+Some researchers think one of those blood red skies ended up in a famous painting. The Scream, by Edvard Munch.
+@end sfx=rumble
+And in the crater it left behind, a new volcano has grown. Its name means Child of Krakatoa.

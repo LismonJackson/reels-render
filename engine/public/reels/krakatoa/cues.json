@@ -1,0 +1,129 @@
+{
+"duration": 99.493,
+"title": "The loudest sound in recorded history",
+"mood": "epic",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"boom",
+0.0
+]
+]
+},
+{
+"name": "where",
+"t": 8.02,
+"sfx": [
+[
+"rumble",
+0.0
+]
+]
+},
+{
+"name": "bang",
+"t": 15.021,
+"sfx": [
+[
+"boom",
+0.0
+],
+[
+"crash",
+0.4
+]
+]
+},
+{
+"name": "sound",
+"t": 22.494
+},
+{
+"name": "far",
+"t": 28.292
+},
+{
+"name": "db",
+"t": 37.445,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "wave",
+"t": 47.059,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "tsunami",
+"t": 54.114,
+"sfx": [
+[
+"splash",
+0.0
+],
+[
+"rumble",
+0.5
+]
+]
+},
+{
+"name": "toll",
+"t": 60.975
+},
+{
+"name": "energy",
+"t": 63.606,
+"sfx": [
+[
+"boom",
+0.0
+]
+]
+},
+{
+"name": "sky",
+"t": 71.175
+},
+{
+"name": "fire",
+"t": 76.807,
+"sfx": [
+[
+"ding",
+0.0
+],
+[
+"ding",
+0.4
+]
+]
+},
+{
+"name": "scream",
+"t": 84.076
+},
+{
+"name": "end",
+"t": 91.473,
+"sfx": [
+[
+"rumble",
+0.0
+]
+]
+}
+]
+}

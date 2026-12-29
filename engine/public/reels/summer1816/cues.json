@@ -1,0 +1,115 @@
+{
+"duration": 91.073,
+"title": "The year without a summer",
+"mood": "mystery",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "why",
+"t": 5.227,
+"sfx": [
+[
+"boom",
+0.0
+]
+]
+},
+{
+"name": "big",
+"t": 12.757,
+"sfx": [
+[
+"rumble",
+0.0
+]
+]
+},
+{
+"name": "veil",
+"t": 18.109
+},
+{
+"name": "temp",
+"t": 21.97
+},
+{
+"name": "frost",
+"t": 25.812,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "corn",
+"t": 32.052
+},
+{
+"name": "europe",
+"t": 38.55,
+"sfx": [
+[
+"crash",
+0.0
+]
+]
+},
+{
+"name": "geneva",
+"t": 46.669,
+"sfx": [
+[
+"thunder",
+0.0
+]
+]
+},
+{
+"name": "contest",
+"t": 53.51
+},
+{
+"name": "frank",
+"t": 59.161,
+"sfx": [
+[
+"zap",
+0.0
+],
+[
+"thunder",
+0.3
+]
+]
+},
+{
+"name": "vamp",
+"t": 66.944
+},
+{
+"name": "bike",
+"t": 71.683,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "end",
+"t": 83.73
+}
+]
+}

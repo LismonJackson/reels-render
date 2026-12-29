@@ -1,0 +1,131 @@
+{
+"duration": 98.323,
+"title": "The pigeons and the Big Bang",
+"mood": "wonder",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "who",
+"t": 9.698
+},
+{
+"name": "hiss",
+"t": 21.353,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "rule",
+"t": 28.795
+},
+{
+"name": "check",
+"t": 36.041,
+"sfx": [
+[
+"tick",
+0.0
+]
+]
+},
+{
+"name": "pigeon",
+"t": 42.33,
+"sfx": [
+[
+"pop",
+0.0
+]
+]
+},
+{
+"name": "clean",
+"t": 46.173,
+"sfx": [
+[
+"splash",
+0.0
+]
+]
+},
+{
+"name": "still",
+"t": 49.271,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "call",
+"t": 50.829,
+"sfx": [
+[
+"beep",
+0.0
+],
+[
+"beep",
+0.4
+]
+]
+},
+{
+"name": "dicke",
+"t": 59.194
+},
+{
+"name": "scoop",
+"t": 69.659
+},
+{
+"name": "what",
+"t": 74.99,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "temp",
+"t": 83.442
+},
+{
+"name": "nobel",
+"t": 89.469,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "end",
+"t": 94.816,
+"sfx": [
+[
+"pop",
+0.0
+]
+]
+}
+]
+}

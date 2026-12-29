@@ -1,0 +1,29 @@
+# title: The 72 second signal nobody can explain
+# mood: mystery
+# source: https://en.wikipedia.org/wiki/Wow!_signal
+@hook sfx=beep
+In {1977|nineteen seventy seven}, a radio telescope in Ohio picked up a signal from deep space that lasted seventy two seconds. It has never been heard again.
+@ear
+The telescope was called Big Ear, and it could not steer. It just stared upward, and let the turning Earth sweep it across the sky.
+@print sfx=tick
+Its computer printed everything it heard as rows of numbers. Mostly ones and twos. Background hiss.
+@ehman
+A few days later, a volunteer named Jerry Ehman sat down to read the printouts by hand.
+@code sfx=ding
+And there it was. Six characters. {6|Six}, {E|ee}, {Q|cue}, {U|you}, {J|jay}, {5|five}.
+@scale sfx=riser
+It is not a secret code. Each character is loudness. And the letter U meant a signal thirty times stronger than the background noise.
+@wow sfx=pop
+Ehman circled it, and wrote one word in the margin. Wow!
+@freq
+Here is the eerie part. The signal sat at fourteen twenty megahertz, the natural frequency of hydrogen. Years earlier, two physicists had suggested that aliens might broadcast on exactly that channel, because hydrogen is everywhere.
+@seventy
+And seventy two seconds is precisely how long Big Ear could watch any single point in the sky.
+@again sfx=wind
+So astronomers went back to that patch of Sagittarius. Again and again, for decades, with far better telescopes. Nothing.
+@comet
+In {2017|twenty seventeen}, a passing comet was blamed. Other astronomers checked. The comets were not in the right place at the right time.
+@cloud sfx=zap
+A newer idea says a flaring star briefly lit up a cloud of cold hydrogen. That one is still unproven.
+@end
+So almost fifty years later, the best description of the most famous signal in the search for alien life is still one word in a margin. Wow.

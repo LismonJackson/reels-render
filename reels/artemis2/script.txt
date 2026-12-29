@@ -1,0 +1,30 @@
+# title: The farthest humans have ever been
+# mood: epic
+# source: https://en.wikipedia.org/wiki/Artemis_II
+# source: https://en.wikipedia.org/wiki/Space_Launch_System
+@hook sfx=riser
+In April {2026|twenty twenty six}, four people travelled farther from Earth than any human in history.
+@gap
+The last time anyone left Earth orbit was {1972|nineteen seventy two}. For more than fifty years, nobody went back.
+@launch sfx=rumble
+Then, on the first of April, a rocket taller than the Statue of Liberty lifted off from Florida.
+@crew
+On board were Reid Wiseman, Victor Glover, Christina Koch, and the Canadian Jeremy Hansen. Their capsule was named Integrity.
+@firsts
+Among them, the first woman, the first person of colour, and the first non American ever to fly around the Moon.
+@loop sfx=whoosh
+They did not land. They swung around the far side of the Moon, on a path that would carry them home by itself.
+@far sfx=ding
+At the farthest point they were four hundred and six thousand kilometres from Earth. That broke the record set by Apollo Thirteen in {1970|nineteen seventy}.
+@moon
+They passed about six and a half thousand kilometres above the lunar surface, and proposed names for two craters.
+@eclipse
+Behind the Moon, they lost all contact with Earth. Then they watched a solar eclipse that lasted fifty seven minutes.
+@toilet sfx=pop
+It was not all glory. The toilet's plumbing froze, and had to be thawed out with heaters and sunlight.
+@reentry sfx=crackle
+Coming home, they hit the atmosphere at nearly forty thousand kilometres an hour.
+@splash sfx=splash
+Nine days after launch, the capsule splashed down in the Pacific, off San Diego.
+@end
+Nobody walked on the Moon this time. But for the first time in half a century, humans went there. And the plan is to go back, and land.

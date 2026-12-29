@@ -1,0 +1,95 @@
+{
+"duration": 90.712,
+"title": "The planet where a day is longer than a year",
+"mood": "wonder",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "year",
+"t": 2.866
+},
+{
+"name": "spin",
+"t": 8.319
+},
+{
+"name": "walk",
+"t": 14.445,
+"sfx": [
+[
+"tick",
+0.0
+]
+]
+},
+{
+"name": "back",
+"t": 21.797,
+"sfx": [
+[
+"whoosh",
+0.0
+]
+]
+},
+{
+"name": "solar",
+"t": 27.312
+},
+{
+"name": "why",
+"t": 37.659
+},
+{
+"name": "sun",
+"t": 47.042
+},
+{
+"name": "press",
+"t": 52.9,
+"sfx": [
+[
+"rumble",
+0.0
+]
+]
+},
+{
+"name": "hot",
+"t": 62.499,
+"sfx": [
+[
+"crackle",
+0.0
+]
+]
+},
+{
+"name": "probe",
+"t": 71.528,
+"sfx": [
+[
+"crash",
+0.0
+]
+]
+},
+{
+"name": "twin",
+"t": 78.415
+},
+{
+"name": "end",
+"t": 83.802
+}
+]
+}

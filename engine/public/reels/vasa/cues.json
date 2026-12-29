@@ -1,0 +1,133 @@
+{
+"duration": 98.56,
+"title": "The warship that sank in the harbour",
+"mood": "epic",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"drum",
+0.0
+]
+]
+},
+{
+"name": "hook2",
+"t": 5.135,
+"sfx": [
+[
+"splash",
+0.0
+]
+]
+},
+{
+"name": "king",
+"t": 7.834
+},
+{
+"name": "tall",
+"t": 19.362
+},
+{
+"name": "test",
+"t": 26.197,
+"sfx": [
+[
+"drum",
+0.0
+],
+[
+"drum",
+0.3
+],
+[
+"drum",
+0.6
+]
+]
+},
+{
+"name": "stop",
+"t": 32.974,
+"sfx": [
+[
+"boom",
+0.0
+]
+]
+},
+{
+"name": "sail",
+"t": 38.394
+},
+{
+"name": "salute",
+"t": 45.48
+},
+{
+"name": "gust",
+"t": 49.02,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "flood",
+"t": 54.678,
+"sfx": [
+[
+"splash",
+0.0
+],
+[
+"rumble",
+0.5
+]
+]
+},
+{
+"name": "toll",
+"t": 60.922
+},
+{
+"name": "blame",
+"t": 65.805
+},
+{
+"name": "sleep",
+"t": 73.111,
+"sfx": [
+[
+"bubble",
+0.0
+]
+]
+},
+{
+"name": "found",
+"t": 77.391,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "end",
+"t": 88.596,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+}
+]
+}

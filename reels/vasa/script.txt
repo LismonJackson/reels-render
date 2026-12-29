@@ -1,0 +1,33 @@
+# title: The warship that sank in the harbour
+# mood: epic
+# source: https://en.wikipedia.org/wiki/Vasa_(ship)
+@hook sfx=drum
+In {1628|sixteen twenty eight}, Sweden launched the most fearsome warship in the Baltic.
+@hook2 sfx=splash
+She sank before she had even left the harbour.
+@king
+King Gustavus Adolphus was at war with Poland, and he wanted a floating statement. Two gun decks. Sixty four guns. Hundreds of carved and painted sculptures.
+@tall
+But the hull above the water was too tall, and too heavily built. Her centre of gravity was far too high.
+@test sfx=drum,drum+0.3,drum+0.6
+Before she sailed, the navy ran a test. Thirty men ran back and forth across the deck, to make her rock.
+@stop sfx=boom
+After three runs, the admiral stopped it. He was afraid she would capsize right there at the quay.
+@sail
+The king was away at war. So on the tenth of August, with crowds watching from the shore, the Vasa set sail.
+@salute
+Her gun ports were open, ready for a farewell salute.
+@gust sfx=wind
+A gust of wind pushed her over. She righted herself. Then a second, stronger gust hit.
+@flood sfx=splash,rumble+0.5
+Water poured in through the open gun ports. She went down about a hundred and twenty metres from shore.
+@toll
+Around thirty people died. She had sailed roughly {1,300|thirteen hundred} metres.
+@blame
+There was an inquiry. Nobody was punished. The blame settled on the original shipbuilder, who was already dead.
+@sleep sfx=bubble
+And there she lay, in the cold mud, for more than three hundred years.
+@found sfx=riser
+In {1956|nineteen fifty six}, an amateur archaeologist found her with a homemade probe. In {1961|nineteen sixty one}, she rose to the surface again, her hull largely intact.
+@end sfx=ding
+Today she stands in her own museum in Stockholm. More than forty five million people have come to see the ship that could not sail.

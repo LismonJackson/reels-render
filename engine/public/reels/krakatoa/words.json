@@ -1,0 +1,1262 @@
+[
+{
+"word": "On",
+"start": 0.35,
+"end": 0.47
+},
+{
+"word": "the",
+"start": 0.47,
+"end": 0.55
+},
+{
+"word": "twenty",
+"start": 0.55,
+"end": 0.91
+},
+{
+"word": "seventh",
+"start": 0.91,
+"end": 1.32
+},
+{
+"word": "of",
+"start": 1.32,
+"end": 1.41
+},
+{
+"word": "August,",
+"start": 1.41,
+"end": 2.03
+},
+{
+"word": "1883,",
+"start": 2.14,
+"end": 3.34
+},
+{
+"word": "a",
+"start": 3.68,
+"end": 3.75
+},
+{
+"word": "volcano",
+"start": 3.75,
+"end": 4.5
+},
+{
+"word": "made",
+"start": 4.5,
+"end": 4.8
+},
+{
+"word": "what",
+"start": 4.8,
+"end": 4.99
+},
+{
+"word": "may",
+"start": 4.99,
+"end": 5.24
+},
+{
+"word": "be",
+"start": 5.24,
+"end": 5.4
+},
+{
+"word": "the",
+"start": 5.4,
+"end": 5.49
+},
+{
+"word": "loudest",
+"start": 5.49,
+"end": 6.05
+},
+{
+"word": "sound",
+"start": 6.05,
+"end": 6.61
+},
+{
+"word": "in",
+"start": 6.61,
+"end": 6.76
+},
+{
+"word": "recorded",
+"start": 6.76,
+"end": 7.32
+},
+{
+"word": "history.",
+"start": 7.32,
+"end": 7.92,
+"eos": true
+},
+{
+"word": "Krakatoa",
+"start": 8.27,
+"end": 8.83
+},
+{
+"word": "was",
+"start": 8.83,
+"end": 9.21
+},
+{
+"word": "an",
+"start": 9.21,
+"end": 9.38
+},
+{
+"word": "island",
+"start": 9.38,
+"end": 9.89
+},
+{
+"word": "in",
+"start": 9.89,
+"end": 10.02
+},
+{
+"word": "the",
+"start": 10.02,
+"end": 10.09
+},
+{
+"word": "Sunda",
+"start": 10.09,
+"end": 10.46
+},
+{
+"word": "Strait,",
+"start": 10.46,
+"end": 11.02
+},
+{
+"word": "between",
+"start": 11.24,
+"end": 11.68
+},
+{
+"word": "Java",
+"start": 11.68,
+"end": 12.2
+},
+{
+"word": "and",
+"start": 12.2,
+"end": 12.37
+},
+{
+"word": "Sumatra.",
+"start": 12.37,
+"end": 13.12,
+"eos": true
+},
+{
+"word": "It",
+"start": 13.469,
+"end": 13.549
+},
+{
+"word": "had",
+"start": 13.549,
+"end": 13.649
+},
+{
+"word": "been",
+"start": 13.649,
+"end": 13.799
+},
+{
+"word": "rumbling",
+"start": 13.799,
+"end": 14.259
+},
+{
+"word": "since",
+"start": 14.259,
+"end": 14.529
+},
+{
+"word": "May.",
+"start": 14.529,
+"end": 14.919,
+"eos": true
+},
+{
+"word": "That",
+"start": 15.271,
+"end": 15.431
+},
+{
+"word": "morning,",
+"start": 15.431,
+"end": 15.871
+},
+{
+"word": "it",
+"start": 15.871,
+"end": 16.011
+},
+{
+"word": "blew",
+"start": 16.011,
+"end": 16.311
+},
+{
+"word": "itself",
+"start": 16.311,
+"end": 16.651
+},
+{
+"word": "apart.",
+"start": 16.651,
+"end": 17.211,
+"eos": true
+},
+{
+"word": "More",
+"start": 17.565,
+"end": 17.895
+},
+{
+"word": "than",
+"start": 17.895,
+"end": 18.075
+},
+{
+"word": "seventy",
+"start": 18.075,
+"end": 18.545
+},
+{
+"word": "percent",
+"start": 18.545,
+"end": 19.035
+},
+{
+"word": "of",
+"start": 19.035,
+"end": 19.125
+},
+{
+"word": "the",
+"start": 19.125,
+"end": 19.285
+},
+{
+"word": "island",
+"start": 19.285,
+"end": 19.835
+},
+{
+"word": "and",
+"start": 20.115,
+"end": 20.255
+},
+{
+"word": "its",
+"start": 20.255,
+"end": 20.385
+},
+{
+"word": "surroundings",
+"start": 20.385,
+"end": 21.075
+},
+{
+"word": "collapsed",
+"start": 21.075,
+"end": 21.625
+},
+{
+"word": "into",
+"start": 21.625,
+"end": 21.795
+},
+{
+"word": "the",
+"start": 21.795,
+"end": 21.905
+},
+{
+"word": "sea.",
+"start": 21.905,
+"end": 22.395,
+"eos": true
+},
+{
+"word": "The",
+"start": 22.744,
+"end": 22.854
+},
+{
+"word": "explosion",
+"start": 22.854,
+"end": 23.494
+},
+{
+"word": "was",
+"start": 23.494,
+"end": 23.704
+},
+{
+"word": "heard",
+"start": 23.704,
+"end": 24.014
+},
+{
+"word": "in",
+"start": 24.014,
+"end": 24.174
+},
+{
+"word": "Perth,",
+"start": 24.174,
+"end": 24.644
+},
+{
+"word": "Australia,",
+"start": 24.644,
+"end": 25.454
+},
+{
+"word": "more",
+"start": 25.794,
+"end": 26.004
+},
+{
+"word": "than",
+"start": 26.004,
+"end": 26.194
+},
+{
+"word": "3,000",
+"start": 26.194,
+"end": 27.094
+},
+{
+"word": "kilometres",
+"start": 27.094,
+"end": 27.724
+},
+{
+"word": "away.",
+"start": 27.724,
+"end": 28.194,
+"eos": true
+},
+{
+"word": "It",
+"start": 28.542,
+"end": 28.632
+},
+{
+"word": "was",
+"start": 28.632,
+"end": 28.802
+},
+{
+"word": "heard",
+"start": 28.802,
+"end": 29.072
+},
+{
+"word": "on",
+"start": 29.072,
+"end": 29.202
+},
+{
+"word": "the",
+"start": 29.202,
+"end": 29.332
+},
+{
+"word": "island",
+"start": 29.332,
+"end": 29.762
+},
+{
+"word": "of",
+"start": 29.762,
+"end": 29.882
+},
+{
+"word": "Rodrigues,",
+"start": 29.882,
+"end": 30.692
+},
+{
+"word": "near",
+"start": 30.872,
+"end": 31.072
+},
+{
+"word": "Mauritius.",
+"start": 31.072,
+"end": 31.852,
+"eos": true
+},
+{
+"word": "That",
+"start": 32.204,
+"end": 32.404
+},
+{
+"word": "is",
+"start": 32.404,
+"end": 32.574
+},
+{
+"word": "4,800",
+"start": 32.574,
+"end": 33.834
+},
+{
+"word": "kilometres.",
+"start": 33.834,
+"end": 34.644,
+"eos": true
+},
+{
+"word": "People",
+"start": 34.999,
+"end": 35.339
+},
+{
+"word": "there",
+"start": 35.339,
+"end": 35.499
+},
+{
+"word": "took",
+"start": 35.499,
+"end": 35.789
+},
+{
+"word": "it",
+"start": 35.789,
+"end": 35.919
+},
+{
+"word": "for",
+"start": 35.919,
+"end": 36.089
+},
+{
+"word": "distant",
+"start": 36.089,
+"end": 36.619
+},
+{
+"word": "gunfire.",
+"start": 36.619,
+"end": 37.349,
+"eos": true
+},
+{
+"word": "A",
+"start": 37.695,
+"end": 37.755
+},
+{
+"word": "hundred",
+"start": 37.755,
+"end": 38.305
+},
+{
+"word": "and",
+"start": 38.305,
+"end": 38.435
+},
+{
+"word": "sixty",
+"start": 38.435,
+"end": 38.915
+},
+{
+"word": "kilometres",
+"start": 38.915,
+"end": 39.675
+},
+{
+"word": "from",
+"start": 39.675,
+"end": 39.835
+},
+{
+"word": "the",
+"start": 39.835,
+"end": 39.905
+},
+{
+"word": "volcano,",
+"start": 39.905,
+"end": 40.705
+},
+{
+"word": "the",
+"start": 41.045,
+"end": 41.115
+},
+{
+"word": "sound",
+"start": 41.115,
+"end": 41.625
+},
+{
+"word": "is",
+"start": 41.625,
+"end": 41.895
+},
+{
+"word": "estimated",
+"start": 41.895,
+"end": 42.615
+},
+{
+"word": "at",
+"start": 42.615,
+"end": 42.785
+},
+{
+"word": "180",
+"start": 42.785,
+"end": 43.945
+},
+{
+"word": "decibels.",
+"start": 43.945,
+"end": 44.685,
+"eos": true
+},
+{
+"word": "Far",
+"start": 45.036,
+"end": 45.356
+},
+{
+"word": "beyond",
+"start": 45.356,
+"end": 45.706
+},
+{
+"word": "the",
+"start": 45.706,
+"end": 45.766
+},
+{
+"word": "threshold",
+"start": 45.766,
+"end": 46.326
+},
+{
+"word": "of",
+"start": 46.326,
+"end": 46.406
+},
+{
+"word": "pain.",
+"start": 46.406,
+"end": 46.956,
+"eos": true
+},
+{
+"word": "The",
+"start": 47.309,
+"end": 47.379
+},
+{
+"word": "pressure",
+"start": 47.379,
+"end": 47.749
+},
+{
+"word": "wave",
+"start": 47.749,
+"end": 48.139
+},
+{
+"word": "showed",
+"start": 48.139,
+"end": 48.509
+},
+{
+"word": "up",
+"start": 48.509,
+"end": 48.669
+},
+{
+"word": "on",
+"start": 48.669,
+"end": 48.819
+},
+{
+"word": "barometers",
+"start": 48.819,
+"end": 49.539
+},
+{
+"word": "all",
+"start": 49.539,
+"end": 49.929
+},
+{
+"word": "over",
+"start": 49.929,
+"end": 50.119
+},
+{
+"word": "the",
+"start": 50.119,
+"end": 50.219
+},
+{
+"word": "world.",
+"start": 50.219,
+"end": 50.789,
+"eos": true
+},
+{
+"word": "It",
+"start": 51.137,
+"end": 51.257
+},
+{
+"word": "circled",
+"start": 51.257,
+"end": 51.707
+},
+{
+"word": "the",
+"start": 51.707,
+"end": 51.827
+},
+{
+"word": "entire",
+"start": 51.827,
+"end": 52.307
+},
+{
+"word": "planet",
+"start": 52.307,
+"end": 52.717
+},
+{
+"word": "more",
+"start": 52.717,
+"end": 52.937
+},
+{
+"word": "than",
+"start": 52.937,
+"end": 53.097
+},
+{
+"word": "three",
+"start": 53.097,
+"end": 53.357
+},
+{
+"word": "times.",
+"start": 53.357,
+"end": 54.017,
+"eos": true
+},
+{
+"word": "The",
+"start": 54.364,
+"end": 54.434
+},
+{
+"word": "real",
+"start": 54.434,
+"end": 54.754
+},
+{
+"word": "killer",
+"start": 54.754,
+"end": 55.084
+},
+{
+"word": "was",
+"start": 55.084,
+"end": 55.294
+},
+{
+"word": "the",
+"start": 55.294,
+"end": 55.384
+},
+{
+"word": "sea.",
+"start": 55.384,
+"end": 55.884,
+"eos": true
+},
+{
+"word": "Tsunamis",
+"start": 56.235,
+"end": 56.885
+},
+{
+"word": "up",
+"start": 56.885,
+"end": 57.095
+},
+{
+"word": "to",
+"start": 57.095,
+"end": 57.205
+},
+{
+"word": "forty",
+"start": 57.205,
+"end": 57.565
+},
+{
+"word": "six",
+"start": 57.565,
+"end": 57.865
+},
+{
+"word": "metres",
+"start": 57.865,
+"end": 58.275
+},
+{
+"word": "high",
+"start": 58.275,
+"end": 58.685
+},
+{
+"word": "wiped",
+"start": 58.885,
+"end": 59.205
+},
+{
+"word": "out",
+"start": 59.205,
+"end": 59.425
+},
+{
+"word": "towns",
+"start": 59.425,
+"end": 59.955
+},
+{
+"word": "along",
+"start": 59.955,
+"end": 60.275
+},
+{
+"word": "the",
+"start": 60.275,
+"end": 60.335
+},
+{
+"word": "coast.",
+"start": 60.335,
+"end": 60.875,
+"eos": true
+},
+{
+"word": "At",
+"start": 61.225,
+"end": 61.325
+},
+{
+"word": "least",
+"start": 61.325,
+"end": 61.575
+},
+{
+"word": "36,000",
+"start": 61.575,
+"end": 62.665
+},
+{
+"word": "people",
+"start": 62.665,
+"end": 63.025
+},
+{
+"word": "died.",
+"start": 63.025,
+"end": 63.505,
+"eos": true
+},
+{
+"word": "The",
+"start": 63.856,
+"end": 63.996
+},
+{
+"word": "energy",
+"start": 63.996,
+"end": 64.506
+},
+{
+"word": "released",
+"start": 64.506,
+"end": 65.116
+},
+{
+"word": "was",
+"start": 65.196,
+"end": 65.396
+},
+{
+"word": "about",
+"start": 65.396,
+"end": 65.726
+},
+{
+"word": "two",
+"start": 65.726,
+"end": 66.006
+},
+{
+"word": "hundred",
+"start": 66.006,
+"end": 66.356
+},
+{
+"word": "megatons.",
+"start": 66.356,
+"end": 67.056,
+"eos": true
+},
+{
+"word": "Roughly",
+"start": 67.409,
+"end": 67.779
+},
+{
+"word": "four",
+"start": 67.779,
+"end": 68.149
+},
+{
+"word": "times",
+"start": 68.149,
+"end": 68.779
+},
+{
+"word": "the",
+"start": 68.779,
+"end": 68.889
+},
+{
+"word": "largest",
+"start": 68.889,
+"end": 69.489
+},
+{
+"word": "nuclear",
+"start": 69.489,
+"end": 69.879
+},
+{
+"word": "bomb",
+"start": 69.879,
+"end": 70.279
+},
+{
+"word": "ever",
+"start": 70.279,
+"end": 70.559
+},
+{
+"word": "tested.",
+"start": 70.559,
+"end": 71.079,
+"eos": true
+},
+{
+"word": "Ash",
+"start": 71.425,
+"end": 71.715
+},
+{
+"word": "and",
+"start": 71.715,
+"end": 71.825
+},
+{
+"word": "gas",
+"start": 71.825,
+"end": 72.145
+},
+{
+"word": "spread",
+"start": 72.145,
+"end": 72.415
+},
+{
+"word": "around",
+"start": 72.415,
+"end": 72.685
+},
+{
+"word": "the",
+"start": 72.685,
+"end": 72.745
+},
+{
+"word": "globe.",
+"start": 72.745,
+"end": 73.245,
+"eos": true
+},
+{
+"word": "For",
+"start": 73.595,
+"end": 73.705
+},
+{
+"word": "months,",
+"start": 73.705,
+"end": 74.165
+},
+{
+"word": "sunsets",
+"start": 74.165,
+"end": 74.675
+},
+{
+"word": "everywhere",
+"start": 74.675,
+"end": 75.115
+},
+{
+"word": "turned",
+"start": 75.115,
+"end": 75.385
+},
+{
+"word": "a",
+"start": 75.385,
+"end": 75.415
+},
+{
+"word": "deep,",
+"start": 75.415,
+"end": 75.935
+},
+{
+"word": "eerie",
+"start": 75.935,
+"end": 76.265
+},
+{
+"word": "red.",
+"start": 76.265,
+"end": 76.705,
+"eos": true
+},
+{
+"word": "In",
+"start": 77.057,
+"end": 77.177
+},
+{
+"word": "New",
+"start": 77.177,
+"end": 77.337
+},
+{
+"word": "York,",
+"start": 77.337,
+"end": 77.767
+},
+{
+"word": "the",
+"start": 77.767,
+"end": 77.877
+},
+{
+"word": "glow",
+"start": 77.877,
+"end": 78.287
+},
+{
+"word": "was",
+"start": 78.287,
+"end": 78.467
+},
+{
+"word": "so",
+"start": 78.467,
+"end": 78.857
+},
+{
+"word": "intense",
+"start": 78.857,
+"end": 79.427
+},
+{
+"word": "that",
+"start": 79.427,
+"end": 79.587
+},
+{
+"word": "fire",
+"start": 79.587,
+"end": 80.097
+},
+{
+"word": "engines",
+"start": 80.097,
+"end": 80.577
+},
+{
+"word": "were",
+"start": 80.577,
+"end": 80.707
+},
+{
+"word": "called",
+"start": 80.707,
+"end": 81.057
+},
+{
+"word": "out,",
+"start": 81.057,
+"end": 81.367
+},
+{
+"word": "to",
+"start": 81.637,
+"end": 81.747
+},
+{
+"word": "fight",
+"start": 81.747,
+"end": 82.107
+},
+{
+"word": "fires",
+"start": 82.107,
+"end": 82.707
+},
+{
+"word": "that",
+"start": 82.707,
+"end": 82.887
+},
+{
+"word": "did",
+"start": 82.887,
+"end": 83.047
+},
+{
+"word": "not",
+"start": 83.047,
+"end": 83.297
+},
+{
+"word": "exist.",
+"start": 83.297,
+"end": 83.977,
+"eos": true
+},
+{
+"word": "Some",
+"start": 84.326,
+"end": 84.626
+},
+{
+"word": "researchers",
+"start": 84.626,
+"end": 85.366
+},
+{
+"word": "think",
+"start": 85.366,
+"end": 85.616
+},
+{
+"word": "one",
+"start": 85.616,
+"end": 85.746
+},
+{
+"word": "of",
+"start": 85.746,
+"end": 85.846
+},
+{
+"word": "those",
+"start": 85.846,
+"end": 86.136
+},
+{
+"word": "blood",
+"start": 86.136,
+"end": 86.566
+},
+{
+"word": "red",
+"start": 86.566,
+"end": 86.866
+},
+{
+"word": "skies",
+"start": 86.866,
+"end": 87.516
+},
+{
+"word": "ended",
+"start": 87.676,
+"end": 87.966
+},
+{
+"word": "up",
+"start": 87.966,
+"end": 88.206
+},
+{
+"word": "in",
+"start": 88.206,
+"end": 88.296
+},
+{
+"word": "a",
+"start": 88.296,
+"end": 88.346
+},
+{
+"word": "famous",
+"start": 88.346,
+"end": 88.796
+},
+{
+"word": "painting.",
+"start": 88.796,
+"end": 89.406,
+"eos": true
+},
+{
+"word": "The",
+"start": 89.755,
+"end": 89.825
+},
+{
+"word": "Scream,",
+"start": 89.825,
+"end": 90.315
+},
+{
+"word": "by",
+"start": 90.315,
+"end": 90.475
+},
+{
+"word": "Edvard",
+"start": 90.475,
+"end": 90.885
+},
+{
+"word": "Munch.",
+"start": 90.885,
+"end": 91.375,
+"eos": true
+},
+{
+"word": "And",
+"start": 91.723,
+"end": 91.853
+},
+{
+"word": "in",
+"start": 91.853,
+"end": 91.933
+},
+{
+"word": "the",
+"start": 91.933,
+"end": 92.003
+},
+{
+"word": "crater",
+"start": 92.003,
+"end": 92.453
+},
+{
+"word": "it",
+"start": 92.453,
+"end": 92.533
+},
+{
+"word": "left",
+"start": 92.533,
+"end": 92.793
+},
+{
+"word": "behind,",
+"start": 92.793,
+"end": 93.443
+},
+{
+"word": "a",
+"start": 93.723,
+"end": 93.793
+},
+{
+"word": "new",
+"start": 93.793,
+"end": 94.043
+},
+{
+"word": "volcano",
+"start": 94.043,
+"end": 94.713
+},
+{
+"word": "has",
+"start": 94.713,
+"end": 94.923
+},
+{
+"word": "grown.",
+"start": 94.923,
+"end": 95.453,
+"eos": true
+},
+{
+"word": "Its",
+"start": 95.806,
+"end": 95.986
+},
+{
+"word": "name",
+"start": 95.986,
+"end": 96.266
+},
+{
+"word": "means",
+"start": 96.266,
+"end": 96.526
+},
+{
+"word": "Child",
+"start": 96.526,
+"end": 96.936
+},
+{
+"word": "of",
+"start": 96.936,
+"end": 97.016
+},
+{
+"word": "Krakatoa.",
+"start": 97.016,
+"end": 97.586,
+"eos": true
+}
+]

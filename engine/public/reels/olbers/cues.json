@@ -1,0 +1,83 @@
+{
+"duration": 96.121,
+"title": "Why is the night sky dark?",
+"mood": "mystery",
+"cues": [
+{
+"name": "hook",
+"t": 0.0,
+"sfx": [
+[
+"riser",
+0.0
+]
+]
+},
+{
+"name": "obvious",
+"t": 8.492
+},
+{
+"name": "forest",
+"t": 13.188
+},
+{
+"name": "blaze",
+"t": 26.31,
+"sfx": [
+[
+"whoosh",
+0.0
+]
+]
+},
+{
+"name": "kepler",
+"t": 31.193
+},
+{
+"name": "dust",
+"t": 39.383
+},
+{
+"name": "poe",
+"t": 47.705,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "poe2",
+"t": 53.618
+},
+{
+"name": "age",
+"t": 62.067
+},
+{
+"name": "horizon",
+"t": 69.104
+},
+{
+"name": "expand",
+"t": 74.752,
+"sfx": [
+[
+"whoosh",
+0.0
+]
+]
+},
+{
+"name": "cmb",
+"t": 80.314
+},
+{
+"name": "end",
+"t": 88.242
+}
+]
+}

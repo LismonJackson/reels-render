@@ -1,0 +1,105 @@
+{
+"duration": 95.137,
+"title": "The night the war stopped",
+"mood": "calm",
+"cues": [
+{
+"name": "hook",
+"t": 0.0
+},
+{
+"name": "war",
+"t": 9.181,
+"sfx": [
+[
+"wind",
+0.0
+]
+]
+},
+{
+"name": "lights",
+"t": 16.749,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+},
+{
+"name": "carols",
+"t": 23.96
+},
+{
+"name": "shout",
+"t": 28.175
+},
+{
+"name": "out",
+"t": 32.932
+},
+{
+"name": "gifts",
+"t": 40.615,
+"sfx": [
+[
+"pop",
+0.0
+]
+]
+},
+{
+"name": "bury",
+"t": 44.765
+},
+{
+"name": "number",
+"t": 51.165
+},
+{
+"name": "football",
+"t": 57.312,
+"sfx": [
+[
+"drum",
+0.0
+]
+]
+},
+{
+"name": "generals",
+"t": 70.955,
+"sfx": [
+[
+"boom",
+0.0
+]
+]
+},
+{
+"name": "back",
+"t": 78.0,
+"sfx": [
+[
+"rumble",
+0.0
+]
+]
+},
+{
+"name": "never",
+"t": 83.238
+},
+{
+"name": "end",
+"t": 87.764,
+"sfx": [
+[
+"ding",
+0.0
+]
+]
+}
+]
+}

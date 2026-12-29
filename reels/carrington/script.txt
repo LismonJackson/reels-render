@@ -1,0 +1,31 @@
+# title: The day the Sun attacked the telegraph
+# mood: wonder
+# source: https://en.wikipedia.org/wiki/Carrington_Event
+@hook sfx=zap
+In {1859|eighteen fifty nine}, a storm from the Sun hit the telegraph network so hard that operators could send messages with their batteries unplugged.
+@flare sfx=riser
+On the first of September, an English astronomer named Richard Carrington was sketching sunspots. Suddenly, patches of brilliant white light flared up on the Sun.
+@first sfx=ding
+It was the first solar flare anyone had ever recorded.
+@cme sfx=rumble
+The Sun had also hurled a huge cloud of charged gas toward Earth. Clouds like that usually take several days to arrive. This one took under eighteen hours.
+@aurora sfx=wind
+That night, the sky lit up. Auroras were seen in Cuba, in Hawaii, and in Colombia, close to the equator.
+@miners
+In the Rocky Mountains, gold miners woke up, thought it was morning, and started making breakfast.
+@news
+In the northeastern United States, people could read a newspaper by the light of the aurora.
+@telegraph sfx=zap,zap+0.7
+But the strangest things happened on the telegraph lines. Operators got electric shocks. Sparks flew from the equipment.
+@battery sfx=tick
+Then two operators, in Boston and in Portland, tried an experiment. They disconnected their batteries.
+@talk sfx=beep,beep+0.4,beep+1.1
+The line kept working. For about two hours, they chatted using nothing but the current from the aurora.
+@today
+Back then, the telegraph was the only electrical network on Earth. Today we have power grids, satellites, and the internet.
+@cost
+One estimate says a similar storm could cost the United States alone up to {$2.6 trillion|two point six trillion dollars}.
+@miss sfx=riser
+And in July {2012|twenty twelve}, a storm of the same class tore across Earth's orbit. It missed us by about nine days.
+@end
+Sooner or later, the Sun will do it again.
