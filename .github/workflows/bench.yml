@@ -36,7 +36,7 @@ jobs:
           run() {   # run <label> <processes> <pin list per process, or - for none>
             label=$1; n=$2; shift 2; t0=$(date +%s.%N)
             for k in $(seq 0 $((n - 1))); do
-              pin=${!((k + 1))}; [ "$pin" = "-" ] && pin=""
+              i=$((k + 1)); pin=${!i}; if [ "$pin" = "-" ]; then pin=""; fi
               ( REEL_PIN="$pin" REEL_NO_BUILD=1 node tools/reel_render.mjs "${ids[$k]}" --q high --fps 60 --workers 1 --from 8 --to 8.25 --out "/tmp/b_$k.mp4" > "logs/bench_${label}_$k.log" 2>&1 || echo "FAILED" >> "logs/bench_${label}_$k.log" ) &
             done
             wait; t1=$(date +%s.%N)
