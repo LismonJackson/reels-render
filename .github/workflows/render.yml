@@ -30,6 +30,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 # A new full render replaces the one that is running. A commit whose message contains [only] runs beside it instead
 # (used to render a few reels again).
@@ -48,6 +49,7 @@ jobs:
       fps: ${{ steps.p.outputs.fps }}
       tag: ${{ steps.p.outputs.tag }}
       force: ${{ steps.p.outputs.force }}
+      after: ${{ steps.p.outputs.after }}
     steps:
       - uses: actions/checkout@v4
       - id: p
@@ -67,10 +69,11 @@ jobs:
           tag = (req.get("tag") if push else os.environ.get("IN_TAG")) or f"reels-{fps}fps"
           fresh = bool(req.get("fresh")) if push else os.environ.get("IN_FRESH") == "true"
           force = bool(req.get("force")) if push else os.environ.get("IN_FORCE") == "true"
+          after = str(req.get("after_run", "")) if push else ""   # an earlier run whose copy of the same reel must land first
           if not ids:
               ids = sorted(os.path.basename(p)[:-3] for p in glob.glob("engine/src/reel/reels/*.ts") if not os.path.basename(p).startswith("_"))
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-              f.write(f"matrix={json.dumps(ids)}\nfps={fps}\ntag={tag}\nfresh={'1' if fresh else '0'}\nforce={'1' if force else '0'}\n")
+              f.write(f"matrix={json.dumps(ids)}\nfps={fps}\ntag={tag}\nfresh={'1' if fresh else '0'}\nforce={'1' if force else '0'}\nafter={after}\n")
           print(len(ids), "reels |", fps, "fps | release", tag, "| fresh" if fresh else "")
           PY
       - name: Release
@@ -100,6 +103,7 @@ jobs:
       FPS: ${{ needs.plan.outputs.fps }}
       ID: ${{ matrix.id }}
       FORCE: ${{ needs.plan.outputs.force }}
+      AFTER: ${{ needs.plan.outputs.after }}
     steps:
       - uses: actions/checkout@v4
       - name: Already in the release?
@@ -123,6 +127,14 @@ jobs:
         if: steps.have.outputs.skip != '1'
         run: |
           test -f "out/final/$ID.mp4" || { tail -40 "logs/$ID.log"; exit 1; }
+          if [ -n "$AFTER" ]; then   # let the older run's copy of this reel land first, so that this one replaces it
+            for i in $(seq 1 400); do
+              st=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$AFTER/jobs?per_page=100" --jq ".jobs[] | select(.name == \"render ($ID)\") | .status" 2>/dev/null || echo "")
+              if [ -z "$st" ] || [ "$st" = completed ]; then break; fi
+              sleep 30
+            done
+            echo "older run $AFTER: ${st:-no such job}"
+          fi
           gh release upload "$TAG" "out/final/$ID.mp4" --clobber
       - name: Frames and facts for checking
         if: always() && steps.have.outputs.skip != '1'

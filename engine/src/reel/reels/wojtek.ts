@@ -76,7 +76,7 @@ export const wojtek: ReelDef = {
       act: (c) => { hauler.visible = true; const u = (c.t / 9) % 1; hauler.position.set(lerp(3.2, -2.2, u), 0.05 * Math.abs(Math.sin(c.T * 5)), lerp(-4, -8, u)); hauler.rotation.y = -1.0; hauler.rotation.z = 0.05 * Math.sin(c.T * 5); hauler.arms.forEach((a) => { a.rotation.x = -1.3; a.rotation.z = 0; }); const k = pulse(c.t % 3.1, 0.3, 0.05, 0.08, 0.4); flash.visible = k > 0.02; flash.light.intensity = 160 * k; } });
     R.shot("emblem", "camp", { cam: view.two(-1, 1.8, 9.5, -4.2), hero: { sx: 0.62, sd: 5, look: -0.6, expr: "proud", pose: "crossedArms" }, act: (c) => { big.arms[1].rotation.z = 2.65; big.arms[1].rotation.x = -0.3; sol(c, 3, -4.2, -5.6, "grin"); } });
     R.shot("scot", "zoo", { cam: view.two(1, 1.8, 10, -6.4), hero: { sx: -0.62, sd: 5.2, look: 0.6, expr: "smile", arm: 0.6 } });
-    R.shot("zoo", "zoo", { cam: view.on([0.3, 2.9, -6.4], 7, 1.9, 0.3), hero: null, act: (c) => { old.arms[1].rotation.z = 0.35 + 2.2 * pulse(c.t, 1.5, 0.5, 2, 0.6); for (let i = 0; i < 3; i++) crowd.put({ x: -2.6 + i * 1.1, z: -1.6, outfit: i + 1, mode: "stand", expr: "grin", wave: 0.6 + 0.4 * Math.sin(c.T * 5 + i) }); } });
+    R.shot("zoo", "zoo", { cam: view.on([0.3, 3.05, -6.4], 7, 1.9, 0.3), hero: null, act: (c) => { old.arms[1].rotation.z = 0.35 + 2.2 * pulse(c.t, 1.5, 0.5, 2, 0.6); for (let i = 0; i < 3; i++) crowd.put({ x: -2.6 + i * 1.1, z: -1.6, outfit: i + 1, mode: "stand", expr: "grin", wave: 0.6 + 0.4 * Math.sin(c.T * 5 + i) }); } });
     R.shot("end", "zoo", { cam: view.arc([0.3, 1.8, -6.4], 9, 18, -14, 2), hero: { sx: 0.62, sd: 5, look: -0.6, expr: "proud" }, act: () => { statue.visible = true; old.visible = false; } });
     void shell; void box; void post3; void house;
   },
